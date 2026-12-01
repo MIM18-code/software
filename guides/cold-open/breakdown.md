@@ -25,7 +25,7 @@ In the Breakdown panel, the current scene is shown with the categories beside it
 
 Suggestions need an AI provider set up (see [AI setup](ai.md)). Manual tagging above needs nothing.
 
-Tools > Suggest Breakdown Tags… runs the same suggestion pass from the menu bar.
+Tools > Suggest Breakdown Tags… opens the Breakdown panel from the menu bar.
 
 ## Review
 

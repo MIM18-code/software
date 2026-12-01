@@ -23,7 +23,7 @@ The generated-speech cache can be cleared in Settings > Local features; clearing
 
 ## Run a read
 
-1. Choose the mode: Full script, Dialogue only, Scene or selection, Rehearsal, or Compare takes.
+1. Choose the mode: Full script, Dialogue only, Scene or selection, or Compare takes.
 2. Choose the reading range: Current scene, Whole script, From current paragraph, or Selected paragraphs. Rehearsal tools let you loop the range, repeat a role, or Compare takes.
 3. Choose Play.
 
@@ -36,7 +36,7 @@ Tools > Pause / Resume Table Read (`⌘⇧Space`) and Tools > Stop Table Read co
 The Cast section lists the speaking characters. Narration & playback controls whether action, headings, parentheticals and character names are spoken. Gender is taken from the script itself: descriptions, role words, pronouns and first names; where those say nothing, your chosen AI provider reads the character's scenes. A cloud provider asks for consent before its first casting request.
 
 1. Choose a voice per character with Choose voice and audition it with the play button beside it.
-2. Choose Recast to hear alternatives and accept only the ones you want.
+2. Choose Recast to give the character a different voice right away. To compare options first, open Audition N voices and choose Use on one.
 3. Choose Lock to protect a choice from automatic recasting.
 4. Install VoiceDesign… adds a designed voice pack for that role if you want a custom sound.
 

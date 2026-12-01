@@ -51,7 +51,7 @@ With your ChatGPT plan:
 
 ## Produce sides for tomorrow's rehearsal
 
-1. File > Export Sides…; tick the scenes (add scenes by hand for the silent reads).
+1. File > Export Sides (.fdx / .fountain)…; tick the scenes (add scenes by hand for the silent reads).
 2. Choose Final Draft or Fountain if the actors' readers are technical.
 3. For PDF sides: File > Delivery PDF, Watermarks and Actor Sides…, document "Actor / scene sides", tick Emphasize the selected character's lines, set the recipient watermark, Export previewed PDF….
 

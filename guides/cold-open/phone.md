@@ -1,6 +1,6 @@
 # The phone remote
 
-An iPhone can read the live script and send back lines, dictated takes and notes for you to accept or ignore on the Mac.
+An iPhone can read the live script, send notes straight into Notes, and send writing, dictation and scene suggestions to the Review inbox on the Mac.
 
 Tools > Phone Companion… opens the Phone panel.
 
@@ -9,7 +9,7 @@ Tools > Phone Companion… opens the Phone panel.
 1. Connect the Mac and iPhone to the same Wi-Fi.
 2. Open Tools > Phone Companion… and choose the Wi-Fi interface under Connect through.
 3. Choose Start phone pairing….
-4. In Cold Open on the iPhone, tap **Scan code** and point at the QR code on the Mac. Or choose **Copy app pairing code** on the Mac and **Paste a pairing code** on the phone.
+4. In Cold Open on the iPhone, tap **Pair** at the top left (or swipe left), then tap **Scan code** and point at the QR code on the Mac. Or choose **Copy app pairing code** on the Mac and **Paste a pairing code** on the phone.
 
 A pairing made this way works only while the iPhone is on the same network as the Mac, which usually means your home Wi-Fi. To keep working after you leave the house, pair through Tailscale instead (next section). That pairing works at home too.
 
@@ -49,13 +49,18 @@ When you leave:
 
 The last, optional item on the list is an iCloud Drive folder. Choose it in the Mac's Phone panel, then choose the same folder on the iPhone: open Status (the tray icon) and tap Choose iCloud Drive fallback folder. When the iPhone can't reach the Mac, it saves what you write to that folder. Once iCloud has synced the file to the Mac, it lands in the review inbox.
 
-## Review inbox
+## Notes and the Review inbox
 
-1. On the iPhone, pick a script line and add a note, or dictate a take.
-2. On the Mac, the Review inbox lists them with source text.
-3. Choose Accept or Ignore per item. Accepted and ignored items return to the phone when the live link reconnects.
+**Notes.** Notes sent from the iPhone do not need a script line and skip review on an editable script: they file straight into Notes, pinned to their passage if you picked one (or unattached if that passage changed). On a read-only script, notes wait in the Review inbox instead.
 
-Items wait in a bounded local inbox until you handle them, even after sharing stops. Source text that no longer matches is accepted as an unanchored note rather than attached to guessed text.
+**Review inbox.** Writing, dictation and scene suggestions arrive in the Review inbox with their attached passage so nothing changes in the script without your review.
+
+1. On the iPhone, pick a script line to write or dictate, or send a scene suggestion after the Mac's current scene or at the end of the script.
+2. On the Mac, accept each item (Accept draft, Save to Cuts for review, or Accept scene) or remove it (Ignore draft or Discard inbox item).
+3. If the attached passage changed, place the item at the cursor instead (Insert draft at cursor or Save to Cuts at cursor). If a scene suggestion's destination scene was removed, pick another scene from the list.
+4. Accepted and ignored decisions return to the phone when the live link reconnects.
+
+Items stay in the Review inbox until you accept or discard them, even after sharing stops.
 
 The native iPhone app saves unfinished writing on the phone. If the app closes before you send, it reopens your text. If pairing ends while you write, copy your text before pairing again.
 

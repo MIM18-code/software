@@ -52,8 +52,7 @@ Three paste choices live in the Edit menu:
 
 1. Paste (`⌘V`) and Paste and Match Style use the clipboard's own text.
 2. Edit > Paste Literal Text puts the text into the current element with no interpretation.
-3. Edit > Paste Screenplay with Preview… guesses screenplay elements, shows the result before inserting, and never drops lines.
-4. Edit > Smart Paste / Clean PDF Text… (`⌘⌥⇧V`) adds a cleanup pass for text copied from a PDF: you review and untick suspected page numbers, headers and footers before they are removed, and lowercase continuation lines are joined only after review.
+3. Edit > Smart Paste / Clean PDF Text… (`⌘⌥⇧V`) guesses screenplay elements, shows the result before inserting, and never drops lines. For text copied from a PDF, suspected page numbers, headers and footers start unchecked so you tick only the lines you want removed, and lowercase continuation lines are joined only if you turn that option on.
 
 Nothing is discarded without a preview. One Undo restores the original draft.
 
@@ -65,7 +64,7 @@ Nothing is discarded without a preview. One Undo restores the original draft.
 
 ## Renaming characters
 
-Script > Rename Character… lists every character with its speech count and the names that appear in action lines. Choose one, type the new name, and every cue changes. Action-only mentions are listed separately so you can decide whether they change too.
+Script > Rename Character… lists every character with its speech count and the names that appear in action lines. Choose one, type the new name, and every cue and capitalized or title-case mention changes. Characters who only appear in action lines are also listed so you can rename them too.
 
 ## Document tabs and focus
 

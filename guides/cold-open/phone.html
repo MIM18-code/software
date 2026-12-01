@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The phone remote · Cold Open</title><link rel="stylesheet" href="guide.css"></head>
 <body><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="index.html">Cold Open user guide</a><a href="https://mindinmotionsoftware.com/#cold-open">Get Cold Open</a><a href="https://mindinmotionsoftware.com/downloads/ColdOpen-user-guide.zip" download>Download complete guide</a></header><div class="layout"><nav aria-label="Guide pages"><details><summary>Guide pages</summary><ul><li><a href="index.html">Guide home</a></li><li><a href="ai.html">The assistant and AI setup</a></li><li><a href="backlot.html">Handoff to Backlot</a></li><li><a href="breakdown.html">Breakdown tagging</a></li><li><a href="co-writing.html">Co-writing</a></li><li><a href="dictation.html">Format Draft and dictation</a></li><li><a href="exports.html">Exports: PDF, FDX, Fountain, Movie Magic, delivery PDFs and actor sides</a></li><li><a href="getting-started.html">Getting started with Cold Open</a></li><li><a href="how-do-i.html">How do I…?</a></li><li><a aria-current="page" href="phone.html">The phone remote</a></li><li><a href="reports.html">Reports and sides</a></li><li><a href="scenes-and-views.html">Scenes, the navigator, and views</a></li><li><a href="script-notes.html">Script notes and project material</a></li><li><a href="settings.html">Settings</a></li><li><a href="table-read.html">Table read and voice packs</a></li><li><a href="title-page-and-revisions.html">Title page, revisions, and locked scene numbers</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li><li><a href="writing.html">Writing and formatting</a></li><li><a href="videos/index.html">Video walkthroughs</a></li></ul></details></nav><main id="content"><h1 id="the-phone-remote">The phone remote</h1>
-<p>An iPhone can read the live script and send back lines, dictated takes and notes for you to accept or ignore on the Mac.</p>
+<p>An iPhone can read the live script, send notes straight into Notes, and send writing, dictation and scene suggestions to the Review inbox on the Mac.</p>
 <p>Tools &gt; Phone Companion… opens the Phone panel.</p>
 <h2 id="connect-at-home-wi-fi">Connect at home (Wi-Fi)</h2>
 <ol>
 <li>Connect the Mac and iPhone to the same Wi-Fi.</li>
 <li>Open Tools &gt; Phone Companion… and choose the Wi-Fi interface under Connect through.</li>
 <li>Choose Start phone pairing….</li>
-<li>In Cold Open on the iPhone, tap <strong>Scan code</strong> and point at the QR code on the Mac. Or choose <strong>Copy app pairing code</strong> on the Mac and <strong>Paste a pairing code</strong> on the phone.</li>
+<li>In Cold Open on the iPhone, tap <strong>Pair</strong> at the top left (or swipe left), then tap <strong>Scan code</strong> and point at the QR code on the Mac. Or choose <strong>Copy app pairing code</strong> on the Mac and <strong>Paste a pairing code</strong> on the phone.</li>
 </ol>
 <p>A pairing made this way works only while the iPhone is on the same network as the Mac, which usually means your home Wi-Fi. To keep working after you leave the house, pair through Tailscale instead (next section). That pairing works at home too.</p>
 <p>The link is encrypted automatically. The QR code carries a secret that never crosses the network, and both devices encrypt everything they send with keys made from it. There is no certificate to install and nothing to choose. Keep the QR code and the copied pairing code private: whoever has one can read the script while the pairing lasts.</p>
@@ -37,13 +37,16 @@
 <li>If the iPhone can&#39;t reach the Mac, what you write waits on the phone and sends when it reaches the Mac again.</li>
 </ul>
 <p>The last, optional item on the list is an iCloud Drive folder. Choose it in the Mac&#39;s Phone panel, then choose the same folder on the iPhone: open Status (the tray icon) and tap Choose iCloud Drive fallback folder. When the iPhone can&#39;t reach the Mac, it saves what you write to that folder. Once iCloud has synced the file to the Mac, it lands in the review inbox.</p>
-<h2 id="review-inbox">Review inbox</h2>
+<h2 id="notes-and-the-review-inbox">Notes and the Review inbox</h2>
+<p><strong>Notes.</strong> Notes sent from the iPhone do not need a script line and skip review on an editable script: they file straight into Notes, pinned to their passage if you picked one (or unattached if that passage changed). On a read-only script, notes wait in the Review inbox instead.</p>
+<p><strong>Review inbox.</strong> Writing, dictation and scene suggestions arrive in the Review inbox with their attached passage so nothing changes in the script without your review.</p>
 <ol>
-<li>On the iPhone, pick a script line and add a note, or dictate a take.</li>
-<li>On the Mac, the Review inbox lists them with source text.</li>
-<li>Choose Accept or Ignore per item. Accepted and ignored items return to the phone when the live link reconnects.</li>
+<li>On the iPhone, pick a script line to write or dictate, or send a scene suggestion after the Mac&#39;s current scene or at the end of the script.</li>
+<li>On the Mac, accept each item (Accept draft, Save to Cuts for review, or Accept scene) or remove it (Ignore draft or Discard inbox item).</li>
+<li>If the attached passage changed, place the item at the cursor instead (Insert draft at cursor or Save to Cuts at cursor). If a scene suggestion&#39;s destination scene was removed, pick another scene from the list.</li>
+<li>Accepted and ignored decisions return to the phone when the live link reconnects.</li>
 </ol>
-<p>Items wait in a bounded local inbox until you handle them, even after sharing stops. Source text that no longer matches is accepted as an unanchored note rather than attached to guessed text.</p>
+<p>Items stay in the Review inbox until you accept or discard them, even after sharing stops.</p>
 <p>The native iPhone app saves unfinished writing on the phone. If the app closes before you send, it reopens your text. If pairing ends while you write, copy your text before pairing again.</p>
 <p>Tools &gt; Stop One-Off Phone Link ends a one-off pairing. Remembered iPhones stay connected; to remove one, choose Revoke beside it. The Connect through drop-down at the top of the panel chooses the path: Tailscale, or a named Wi-Fi interface with its address.</p>
 <h2 id="limits-worth-knowing">Limits worth knowing</h2>

@@ -22,9 +22,9 @@ The list shows every scene with its number, its length in page eighths, and tota
 Script > Duplicate / Move / Split / Merge Scene… opens a preview before it touches anything:
 
 1. Choose the source scene.
-2. Choose the operation: duplicate after this scene, move before another scene, split at the caret, or merge into the preceding scene.
-3. Choose whether attached project notes and alternatives come along (they get fresh identities).
-4. Choose Apply reviewed scene operation. Each operation is one Undo.
+2. Choose the operation: duplicate after this scene, move before another scene, split at the cursor, or merge into the preceding scene.
+3. For duplicate, choose whether attached notes, replies and alternatives come along to the new scene.
+4. Choose the action button (Duplicate scene, Move scene, Split scene, or Merge scenes). Each operation is one Undo.
 
 Numbered or page-locked drafts are refused. Split needs the caret placed in the script first.
 
@@ -37,7 +37,7 @@ The switcher in the middle of the title bar reads Brainstorm, Write and Plan. Wr
 | Script | `⌃⌘1` | The page. |
 | Cards | `⌃⌘2` | One card per scene with cast and page position, in small, medium or large. |
 | Outline | `⌃⌘3` | Scene headings and lengths, collapsible sections. |
-| Story Map | `⌃⌘4` | Scenes positioned by structure points you place. |
+| Story Map | `⌃⌘4` | Timeline of scenes by page length with target structure points. |
 | Beats | `⌃⌘5` | Ideas parked before you promote them into scenes. |
 | Canvas | `⌃⌘6` | The beat canvas: arrange beats freely or link them to scenes. |
 | Brainstorm | `⌃⌘7` | A new note ready to type or dictate, with your open notes under it. |
@@ -48,7 +48,7 @@ In Cards and Outline, drag a scene to move it, or focus its card or heading and 
 
 ![Story Map view](images/view-storyMap.png)
 
-A structure point marks where a beat should land, for example "end of act one". Add one with Add point, or start from a preset (Three-act, Beat sheet). Scenes align themselves to the points and the map shows the pages around each.
+A structure point marks where a beat should land, for example "end of act one". Add one with Add point, or start from a preset (Three-act, Beat sheet). Pin a structure point to a scene to see how many pages early or late it lands relative to your target.
 
 Fountain files cannot store structure points. Cold Open says so in the view; use Save As to keep them in a `.screenplay` file.
 

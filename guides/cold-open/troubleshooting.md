@@ -4,13 +4,13 @@ Cold Open leaves state readable on purpose: errors stay in a place you can open 
 
 ## First addresses
 
-1. Tools > Operation Error History…: the Activity dialog lists persistent errors with retry where one exists.
+1. Tools > Operation Error History…: lists up to 50 errors from this session so you can read them after a toast closes (use the panel or status bar for feature-specific retry buttons).
 2. The status bar and the panels' own headers carry per-feature state (model, sync, phone) with their retry paths.
 3. Tools > Command Palette… lists any command with the reason it is currently unavailable.
 
 ## The AI provider is not ready
 
-1. Settings > AI: read the status line. "Provider reports ready" means the server answered; requests can still fail or hit a usage limit afterward.
+1. Settings > AI: choose Test connection. Settings > Local features shows whether each provider reports ready; a ready provider can still fail a request or hit a usage limit.
 2. Local (Ollama): choose Tools > Set up AI… > Set up local AI for me, or Download writing model if Ollama is already running. Earlier beta 8 builds show separate install/start buttons. If using a custom model, check Settings > AI > Advanced; its name must exist in Ollama (`ollama list` in a terminal shows what is pulled).
 3. ChatGPT: sign in again from Settings > AI if the status is stale; the browser opens, then the connection resumes. Usage limits are your plan's, not Cold Open's.
 4. API keys: check the key and its remaining balance with your provider.
@@ -34,7 +34,7 @@ Format Draft for pasted text needs no microphone, only this model.
 
 ## Voice packs fail to download
 
-1. Tools > Settings… > Local features: Refresh voice packs.
+1. Cold Open > Settings… > Local features: Refresh voice packs.
 2. In the packs dialog, cancel and resume the download; a resumed pack continues rather than restarting.
 3. Neural packs need macOS 15. On macOS 14, use installed Apple Premium or Enhanced voices (System Settings > Accessibility > Spoken Content > System Voice > Manage Voices). Quick Read uses a neural pack and also needs macOS 15.
 4. Clearing the speech cache never removes weights; if disk space is tight, clear the cache, not the packs.
@@ -76,7 +76,7 @@ The app pauses autosave rather than overwriting an externally changed file; Sett
 
 ## Cold Open crashed
 
-Recovery is separate from autosave and from history. On the next launch, accept the recovery prompt; the recovered snapshot is per document and explicit. File > Draft History / Named Snapshot… (`⌘⇧H`) holds up to 64 versions (128 MB) per document with up to 20 named snapshots protected from pruning.
+Recovery is separate from autosave and from history. On the next launch, accept the recovery prompt; the recovered snapshot is per document and explicit. If you chose Keep for later, open File > Recover Unsaved Scripts… to bring the prompt back. File > Draft History / Named Snapshot… (`⌘⇧H`) holds up to 64 versions (128 MB) per document with up to 20 named snapshots protected from pruning.
 
 ## Gatekeeper will not open the app
 

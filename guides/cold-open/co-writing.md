@@ -46,7 +46,7 @@ The Co-writing panel offers Sync Through Folder: save as a `.screenplay` file in
 
 ## Invites and leaving
 
-File > Copy Co-writing Invite and Copy Read-only Invite re-copy the invites, read-only being what you hand Backlot or an iPhone reader. Stop Sharing ends a session hosted on your Mac. On a team relay, Leave Session disconnects your Mac. Other writers can keep working and the existing invites can still be used.
+Use the copy buttons in the Co-writing panel (or Copy Co-writing Invite and Copy Read-only Invite in the Command Palette) to re-copy invites; read-only is what you hand Backlot or an iPhone reader. Stop Sharing ends a session hosted on your Mac. On a team relay, Leave Session disconnects your Mac. Other writers can keep working and the existing invites can still be used.
 
 ## One more thing that follows the script
 
