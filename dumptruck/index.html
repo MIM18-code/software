@@ -27,7 +27,7 @@
   <header class="app-top">
     <img class="app-icon" src="../assets/dumptruck-512.png" alt="" width="72" height="72">
     <h1><span class="name">Dumptruck</span> <span class="what">Free camera card offload for Mac that checks every copy</span></h1>
-    <p class="lede">Dumptruck copies a camera card to your backup drives, reads each copy back off the drive to check it against the card, and writes an HTML and PDF report with ASC MHL manifests. A card shows SAFE TO CLEAR only when two separate drives hold verified copies. There is no erase button. Wiping the card is still your call.</p>
+    <p class="lede">Dumptruck is a free Mac app for offloading camera cards on set. It copies a card to your backup drives, reads each copy back from the drive to check it against the card, and writes a report with clip thumbnails and ASC MHL manifests. A card shows SAFE TO CLEAR only when two separate drives hold verified copies. There is no erase button. Wiping the card is still your call.</p>
     <div class="actions">
       <a class="button" data-app="dumptruck" data-href="dmg" href="https://github.com/MIM18-code/dumptruck/releases/download/v0.6.6-beta/Dumptruck-0.6.6-beta-arm64.dmg">Download <small><span data-app="dumptruck" data-field="size">120 MB</span></small></a>
       
@@ -40,13 +40,14 @@
     <section aria-labelledby="features-title">
       <h2 id="features-title">What it does</h2>
       <dl class="features">
-        <div><dt>Verification</dt><dd>Copies are written past the macOS file cache, so the verify pass reads the data back from the drive itself instead of from memory.</dd></div>
-        <div><dt>Cards that come back</dt><dd>Bring back a card that wasn't formatted and Dumptruck copies only the new clips into the same folder, adding a new manifest generation.</dd></div>
-        <div><dt>Several cards</dt><dd>Drag several cards over and Start Offload copies every one that is ready, all at once or one at a time. A card that can't start stays in the list with the reason.</dd></div>
-        <div><dt>Pause and resume</dt><dd>Pause holds a transfer where it is, and Resume carries on from the same place with nothing copied twice. Pull the wrong card or kill the power and the next run picks up what is already verified.</dd></div>
-        <div><dt>Single clips</dt><dd>Pick the clips you want with Choose Source Files…, or drag them in from Finder, and Dumptruck copies just those, straight from the drive. They finish as VERIFIED, not SAFE TO CLEAR, since the rest of the drive wasn't copied.</dd></div>
-        <div><dt>Reports</dt><dd>Every offload gets an HTML and PDF report with clip thumbnails and metadata, a JSON receipt, ASC MHL v2.0 and legacy MHL v1.1.</dd></div>
-        <div><dt>Camera formats</dt><dd>Dumptruck reads R3D, BRAW and ARRIRAW files for metadata and thumbnails through bundled helpers, which ask you to accept their terms the first time. Copying and verification work either way.</dd></div>
+        <div><dt>Checked copies</dt><dd>Every file is hashed as it comes off the card, then read back from each destination and compared. Copies are written past the macOS file cache, so the check reads the drive, not memory. External drives and network shares such as a NAS over SMB both work.</dd></div>
+        <div><dt>A day&#x27;s cards</dt><dd>Drag several cards in and Start Offload copies every one that is ready, all at once or one at a time. Bring back a card that wasn't formatted and Dumptruck copies only the new clips into the same folder.</dd></div>
+        <div><dt>Pause and resume</dt><dd>Pause holds a transfer where it is, and Resume carries on with nothing copied twice. Pull the wrong card or lose power and the next run picks up what is already verified.</dd></div>
+        <div><dt>Single clips</dt><dd>Pick clips with Choose Source Files…, or drag them in from Finder, and Dumptruck copies just those. They finish as VERIFIED, not SAFE TO CLEAR, since the rest of the card wasn't copied.</dd></div>
+        <div><dt>Presets and folders</dt><dd>Save your destination drives and transfer settings as a preset for the next shoot day. A folder template such as {Project}/Raws lays out every drive the same way.</dd></div>
+        <div><dt>Reports and history</dt><dd>Every offload writes an HTML report with clip thumbnails and metadata, a JSON receipt, and ASC MHL manifests, plus a PDF when Chrome is installed. Job History searches past jobs, exports CSV and builds a wrap report across a day's cards.</dd></div>
+        <div><dt>Check a drive later</dt><dd>Verify Existing Custody reads a drive Dumptruck filled earlier and reports any copy that is missing or has changed. Run it before a drive goes to post.</dd></div>
+        <div><dt>Camera formats</dt><dd>Dumptruck copies any file on a card. It reads R3D, BRAW and ARRIRAW files for metadata and thumbnails through bundled helpers, which ask you to accept their terms the first time. Copying and verification work either way.</dd></div>
       </dl>
     </section>
     <section aria-labelledby="clips-title">
@@ -62,7 +63,9 @@
       <h3>When does a card show SAFE TO CLEAR?</h3>
       <p>Only when two separate physical drives hold verified copies and the card itself read the same twice. Two partitions on one disk count as one drive. One verified drive shows VERIFIED and tells you to keep the card.</p>
       <h3>What does it write besides the copies?</h3>
-      <p>An HTML and PDF report with clip thumbnails, a JSON receipt, and ASC MHL v2.0 and legacy MHL v1.1 manifests.</p>
+      <p>An HTML report with clip thumbnails, a JSON receipt, and ASC MHL v2.0 and legacy MHL v1.1 manifests. It also saves the report as a PDF when Chrome or Chromium is installed.</p>
+      <h3>Does it send anything over the internet?</h3>
+      <p>Your footage and job details stay on your Mac. Once a day the app asks GitHub whether a newer release exists, without naming you, a job, a drive or a file, and you can turn that off. Webhook notifications are optional and off until you set them up.</p>
     </section>
     <section id="install" aria-labelledby="install-title">
       <h2 id="install-title">Install</h2>
@@ -94,7 +97,7 @@ brew install --cask dumptruck</pre>
   </main>
   <nav class="others" aria-label="The other apps">
     <h2>The other apps</h2>
-    <ul><li style="--tape: var(--green)"><a href="../cold-open/"><b>Cold Open</b><span>A screenwriting app that opens and saves Final Draft files.</span></a></li><li style="--tape: var(--blue)"><a href="../backlot/"><b>Backlot</b><span>Budgets, breakdowns, schedules and call sheets for a film shoot.</span></a></li><li style="--tape: var(--teal)"><a href="../writers-block/"><b>Writers Block</b><span>Say a scene out loud and get Final Draft paragraphs.</span></a></li><li style="--tape: var(--red)"><a href="../lacquer/"><b>Lacquer</b><span>Makes a Blu-ray from your finished master.</span></a></li></ul>
+    <ul><li style="--tape: var(--green)"><a href="../cold-open/"><b>Cold Open</b><span>Write, outline and revise scripts in Final Draft format.</span></a></li><li style="--tape: var(--blue)"><a href="../backlot/"><b>Backlot</b><span>Budgets, breakdowns, schedules and call sheets for a film shoot.</span></a></li><li style="--tape: var(--teal)"><a href="../writers-block/"><b>Writers Block</b><span>Say a scene out loud and get Final Draft paragraphs.</span></a></li><li style="--tape: var(--red)"><a href="../lacquer/"><b>Lacquer</b><span>Turns your finished film master into a Blu-ray.</span></a></li></ul>
   </nav>
 </div>
 <footer>

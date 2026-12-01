@@ -27,7 +27,7 @@
   <header class="app-top">
     <img class="app-icon" src="../assets/writers-block-512.png" alt="" width="72" height="72">
     <h1><span class="name">Writers Block</span> <span class="what">Screenplay dictation for Final Draft that runs on your Mac</span></h1>
-    <p class="lede">Click an empty paragraph in Final Draft, press Command-Option-D and talk through the scene: where you are, what happens, who says what. Press it again and the scene lands at your cursor as real Final Draft paragraphs, with the scene heading, action, character names, parentheticals and dialogue each in its own element.</p>
+    <p class="lede">Writers Block is for screenwriters who would rather talk a scene through than type it. Click an empty paragraph in Final Draft, press Command-Option-D and say where you are, what happens and who says what. Press it again and the formatted scene opens for you to check, then goes in at your cursor as Final Draft paragraphs. Speech recognition and formatting both run on your Mac.</p>
     <div class="actions">
       <a class="button" data-app="writers-block" data-href="dmg" href="https://github.com/MIM18-code/writers-block-releases/releases/download/v0.3.1-beta/WritersBlock-0.3.1-arm64.dmg">Download <small><span data-app="writers-block" data-field="size">166 MB</span></small></a>
       
@@ -40,11 +40,12 @@
     <section aria-labelledby="features-title">
       <h2 id="features-title">What it does</h2>
       <dl class="features">
-        <div><dt>What the model does</dt><dd>The model decides which of your sentences is action and which is dialogue. It isn't asked to rewrite them. When a take drops or changes words, Writers Block pastes it anyway and tells you which words to check.</dd></div>
-        <div><dt>Corrections</dt><dd>“Scratch that”, “no wait” and corrections partway through a sentence are handled. So is a heading you say in the middle of a sentence, like “she walks in, interior kitchen, night”.</dd></div>
-        <div><dt>Where it runs</dt><dd>Parakeet transcribes your recording and a writing model running in Ollama formats it, both on your Mac. Nothing is uploaded. On first launch, Writers Block walks you through installing Ollama and downloading the two models, about 6 GB in all.</dd></div>
-        <div><dt>Other writing apps</dt><dd>In the Writers Block workspace you can record or paste a transcript, check the scene, then copy it, send it to any open app, or export Fountain, FDX or plain text.</dd></div>
-        <div><dt>Other dictation apps</dt><dd>If you already dictate with another app, paste its text into the workspace and Writers Block formats it the same way.</dd></div>
+        <div><dt>Real Final Draft elements</dt><dd>Scene headings, action, character cues, parentheticals and dialogue arrive as Final Draft's own paragraph types, not as typed text you have to reformat. Turn on automatic insertion in Settings to skip the check and paste straight at your cursor.</dd></div>
+        <div><dt>Your words, kept</dt><dd>The model decides which of your sentences is action and which is dialogue. It isn't asked to rewrite them. When a take drops or changes words, Writers Block tells you which words to check.</dd></div>
+        <div><dt>Corrections as you talk</dt><dd>“Scratch that”, “no wait” and corrections partway through a sentence are handled. Say “interior of Maya's bedroom” and you get INT. MAYA'S BEDROOM, with no time of day made up.</dd></div>
+        <div><dt>Record, open or paste</dt><dd>Dictate from Final Draft, or use the Writers Block workspace to record a take, open an audio file, or paste text from another dictation app.</dd></div>
+        <div><dt>Any writing app</dt><dd>From the workspace you can copy the scene, send it to any open writing app, or export Fountain, FDX or plain text.</dd></div>
+        <div><dt>Where it runs</dt><dd>Parakeet transcribes your recording and a writing model running in Ollama formats it, both on your Mac. On first launch, Writers Block walks you through installing Ollama and downloading the two models, about 6 GB in all.</dd></div>
       </dl>
     </section>
     <section aria-labelledby="clips-title">
@@ -58,7 +59,7 @@
       <h3>Do I need Final Draft?</h3>
       <p>No. Writers Block pastes into Final Draft if you have it, and its own workspace exports Fountain, FDX or plain text for any other writing app.</p>
       <h3>Is my voice sent anywhere?</h3>
-      <p>No. The speech recognition and the formatting model both run on your Mac.</p>
+      <p>No. Speech recognition always runs on your Mac, and so does formatting unless you turn on the optional ChatGPT formatter, which asks before it sends each take.</p>
       <h3>How much disk space does it need?</h3>
       <p>About 8 GB free. The two models it downloads on first launch are about 6 GB together.</p>
     </section>
@@ -78,7 +79,7 @@
   </main>
   <nav class="others" aria-label="The other apps">
     <h2>The other apps</h2>
-    <ul><li style="--tape: var(--green)"><a href="../cold-open/"><b>Cold Open</b><span>A screenwriting app that opens and saves Final Draft files.</span></a></li><li style="--tape: var(--blue)"><a href="../backlot/"><b>Backlot</b><span>Budgets, breakdowns, schedules and call sheets for a film shoot.</span></a></li><li style="--tape: var(--yellow)"><a href="../dumptruck/"><b>Dumptruck</b><span>Copies camera cards to your backup drives and checks every copy.</span></a></li><li style="--tape: var(--red)"><a href="../lacquer/"><b>Lacquer</b><span>Makes a Blu-ray from your finished master.</span></a></li></ul>
+    <ul><li style="--tape: var(--green)"><a href="../cold-open/"><b>Cold Open</b><span>Write, outline and revise scripts in Final Draft format.</span></a></li><li style="--tape: var(--blue)"><a href="../backlot/"><b>Backlot</b><span>Budgets, breakdowns, schedules and call sheets for a film shoot.</span></a></li><li style="--tape: var(--yellow)"><a href="../dumptruck/"><b>Dumptruck</b><span>Copies camera cards to your backup drives and checks every copy.</span></a></li><li style="--tape: var(--red)"><a href="../lacquer/"><b>Lacquer</b><span>Turns your finished film master into a Blu-ray.</span></a></li></ul>
   </nav>
 </div>
 <footer>
