@@ -12,7 +12,7 @@ Two note systems, each with a different job:
 Script notes are pinned to a passage in the script. They follow the text as you edit, never print, and export to Final Draft as script notes.
 
 1. Select the passage the note is about.
-2. Choose Tools > New Script Note… (or the New at selection… button in the Notes sidebar when it is in Script Notes mode).
+2. Choose Tools > New Script Note… (or open the Script Notes panel via Tools > Script Notes or View > Show Script Notes and choose New at selection…).
 3. Type the note text, set an Author name and a color, and save.
 
 Notes whose text moved away from their anchor become orphans; you can reattach them explicitly. Cold Open retains any uncommon Final Draft range data it does not understand instead of guessing a new range. Notes round-trip through Final Draft 13.

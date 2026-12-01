@@ -12,9 +12,9 @@ File > Review Draft in Backlot… opens the handoff dialog:
 
 ![Backlot handoff dialog](images/cmd-backlot.handoff.png)
 
-1. Open the project in Backlot first. The dialog lists open Backlot projects under Choose open Backlot project….
+1. Open the project in Backlot first, then use Choose open Backlot project… and select that project's `project.json`.
 2. Choose cast reconciliation: add script cast and keep existing cast, leave cast assignments unchanged, or synchronize script cast including removals.
-3. Optionally set a Revision label.
+3. Keep or edit the Revision label (required).
 4. Choose Preview captured draft to see what will be sent.
 5. Review the scene matches, cast changes and breakdown elements in this Cold Open dialog. Resolve any unmatched identities. If you change the choices, choose Review revised choices.
 6. Choose Apply reviewed import… and confirm to apply the reviewed draft to the Backlot project. Then review the schedule in Backlot.

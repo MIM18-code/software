@@ -4,11 +4,11 @@ Cold Open can ask questions about your script, proofread as you write, and compl
 
 ## Choose a provider
 
-Open Settings > AI (Tools > Settings…, `⌘,`):
+Open Settings > AI (Cold Open > Settings…, `⌘,`):
 
 | Provider | What it is | What it costs |
 | --- | --- | --- |
-| Local model (Ollama) | Runs on this Mac. Nothing leaves it. | Free. Cold Open can install the local runtime and model; an existing Ollama installation also works. |
+| AI on this Mac (Ollama) | Runs on this Mac. Nothing leaves it. | Free. Cold Open can install the local runtime and model; an existing Ollama installation also works. |
 | Sign in with ChatGPT | Uses your own ChatGPT plan through OpenAI's Sign in with ChatGPT for open-source apps | Your plan's limits |
 | Anthropic (Claude) | Your own API key | Billed per use by Anthropic |
 | OpenAI (API key) | Your own API key | Billed per use by OpenAI |
@@ -33,7 +33,7 @@ Nothing downloads or changes provider until you choose it. AI setup is separate 
 
 For a different local model or address, open Settings > AI > Advanced. Choose an installed local model, then Test connection.
 
-The status line reports readiness. "Provider reports ready" means the server answered; an individual request can still fail or hit a plan's usage limit.
+Choose Test connection in Settings > AI to check the selected provider. Settings > Local features also shows a readiness summary ("Provider reports ready" means the server answered; an individual request can still fail or hit a plan's usage limit).
 
 ![AI settings](images/settings-ai.png)
 
@@ -41,7 +41,7 @@ The status line reports readiness. "Provider reports ready" means the server ans
 
 Tools > Ask About the Script… opens the Ask panel. It reads your scenes, searches and looks up characters one step at a time; the note under each answer counts what it used. Quick prompts handle common jobs: Summarize scene, Check continuity across the script.
 
-Tools > Notes on This Scene and Tools > Summarize This Scene work on the current scene directly.
+Tools > Notes on This Scene, Tools > Summarize This Scene, and Tools > Find Continuity Issues run those checks directly from the menu.
 
 ## Proofreading
 

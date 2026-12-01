@@ -24,9 +24,9 @@ Cold Open's reports are script reports. Availability, day breaks, day out of day
 
 ## Actor sides
 
-File > Export Sides… exports scenes for actors to read at rehearsal:
+File > Export Sides (.fdx / .fountain)… exports scenes for actors to read at rehearsal:
 
-1. Choose the scenes with the checkboxes; Select all and Select none set the range. Scenes with dialogue are listed; add scenes by hand for cast who appear without speaking. There is no claimed automatic silent-character inference.
+1. Choose the scenes with the checkboxes; Select all and Select none set the range. Include any scenes where the actor appears without speaking.
 2. Choose Final Draft (.fdx) or Fountain (.fountain) format.
 3. Choose Export… and save.
 

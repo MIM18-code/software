@@ -3,7 +3,7 @@
 <body><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="index.html">Cold Open user guide</a><a href="https://mindinmotionsoftware.com/#cold-open">Get Cold Open</a><a href="https://mindinmotionsoftware.com/downloads/ColdOpen-user-guide.zip" download>Download complete guide</a></header><div class="layout"><nav aria-label="Guide pages"><details><summary>Guide pages</summary><ul><li><a href="index.html">Guide home</a></li><li><a aria-current="page" href="ai.html">The assistant and AI setup</a></li><li><a href="backlot.html">Handoff to Backlot</a></li><li><a href="breakdown.html">Breakdown tagging</a></li><li><a href="co-writing.html">Co-writing</a></li><li><a href="dictation.html">Format Draft and dictation</a></li><li><a href="exports.html">Exports: PDF, FDX, Fountain, Movie Magic, delivery PDFs and actor sides</a></li><li><a href="getting-started.html">Getting started with Cold Open</a></li><li><a href="how-do-i.html">How do I…?</a></li><li><a href="phone.html">The phone remote</a></li><li><a href="reports.html">Reports and sides</a></li><li><a href="scenes-and-views.html">Scenes, the navigator, and views</a></li><li><a href="script-notes.html">Script notes and project material</a></li><li><a href="settings.html">Settings</a></li><li><a href="table-read.html">Table read and voice packs</a></li><li><a href="title-page-and-revisions.html">Title page, revisions, and locked scene numbers</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li><li><a href="writing.html">Writing and formatting</a></li><li><a href="videos/index.html">Video walkthroughs</a></li></ul></details></nav><main id="content"><h1 id="the-assistant-and-ai-setup">The assistant and AI setup</h1>
 <p>Cold Open can ask questions about your script, proofread as you write, and complete sentences. Every one of these is optional: writing, saving and exports work with no AI at all. Nothing is sent anywhere until you ask, and nothing is applied without your acceptance.</p>
 <h2 id="choose-a-provider">Choose a provider</h2>
-<p>Open Settings &gt; AI (Tools &gt; Settings…, <code>⌘,</code>):</p>
+<p>Open Settings &gt; AI (Cold Open &gt; Settings…, <code>⌘,</code>):</p>
 <table>
 <thead>
 <tr>
@@ -13,7 +13,7 @@
 </tr>
 </thead>
 <tbody><tr>
-<td>Local model (Ollama)</td>
+<td>AI on this Mac (Ollama)</td>
 <td>Runs on this Mac. Nothing leaves it.</td>
 <td>Free. Cold Open can install the local runtime and model; an existing Ollama installation also works.</td>
 </tr>
@@ -50,11 +50,11 @@
 <p>The sheet reports when the chosen provider is ready. Choose Done, then continue your request. The assistant and breakdown suggestions retry the pending request after setup. Not now closes the sheet; writing stays available. Closing the sheet during a download leaves the download running.</p>
 <p>Nothing downloads or changes provider until you choose it. AI setup is separate from microphone preparation and table-read voice packs.</p>
 <p>For a different local model or address, open Settings &gt; AI &gt; Advanced. Choose an installed local model, then Test connection.</p>
-<p>The status line reports readiness. &quot;Provider reports ready&quot; means the server answered; an individual request can still fail or hit a plan&#39;s usage limit.</p>
+<p>Choose Test connection in Settings &gt; AI to check the selected provider. Settings &gt; Local features also shows a readiness summary (&quot;Provider reports ready&quot; means the server answered; an individual request can still fail or hit a plan&#39;s usage limit).</p>
 <p><img src="images/settings-ai.png" alt="AI settings"></p>
 <h2 id="ask-about-the-script">Ask about the script</h2>
 <p>Tools &gt; Ask About the Script… opens the Ask panel. It reads your scenes, searches and looks up characters one step at a time; the note under each answer counts what it used. Quick prompts handle common jobs: Summarize scene, Check continuity across the script.</p>
-<p>Tools &gt; Notes on This Scene and Tools &gt; Summarize This Scene work on the current scene directly.</p>
+<p>Tools &gt; Notes on This Scene, Tools &gt; Summarize This Scene, and Tools &gt; Find Continuity Issues run those checks directly from the menu.</p>
 <h2 id="proofreading">Proofreading</h2>
 <p>The Proofread panel (View &gt; Show Proofread) checks as you write and only suggests. Nothing changes until you accept.</p>
 <p>Its checks, each switchable in Settings &gt; AI: character names, script structure, punctuation, spacing, repeated words, capitals and spelling. Tools &gt; Check Scene with AI and Check Script with AI run a full pass on demand; Tools &gt; Next Proofreading Suggestion (<code>⌘;</code>) walks the results.</p>

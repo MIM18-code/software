@@ -45,10 +45,10 @@ Cold Open costs nothing and no account is needed. Writing, saving and exports wo
 1. Open Cold Open.
 2. Press `⌘N` (File > New) to start a new script.
 3. Type a scene heading, for example `INT. KITCHEN - NIGHT`.
-4. Press Return twice. The new paragraph is Action. Type a line of action.
+4. Press Return once. The new paragraph is Action. Type a line of action.
 5. Press Return, then `⌘3`. The paragraph becomes a Character cue. Type `DANA`.
 6. Press Return once. The paragraph becomes Dialogue. Type the speech.
-7. Repeat with any element from the Script panel: Scene Heading `⌘1`, Action `⌘2`, Character `⌘3`, Parenthetical `⌘4`, Dialogue `⌘5`, Transition `⌘6`, Shot `⌘7`, General `⌘0`.
+7. Repeat with any element from the Format menu or the element picker in the top toolbar: Scene Heading `⌘1`, Action `⌘2`, Character `⌘3`, Parenthetical `⌘4`, Dialogue `⌘5`, Transition `⌘6`, Shot `⌘7`, General `⌘0`.
 8. Press `⌘S` (File > Save), name the file, and save it.
 
 Cold Open's own `.screenplay` format saves revision colors, tags, scene number locks, notes, structure points and a history identifier. History snapshots stay separately on this Mac; copying the screenplay alone does not transfer those saved versions. `.fdx` keeps Final Draft's data. `.fountain` keeps plain text only.
