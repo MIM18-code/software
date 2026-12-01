@@ -16,7 +16,7 @@ Cold Open is in beta. This guide covers 0.1.0 beta 17, including bundled offline
 | [Script notes and project material](script-notes.md) | Script notes that reach Final Draft, plus notes, bookmarks, cuts, alternatives. |
 | [Reports and sides](reports.md) | The nine reports, their exports, and scene sides. |
 | [Breakdown tagging](breakdown.md) | Tag cast, props, wardrobe and more; suggestions; tag review. |
-| [Exports](exports.md) | PDF, FDX, Fountain, Movie Magic `.sex`, delivery PDFs with watermarks, actor sides. |
+| [Exports](exports.md) | PDF, FDX, Fountain, Movie Magic `.sex`, delivery PDFs with watermarks, actor sides, and exports from Terminal. |
 | [Table read and voice packs](table-read.md) | Read the script aloud, download voices, cast and lock voices, export audio. |
 | [The assistant and AI setup](ai.md) | Ollama, ChatGPT plan or an API key; ask, proofread, complete sentences. |
 | [Co-writing](co-writing.md) | Share a live draft on one network, over Tailscale, or through your own relay. |

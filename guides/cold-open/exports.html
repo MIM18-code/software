@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Exports: PDF, FDX, Fountain, Movie Magic, delivery PDFs and actor sides · Cold Open</title><link rel="stylesheet" href="guide.css"></head>
 <body><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="index.html">Cold Open user guide</a><a href="https://mindinmotionsoftware.com/#cold-open">Get Cold Open</a><a href="https://mindinmotionsoftware.com/downloads/ColdOpen-user-guide.zip" download>Download complete guide</a></header><div class="layout"><nav aria-label="Guide pages"><details><summary>Guide pages</summary><ul><li><a href="index.html">Guide home</a></li><li><a href="ai.html">The assistant and AI setup</a></li><li><a href="backlot.html">Handoff to Backlot</a></li><li><a href="breakdown.html">Breakdown tagging</a></li><li><a href="co-writing.html">Co-writing</a></li><li><a href="dictation.html">Format Draft and dictation</a></li><li><a aria-current="page" href="exports.html">Exports: PDF, FDX, Fountain, Movie Magic, delivery PDFs and actor sides</a></li><li><a href="getting-started.html">Getting started with Cold Open</a></li><li><a href="how-do-i.html">How do I…?</a></li><li><a href="phone.html">The phone remote</a></li><li><a href="reports.html">Reports and sides</a></li><li><a href="scenes-and-views.html">Scenes, the navigator, and views</a></li><li><a href="script-notes.html">Script notes and project material</a></li><li><a href="settings.html">Settings</a></li><li><a href="table-read.html">Table read and voice packs</a></li><li><a href="title-page-and-revisions.html">Title page, revisions, and locked scene numbers</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li><li><a href="writing.html">Writing and formatting</a></li><li><a href="videos/index.html">Video walkthroughs</a></li></ul></details></nav><main id="content"><h1 id="exports-pdf-fdx-fountain-movie-magic-delivery-pdfs-and-actor-sides">Exports: PDF, FDX, Fountain, Movie Magic, delivery PDFs and actor sides</h1>
-<p>Everything lives in the File menu.</p>
+<p>Everything lives in the File menu, except exports from Terminal at the end of this page.</p>
 <h2 id="exchange-formats">Exchange formats</h2>
 <table>
 <thead>
@@ -57,6 +57,24 @@
 <p>Source page positions and scene numbers are preserved, and excluded material is omitted rather than covered up. For a full draft with its title page and production revision controls, use the normal Export PDF….</p>
 <p>The compact actor booklet, when you choose it, repaginates and carries original scene and page references so the actor can find their page in the shooting script.</p>
 <p>PDF rendering uses this Mac&#39;s fonts. If you deliver in a script with non-Latin text, review the shaping and any font substitution before sending it out.</p>
+<h2 id="export-from-terminal">Export from Terminal</h2>
+<p>From Cold Open 0.1.0 beta 22, <code>cold-open export</code> converts a script to PDF, FDX or Fountain without opening a window. Use it in a script, a batch job or a coding agent. It runs beside an open copy of Cold Open and doesn&#39;t touch its settings or recent files.</p>
+<p>Homebrew installs the <code>cold-open</code> command with the app. If you installed from the DMG, link it once:</p>
+<pre><code class="language-bash">mkdir -p ~/.local/bin
+ln -s &quot;/Applications/Cold Open.app/Contents/Resources/bin/cold-open&quot; ~/.local/bin/cold-open
+</code></pre>
+<p><code>~/.local/bin</code> must be on your <code>PATH</code>. Then:</p>
+<pre><code class="language-bash">cold-open export &quot;My Script.fdx&quot; --pdf &quot;My Script.pdf&quot;
+cold-open export draft.fountain --fdx draft.fdx --pdf draft.pdf --no-title-page
+cold-open export draft.screenplay --pdf blue-pages.pdf --revised-only
+</code></pre>
+<p>The PDF is the same one File &gt; Export PDF… makes. Its options match Settings &gt; Printing: <code>--title-page</code> or <code>--no-title-page</code>, <code>--scene-numbers both|left|right|none</code>, <code>--revised-only</code>, <code>--paper letter|a4</code>, <code>--header TEXT</code>, <code>--no-revision-marks</code> and <code>--revision-colors</code>. Anything you leave out uses the default, not your saved settings.</p>
+<ul>
+<li>An existing file is never replaced unless you add <code>--force</code>.</li>
+<li>When Courier can&#39;t print a character, the command names it and uses a system font, as the app does. Add <code>--no-system-fonts</code> to stop instead.</li>
+<li><code>--json</code> prints the result, with page counts, for another program to read.</li>
+<li><code>cold-open --help</code> lists the options and exit codes.</li>
+</ul>
 <h2 id="full-path-summary">Full path summary</h2>
 <p>A production workflow looks like this:</p>
 <ol>

@@ -1,6 +1,6 @@
 # Exports: PDF, FDX, Fountain, Movie Magic, delivery PDFs and actor sides
 
-Everything lives in the File menu.
+Everything lives in the File menu, except exports from Terminal at the end of this page.
 
 ## Exchange formats
 
@@ -42,6 +42,32 @@ Source page positions and scene numbers are preserved, and excluded material is 
 The compact actor booklet, when you choose it, repaginates and carries original scene and page references so the actor can find their page in the shooting script.
 
 PDF rendering uses this Mac's fonts. If you deliver in a script with non-Latin text, review the shaping and any font substitution before sending it out.
+
+## Export from Terminal
+
+From Cold Open 0.1.0 beta 22, `cold-open export` converts a script to PDF, FDX or Fountain without opening a window. Use it in a script, a batch job or a coding agent. It runs beside an open copy of Cold Open and doesn't touch its settings or recent files.
+
+Homebrew installs the `cold-open` command with the app. If you installed from the DMG, link it once:
+
+```bash
+mkdir -p ~/.local/bin
+ln -s "/Applications/Cold Open.app/Contents/Resources/bin/cold-open" ~/.local/bin/cold-open
+```
+
+`~/.local/bin` must be on your `PATH`. Then:
+
+```bash
+cold-open export "My Script.fdx" --pdf "My Script.pdf"
+cold-open export draft.fountain --fdx draft.fdx --pdf draft.pdf --no-title-page
+cold-open export draft.screenplay --pdf blue-pages.pdf --revised-only
+```
+
+The PDF is the same one File > Export PDF… makes. Its options match Settings > Printing: `--title-page` or `--no-title-page`, `--scene-numbers both|left|right|none`, `--revised-only`, `--paper letter|a4`, `--header TEXT`, `--no-revision-marks` and `--revision-colors`. Anything you leave out uses the default, not your saved settings.
+
+- An existing file is never replaced unless you add `--force`.
+- When Courier can't print a character, the command names it and uses a system font, as the app does. Add `--no-system-fonts` to stop instead.
+- `--json` prints the result, with page counts, for another program to read.
+- `cold-open --help` lists the options and exit codes.
 
 ## Full path summary
 
