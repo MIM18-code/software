@@ -11,6 +11,7 @@ Open the Breakdown panel (View > Show Breakdown) to work scene by scene, or tag 
 1. Select the text in the script, for example the word "revolver" in an action line.
 2. Choose Tools > Tag Selected Text….
 3. Pick a Category: Cast Members, Background Actors, Stunts, Vehicles, Props, Special Effects, Wardrobe, Makeup/Hair, Animals, Music, Sound, Set Dressing, Visual Effects, Miscellaneous.
+   There is no Location category: Cold Open reads locations from scene headings, for the Locations report and scheduling exports.
 4. Give the element a name.
 5. Optionally tick Replace other tags inside this selection.
 6. Choose Apply breakdown tag.
