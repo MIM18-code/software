@@ -1,15 +1,15 @@
 {
   "_comment": "Fallback release facts written into the pages. The pages also read the newest GitHub release when they load, so these only show when GitHub cannot be reached. After a release: edit the app's entry, run `python3 scripts/build-site.py`, commit.",
   "cold-open": {
-    "version": "0.1.0 beta 23",
+    "version": "0.1.0 beta 24",
     "size": "718 MB",
-    "dmg": "https://github.com/MIM18-code/cold-open/releases/download/v0.1.0-beta.23/ColdOpen-0.1.0-beta.23.dmg",
-    "dmg_file": "ColdOpen-0.1.0-beta.23.dmg",
-    "sha256": "42b7893b52e3c5bff9de6de097fd43aa0d90e9d401e7fea63bab4f4834d0348c",
-    "release": "https://github.com/MIM18-code/cold-open/releases/tag/v0.1.0-beta.23",
-    "source": "https://github.com/MIM18-code/cold-open/releases/download/v0.1.0-beta.23/ColdOpen-0.1.0-beta.23-source.tar.gz",
+    "dmg": "https://github.com/MIM18-code/cold-open/releases/download/v0.1.0-beta.24/ColdOpen-0.1.0-beta.24.dmg",
+    "dmg_file": "ColdOpen-0.1.0-beta.24.dmg",
+    "sha256": "2c03d5786dd99160dc899d3c9c6d91ed42bb53fe607ab8fe076a06798bd83ebf",
+    "release": "https://github.com/MIM18-code/cold-open/releases/tag/v0.1.0-beta.24",
+    "source": "https://github.com/MIM18-code/cold-open/releases/download/v0.1.0-beta.24/ColdOpen-0.1.0-beta.24-source.tar.gz",
     "source_note": "7.1 MB",
-    "sums": "https://github.com/MIM18-code/cold-open/releases/download/v0.1.0-beta.23/SHA256SUMS"
+    "sums": "https://github.com/MIM18-code/cold-open/releases/download/v0.1.0-beta.24/SHA256SUMS"
   },
   "backlot": {
     "version": "0.7.0 beta 8",
