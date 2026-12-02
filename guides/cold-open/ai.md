@@ -47,7 +47,7 @@ Tools > Notes on This Scene, Tools > Summarize This Scene, and Tools > Find Cont
 
 The Proofread panel (View > Show Proofread) checks as you write and only suggests. Nothing changes until you accept.
 
-Its checks, each switchable in Settings > AI: character names, script structure, punctuation, spacing, repeated words, capitals and spelling. Tools > Check Scene with AI and Check Script with AI run a full pass on demand; Tools > Next Proofreading Suggestion (`⌘;`) walks the results.
+Its checks, each switchable in Settings > AI: character names, script structure, punctuation, spacing, repeated words, capitals and spelling. Tools > Check Scene with AI and Check Script with AI run a full pass on demand; Tools > Next Proofreading Suggestion (`⌘;`) walks the results. With AI on this Mac, that pass looks for typos only, because small local models report continuity problems that aren't there. ChatGPT or an API key also checks continuity.
 
 ## Sentence completion
 
