@@ -31,23 +31,23 @@
     "release": "https://github.com/MIM18-code/dumptruck/releases/tag/v0.6.6-beta"
   },
   "lacquer": {
-    "version": "0.2.2 beta",
-    "size": "26 MB",
-    "dmg": "https://github.com/MIM18-code/lacquer/releases/download/v0.2.2-beta/Lacquer-0.2.2-arm64.dmg",
-    "dmg_file": "Lacquer-0.2.2-arm64.dmg",
-    "sha256": "55b6d14b38af399a5e3073912bca539b44570f233c12b3d602b037dad68a6b9f",
-    "release": "https://github.com/MIM18-code/lacquer/releases/tag/v0.2.2-beta",
-    "source": "https://github.com/MIM18-code/lacquer/releases/download/v0.2.2-beta/Lacquer-0.2.2-source.tar.gz",
-    "source_note": "20 MB",
-    "sums": "https://github.com/MIM18-code/lacquer/releases/download/v0.2.2-beta/SHA256SUMS"
+    "version": "0.3.0 beta",
+    "size": "27 MB",
+    "dmg": "https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/Lacquer-0.3.0-arm64.dmg",
+    "dmg_file": "Lacquer-0.3.0-arm64.dmg",
+    "sha256": "2c17d6513041c910a72966b0065d509b0e2ea6d99ee1caf65431e68ba66911ea",
+    "release": "https://github.com/MIM18-code/lacquer/releases/tag/v0.3.0-beta",
+    "source": "https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/Lacquer-0.3.0-source.tar.gz",
+    "source_note": "19 MB",
+    "sums": "https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/SHA256SUMS"
   },
   "writers-block": {
-    "version": "0.3.1 beta",
+    "version": "0.3.2 beta",
     "size": "166 MB",
-    "dmg": "https://github.com/MIM18-code/writers-block-releases/releases/download/v0.3.1-beta/WritersBlock-0.3.1-arm64.dmg",
-    "dmg_file": "WritersBlock-0.3.1-arm64.dmg",
-    "sha256": "a1f4284359191548791b4bcb5e68ab6f4d4e2c43dd1e26fc3d5106b17b45bc7f",
-    "release": "https://github.com/MIM18-code/writers-block-releases/releases/tag/v0.3.1-beta",
-    "sums": "https://github.com/MIM18-code/writers-block-releases/releases/download/v0.3.1-beta/SHA256SUMS"
+    "dmg": "https://github.com/MIM18-code/writers-block-releases/releases/download/v0.3.2-beta/WritersBlock-0.3.2-arm64.dmg",
+    "dmg_file": "WritersBlock-0.3.2-arm64.dmg",
+    "sha256": "f5b8d771db1db6a9cccebb1aa25a9829987c5f312fe7891194395dd06900ca93",
+    "release": "https://github.com/MIM18-code/writers-block-releases/releases/tag/v0.3.2-beta",
+    "sums": "https://github.com/MIM18-code/writers-block-releases/releases/download/v0.3.2-beta/SHA256SUMS"
   }
 }

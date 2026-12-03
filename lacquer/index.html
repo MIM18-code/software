@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='3' width='28' height='6' fill='%234CC97A'/%3E%3Crect x='2' y='10' width='28' height='6' fill='%236FA0FF'/%3E%3Crect x='2' y='17' width='28' height='6' fill='%23F7BF34'/%3E%3Crect x='2' y='24' width='28' height='6' fill='%23F4705C'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/site.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "MindInMotion", "url": "https://mindinmotionsoftware.com/", "logo": "https://mindinmotionsoftware.com/assets/dumptruck-512.png"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Lacquer", "description": "Lacquer is a free, open-source Blu-ray authoring app for Mac. Turn a ProRes or H.264 master into a Blu-ray disc, ISO or BDMV folder with menus.", "url": "https://mindinmotionsoftware.com/lacquer/", "applicationCategory": "MultimediaApplication", "operatingSystem": "macOS 13 Ventura or later (Apple Silicon)", "softwareVersion": "0.2.2 beta", "downloadUrl": "https://github.com/MIM18-code/lacquer/releases/download/v0.2.2-beta/Lacquer-0.2.2-arm64.dmg", "license": "https://spdx.org/licenses/GPL-3.0-only.html", "image": "https://mindinmotionsoftware.com/assets/lacquer-512.png", "screenshot": "https://mindinmotionsoftware.com/assets/shots/lacquer-1600.webp", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "MindInMotion", "url": "https://mindinmotionsoftware.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Lacquer", "description": "Lacquer is a free, open-source Blu-ray authoring app for Mac. Turn a ProRes or H.264 master into a Blu-ray disc, ISO or BDMV folder with menus.", "url": "https://mindinmotionsoftware.com/lacquer/", "applicationCategory": "MultimediaApplication", "operatingSystem": "macOS 13 Ventura or later (Apple Silicon)", "softwareVersion": "0.3.0 beta", "downloadUrl": "https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/Lacquer-0.3.0-arm64.dmg", "license": "https://spdx.org/licenses/GPL-3.0-only.html", "image": "https://mindinmotionsoftware.com/assets/lacquer-512.png", "screenshot": "https://mindinmotionsoftware.com/assets/shots/lacquer-1600.webp", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "MindInMotion", "url": "https://mindinmotionsoftware.com/"}}</script>
 </head>
 <body style="--tape: var(--red)">
 <div class="wrap">
@@ -29,12 +29,12 @@
     <h1><span class="name">Lacquer</span> <span class="what">Free Blu-ray authoring for Mac, with menus</span></h1>
     <p class="lede">Lacquer is for filmmakers who need a Blu-ray of the finished film for a festival, a buyer or a duplicator. Give it the ProRes, DNxHR, H.264 or HEVC master you exported and it makes the disc, with an on-screen menu if you want one. It writes a BDMV folder to burn, a disc image you can upload to a duplicator, or an M2TS for Toast. It sets the bitrate to fill the disc and warns you before it starts if anything is off.</p>
     <div class="actions">
-      <a class="button" data-app="lacquer" data-href="dmg" href="https://github.com/MIM18-code/lacquer/releases/download/v0.2.2-beta/Lacquer-0.2.2-arm64.dmg">Download <small><span data-app="lacquer" data-field="size">26 MB</span></small></a>
+      <a class="button" data-app="lacquer" data-href="dmg" href="https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/Lacquer-0.3.0-arm64.dmg">Download <small><span data-app="lacquer" data-field="size">27 MB</span></small></a>
       
     </div>
-    <p class="fineprint">Version <span data-app="lacquer" data-field="version">0.2.2 beta</span>. macOS 13 Ventura or later, Apple Silicon. Free, GPL-3.0. <a href="#install">Other ways to install</a></p>
+    <p class="fineprint">Version <span data-app="lacquer" data-field="version">0.3.0 beta</span>. macOS 13 Ventura or later, Apple Silicon. Free, GPL-3.0. <a href="#install">Other ways to install</a></p>
   </header>
-  <figure class="shot"><img src="../assets/shots/lacquer-1600.webp" srcset="../assets/shots/lacquer-800.webp 800w, ../assets/shots/lacquer-1600.webp 1600w" sizes="(max-width: 1100px) 94vw, 1044px" width="1600" height="1093" alt="Lacquer&#x27;s window: disc size, video format, audio and chapter settings on the left, and a queued master on the right." fetchpriority="high"></figure>
+  <figure class="shot"><img src="../assets/shots/lacquer-1600.webp" srcset="../assets/shots/lacquer-800.webp 800w, ../assets/shots/lacquer-1600.webp 1600w" sizes="(max-width: 1100px) 94vw, 1044px" width="1600" height="1112" alt="Lacquer&#x27;s window: disc, video, audio and chapter settings on the left, and a queue of films on the right with one encoding and one waiting for a fix." fetchpriority="high"></figure>
   <main class="page">
     <p class="note">Menus are checked with libbluray, the library VLC uses to play Blu-ray menus, but players differ. Burn one disc and try it on your own player before sending a run to a duplicator.</p>
     <section aria-labelledby="features-title">
@@ -46,7 +46,7 @@
         <div><dt>Disc size</dt><dd>Pick BD-25 or BD-50 and Lacquer sets the video bitrate from the running time. A film that can't fit is caught before encoding, not after.</dd></div>
         <div><dt>Subtitles and chapters</dt><dd>Add an .srt and viewers can turn the subtitles on and off. Chapter stops go every 5 or 10 minutes or wherever you list them, and each one lands on its exact frame.</dd></div>
         <div><dt>HDR and older footage</dt><dd>HDR masters are tonemapped to standard Rec.709, SD footage gets its color converted, and interlaced sources are deinterlaced before scaling.</dd></div>
-        <div><dt>Queue and job log</dt><dd>Queue several films and leave them running: the Mac stays awake, and Stop deletes a half-made disc. Each job writes a log next to its output with every command it ran, so a problem disc can be traced. A headless mode runs the same encodes from Terminal.</dd></div>
+        <div><dt>Queue and job log</dt><dd>Queue several films and leave them running: the Mac stays awake, you get a notification when they're done, and the queue is still there if you quit and come back. Stop asks before it deletes a half-made disc. Each job writes a log next to its output with every command it ran, so a problem disc can be traced. A headless mode runs the same encodes from Terminal.</dd></div>
       </dl>
     </section>
     <section aria-labelledby="clips-title">
@@ -58,7 +58,7 @@
 <section aria-labelledby="gallery-title">
       <h2 id="gallery-title">Another screenshot</h2>
       <div class="gallery one">
-        <figure><a href="../assets/shots/lacquer-menu-1440.webp"><img src="../assets/shots/lacquer-menu-720.webp" width="720" height="544" alt="Lacquer screenshot" loading="lazy" decoding="async"></a><figcaption>The menu designer with the Title Card style, on a test-pattern master.</figcaption></figure>
+        <figure><a href="../assets/shots/lacquer-menu-1440.webp"><img src="../assets/shots/lacquer-menu-720.webp" width="720" height="464" alt="Lacquer screenshot" loading="lazy" decoding="async"></a><figcaption>The menu designer with the Full Frame style, previewed the way a TV shows it.</figcaption></figure>
       </div>
     </section>
 <section class="faq" aria-labelledby="faq-title">
@@ -73,15 +73,15 @@
     <section id="install" aria-labelledby="install-title">
       <h2 id="install-title">Install</h2>
       <p>Open the disk image and drag Lacquer to Applications. Needs an Apple Silicon Mac with macOS 13 Ventura or later. FFmpeg and tsMuxeR are built in, so there&#x27;s nothing else to install.</p>
-      <p class="actions"><a class="button" data-app="lacquer" data-href="dmg" href="https://github.com/MIM18-code/lacquer/releases/download/v0.2.2-beta/Lacquer-0.2.2-arm64.dmg">Download <small><span data-app="lacquer" data-field="size">26 MB</span></small></a></p>
+      <p class="actions"><a class="button" data-app="lacquer" data-href="dmg" href="https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/Lacquer-0.3.0-arm64.dmg">Download <small><span data-app="lacquer" data-field="size">27 MB</span></small></a></p>
       <details class="tech">
         <summary>Source code and checksums</summary>
         <ul class="links">
-          <li><a data-app="lacquer" data-href="source" href="https://github.com/MIM18-code/lacquer/releases/download/v0.2.2-beta/Lacquer-0.2.2-source.tar.gz">Source code</a><span class="aside">GPL-3.0, 20 MB</span></li>
-          <li><a data-app="lacquer" data-href="sums" href="https://github.com/MIM18-code/lacquer/releases/download/v0.2.2-beta/SHA256SUMS">SHA-256 checksums</a><span class="aside">App release files</span></li>
-          <li><a data-app="lacquer" data-href="release" href="https://github.com/MIM18-code/lacquer/releases/tag/v0.2.2-beta">Release notes</a><span class="aside">On GitHub</span></li>
+          <li><a data-app="lacquer" data-href="source" href="https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/Lacquer-0.3.0-source.tar.gz">Source code</a><span class="aside">GPL-3.0, 19 MB</span></li>
+          <li><a data-app="lacquer" data-href="sums" href="https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/SHA256SUMS">SHA-256 checksums</a><span class="aside">App release files</span></li>
+          <li><a data-app="lacquer" data-href="release" href="https://github.com/MIM18-code/lacquer/releases/tag/v0.3.0-beta">Release notes</a><span class="aside">On GitHub</span></li>
         </ul>
-        <p class="hash" data-app="lacquer" data-field="sha" data-file="Lacquer-0.2.2-arm64.dmg">DMG SHA-256: 55b6d14b38af399a5e3073912bca539b44570f233c12b3d602b037dad68a6b9f</p>
+        <p class="hash" data-app="lacquer" data-field="sha" data-file="Lacquer-0.3.0-arm64.dmg">DMG SHA-256: 2c17d6513041c910a72966b0065d509b0e2ea6d99ee1caf65431e68ba66911ea</p>
       </details>
     </section>
   </main>

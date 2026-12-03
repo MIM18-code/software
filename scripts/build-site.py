@@ -199,7 +199,7 @@ APPS = {
         "what": "Free Blu-ray authoring for Mac, with menus",
         "tagline": "Turns your finished film master into a Blu-ray.",
         "summary": "Lacquer takes the ProRes, DNxHR, H.264 or HEVC master you exported and makes a Blu-ray from it, with an on-screen menu, chapters and subtitles if you want them. It writes a BDMV folder to burn, a disc image for a duplicator, or an M2TS for Toast.",
-        "shot_alt": "Lacquer's window: disc size, video format, audio and chapter settings on the left, and a queued master on the right.",
+        "shot_alt": "Lacquer's window: disc, video, audio and chapter settings on the left, and a queue of films on the right with one encoding and one waiting for a fix.",
         "lede": "Lacquer is for filmmakers who need a Blu-ray of the finished film for a festival, a buyer or a duplicator. Give it the ProRes, DNxHR, H.264 or HEVC master you exported and it makes the disc, with an on-screen menu if you want one. It writes a BDMV folder to burn, a disc image you can upload to a duplicator, or an M2TS for Toast. It sets the bitrate to fill the disc and warns you before it starts if anything is off.",
         "note": "Menus are checked with libbluray, the library VLC uses to play Blu-ray menus, but players differ. Burn one disc and try it on your own player before sending a run to a duplicator.",
         "features": [
@@ -209,13 +209,13 @@ APPS = {
             ("Disc size", "Pick BD-25 or BD-50 and Lacquer sets the video bitrate from the running time. A film that can't fit is caught before encoding, not after."),
             ("Subtitles and chapters", "Add an .srt and viewers can turn the subtitles on and off. Chapter stops go every 5 or 10 minutes or wherever you list them, and each one lands on its exact frame."),
             ("HDR and older footage", "HDR masters are tonemapped to standard Rec.709, SD footage gets its color converted, and interlaced sources are deinterlaced before scaling."),
-            ("Queue and job log", "Queue several films and leave them running: the Mac stays awake, and Stop deletes a half-made disc. Each job writes a log next to its output with every command it ran, so a problem disc can be traced. A headless mode runs the same encodes from Terminal."),
+            ("Queue and job log", "Queue several films and leave them running: the Mac stays awake, you get a notification when they're done, and the queue is still there if you quit and come back. Stop asks before it deletes a half-made disc. Each job writes a log next to its output with every command it ran, so a problem disc can be traced. A headless mode runs the same encodes from Terminal."),
         ],
         "clips": [
             ("disc", "Adding a menu and starting the encode"),
         ],
         "gallery": [
-            ("menu", "The menu designer with the Title Card style, on a test-pattern master."),
+            ("menu", "The menu designer with the Full Frame style, previewed the way a TV shows it."),
         ],
         "install_note": "Open the disk image and drag Lacquer to Applications. Needs an Apple Silicon Mac with macOS 13 Ventura or later. FFmpeg and tsMuxeR are built in, so there's nothing else to install.",
         "faq": [
