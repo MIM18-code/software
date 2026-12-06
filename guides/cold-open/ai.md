@@ -1,6 +1,6 @@
 # The assistant and AI setup
 
-Cold Open can ask questions about your script, proofread as you write, and complete sentences. Every one of these is optional: writing, saving and exports work with no AI at all. Nothing is sent anywhere until you ask, and nothing is applied without your acceptance.
+Cold Open can ask questions about your script, proofread as you write, and complete sentences. When you choose a cloud provider here, Dictate, Format Draft, Auto-format, and iPhone dictation also use it by default unless you pick "Only a model on this Mac" in Settings > Dictation. Every AI feature is optional: writing, saving, and exports work with no AI at all. Ask, proofreading, and completions never change your script without your approval. Auto-format (off by default) sends incoming text and applies formatting automatically when turned on, and opening the Phone panel formats incoming uncued iPhone dictation and scene suggestions for review in the inbox before you apply them.
 
 ## Choose a provider
 
@@ -24,8 +24,6 @@ Choose one route:
 
 - Use your ChatGPT plan: choose Sign in with ChatGPT and complete the browser sign-in. If already signed in, choose Use ChatGPT. Eligible requests use your plan after you enable plan usage.
 - Run on this Mac: choose Set up local AI for me if the tools are missing or stopped. Cold Open installs and starts the runtime and gets a model if needed. Allow about 4 GB for the runtime and model download. If Ollama is already running without a model, choose Download writing model. Pause keeps completed model files; Resume model download continues a paused model download. If local AI is already ready while another provider is selected, choose Use AI on this Mac.
-
-The public beta 8 release has the earlier local setup buttons: Download Ollama opens its installer page, Start Ollama starts an installed app, and Download (3.3 GB) gets the model. The newer setup shown above performs those steps for you.
 
 The sheet reports when the chosen provider is ready. Choose Done, then continue your request. The assistant and breakdown suggestions retry the pending request after setup. Not now closes the sheet; writing stays available. Closing the sheet during a download leaves the download running.
 

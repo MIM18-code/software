@@ -6,14 +6,14 @@
 <h2 id="connect-at-home-wi-fi">Connect at home (Wi-Fi)</h2>
 <ol>
 <li>Connect the Mac and iPhone to the same Wi-Fi.</li>
-<li>Open Tools &gt; Phone Companion… and choose the Wi-Fi interface under Connect through.</li>
+<li>Open Tools &gt; Phone Companion… and choose Home network under Connect through.</li>
 <li>Choose Start phone pairing….</li>
 <li>In Cold Open on the iPhone, tap <strong>Pair</strong> at the top left (or swipe left), then tap <strong>Scan code</strong> and point at the QR code on the Mac. Or choose <strong>Copy app pairing code</strong> on the Mac and <strong>Paste a pairing code</strong> on the phone.</li>
 </ol>
 <p>A pairing made this way works only while the iPhone is on the same network as the Mac, which usually means your home Wi-Fi. To keep working after you leave the house, pair through Tailscale instead (next section). That pairing works at home too.</p>
 <p>The link is encrypted automatically. The QR code carries a secret that never crosses the network, and both devices encrypt everything they send with keys made from it. There is no certificate to install and nothing to choose. Keep the QR code and the copied pairing code private: whoever has one can read the script while the pairing lasts.</p>
 <p>A one-off pairing expires after two hours; tick Remember this iPhone to survive restarts. A remembered iPhone uses a fixed port, shown under Advanced; keep it unchanged while the phone is remembered.</p>
-<p>If the iPhone answers a fresh code with &quot;Scan the code in the Mac’s Phone panel&quot;, update Cold Open on the iPhone. An iPhone that an earlier Cold Open remembered over Wi-Fi no longer connects, because that pairing was not encrypted. The Mac lists it with &quot;Pair this iPhone again&quot;: pair it again, then revoke the old entry. Takes still waiting on that iPhone can be sent to the Mac by AirDrop first.</p>
+<p>If the iPhone answers a fresh code with &quot;Scan the code in the Mac&#39;s Phone panel&quot;, update Cold Open on the iPhone. An iPhone that an earlier Cold Open remembered over Wi-Fi no longer connects, because that pairing was not encrypted. The Mac lists it with &quot;Pair this iPhone again&quot;: pair it again, then revoke the old entry. Takes still waiting on that iPhone can be sent to the Mac by AirDrop first.</p>
 <h3 id="the-table-read-page-in-safari">The table-read page in Safari</h3>
 <p>The Phone panel can also make a link to a page in Safari that reads the table read aloud and controls the Mac&#39;s. A web page cannot use the encrypted link. Over Tailscale the page is served over HTTPS: choose Copy Safari link. On home Wi-Fi the page is off unless you open Advanced and tick Also make a Safari link (not encrypted) before a one-off pairing. Anyone on that Wi-Fi could then read what the page shows and sends. The iPhone app&#39;s link stays encrypted either way.</p>
 <p>The page keeps working when the script changes on the Mac. Its playback buttons carry on, and a note you send goes through as long as its passage still has the same words. If the words changed, the page keeps your text and asks you to attach it to a passage again.</p>
@@ -48,7 +48,7 @@
 </ol>
 <p>Items stay in the Review inbox until you accept or discard them, even after sharing stops.</p>
 <p>The native iPhone app saves unfinished writing on the phone. If the app closes before you send, it reopens your text. If pairing ends while you write, copy your text before pairing again.</p>
-<p>Tools &gt; Stop One-Off Phone Link ends a one-off pairing. Remembered iPhones stay connected; to remove one, choose Revoke beside it. The Connect through drop-down at the top of the panel chooses the path: Tailscale, or a named Wi-Fi interface with its address.</p>
+<p>Tools &gt; Stop One-Off Phone Link ends a one-off pairing. Remembered iPhones stay connected; to remove one, choose Revoke beside it. The Connect through drop-down at the top of the panel chooses the path: Tailscale, or Home network with its address (and interface name if the Mac has more than one).</p>
 <h2 id="limits-worth-knowing">Limits worth knowing</h2>
 <ul>
 <li>Opening another document ends a one-off link; a remembered iPhone resumes when its script is open again.</li>
