@@ -2,7 +2,7 @@
 
 Cold Open is a free, open-source screenwriting app for Apple silicon Macs (macOS 14+). It writes screenplays with Final Draft's elements and pagination, works with Final Draft and Fountain files, and shares one live script with co-writers, an iPhone and the Backlot production app.
 
-Cold Open is in beta. This guide covers 0.1.0 beta 35, including bundled offline Parakeet dictation, configurable cloud or local draft formatting with Auto-format and CHECK notes, and the current AI setup, Backlot and co-writing screens. Some recordings show earlier screens, which the guide identifies.
+Cold Open is in beta. This guide covers 0.1.0 beta 36, including bundled offline Parakeet dictation, cloud or local draft formatting with Auto-format, and the current AI setup, Backlot and co-writing screens. Some recordings show earlier screens, which the guide identifies.
 
 ## Pages
 
