@@ -7,7 +7,7 @@ Tools > Phone Companion… opens the Phone panel.
 ## Connect at home (Wi-Fi)
 
 1. Connect the Mac and iPhone to the same Wi-Fi.
-2. Open Tools > Phone Companion… and choose the Wi-Fi interface under Connect through.
+2. Open Tools > Phone Companion… and choose Home network under Connect through.
 3. Choose Start phone pairing….
 4. In Cold Open on the iPhone, tap **Pair** at the top left (or swipe left), then tap **Scan code** and point at the QR code on the Mac. Or choose **Copy app pairing code** on the Mac and **Paste a pairing code** on the phone.
 
@@ -17,7 +17,7 @@ The link is encrypted automatically. The QR code carries a secret that never cro
 
 A one-off pairing expires after two hours; tick Remember this iPhone to survive restarts. A remembered iPhone uses a fixed port, shown under Advanced; keep it unchanged while the phone is remembered.
 
-If the iPhone answers a fresh code with "Scan the code in the Mac’s Phone panel", update Cold Open on the iPhone. An iPhone that an earlier Cold Open remembered over Wi-Fi no longer connects, because that pairing was not encrypted. The Mac lists it with "Pair this iPhone again": pair it again, then revoke the old entry. Takes still waiting on that iPhone can be sent to the Mac by AirDrop first.
+If the iPhone answers a fresh code with "Scan the code in the Mac's Phone panel", update Cold Open on the iPhone. An iPhone that an earlier Cold Open remembered over Wi-Fi no longer connects, because that pairing was not encrypted. The Mac lists it with "Pair this iPhone again": pair it again, then revoke the old entry. Takes still waiting on that iPhone can be sent to the Mac by AirDrop first.
 
 ### The table-read page in Safari
 
@@ -64,7 +64,7 @@ Items stay in the Review inbox until you accept or discard them, even after shar
 
 The native iPhone app saves unfinished writing on the phone. If the app closes before you send, it reopens your text. If pairing ends while you write, copy your text before pairing again.
 
-Tools > Stop One-Off Phone Link ends a one-off pairing. Remembered iPhones stay connected; to remove one, choose Revoke beside it. The Connect through drop-down at the top of the panel chooses the path: Tailscale, or a named Wi-Fi interface with its address.
+Tools > Stop One-Off Phone Link ends a one-off pairing. Remembered iPhones stay connected; to remove one, choose Revoke beside it. The Connect through drop-down at the top of the panel chooses the path: Tailscale, or Home network with its address (and interface name if the Mac has more than one).
 
 ## Limits worth knowing
 

@@ -11,19 +11,20 @@
 <h2 id="the-ai-provider-is-not-ready">The AI provider is not ready</h2>
 <ol>
 <li>Settings &gt; AI: choose Test connection. Settings &gt; Local features shows whether each provider reports ready; a ready provider can still fail a request or hit a usage limit.</li>
-<li>Local (Ollama): choose Tools &gt; Set up AI… &gt; Set up local AI for me, or Download writing model if Ollama is already running. Earlier beta 8 builds show separate install/start buttons. If using a custom model, check Settings &gt; AI &gt; Advanced; its name must exist in Ollama (<code>ollama list</code> in a terminal shows what is pulled).</li>
+<li>Local (Ollama): choose Tools &gt; Set up AI… &gt; Set up local AI for me, or Download writing model if Ollama is already running. If using a custom model, check Settings &gt; AI &gt; Advanced; its name must exist in Ollama (<code>ollama list</code> in a terminal shows what is pulled).</li>
 <li>ChatGPT: sign in again from Settings &gt; AI if the status is stale; the browser opens, then the connection resumes. Usage limits are your plan&#39;s, not Cold Open&#39;s.</li>
 <li>API keys: check the key and its remaining balance with your provider.</li>
 </ol>
-<p>Nothing switches from local to cloud (or the reverse) by itself; if a provider is down, the feature that used it is down until you pick another provider.</p>
+<p>Apart from draft formatting, which follows Format with under Settings &gt; Dictation, nothing switches from local to cloud (or the reverse) by itself. Even for formatting, if the chosen provider fails partway through a take, Cold Open keeps your text rather than falling back to another model.</p>
 <h2 id="format-draft-says-it-has-no-model">Format Draft says it has no model</h2>
+<p>Format Draft uses your selected AI model when <strong>Settings &gt; Dictation &gt; Format with</strong> is set to &quot;My selected AI model&quot; and a cloud provider is ready in Settings &gt; AI. Otherwise (or when set to &quot;Only a model on this Mac&quot;), it uses the local Ollama model:</p>
 <ol>
 <li>Tools &gt; Manage Local Formatting Models….</li>
-<li>Choose Set up formatting on this Mac… and confirm Download model. In earlier beta 8 builds, install and open Ollama first, then choose Refresh model status.</li>
+<li>Choose Set up formatting on this Mac… and confirm Download model.</li>
 <li>Wait for the formatter download, then choose Pin and use this version for Format Draft. The model manager displays 3.10 GB for the model alone.</li>
 <li>A broken or partial download resumes rather than restarting; Pause cancels Cold Open&#39;s request only.</li>
 </ol>
-<p>Format Draft for pasted text needs no microphone, only this model.</p>
+<p>Format Draft for pasted text needs no microphone, only a ready formatter (your selected AI provider, or this local model).</p>
 <h2 id="dictation-does-not-start">Dictation does not start</h2>
 <ol>
 <li>Settings &gt; Dictation: choose Prepare engine. The app includes Parakeet and loads it locally. Apple speech requires macOS 26 or later and may download the system speech asset for your language; prepare it before going offline.</li>

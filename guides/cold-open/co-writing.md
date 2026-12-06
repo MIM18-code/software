@@ -11,8 +11,6 @@ Cold Open shares the live script with other writers. Everyone edits the same dra
 3. Cold Open opens the session. Under Where is your co-writer?, choose On the same Wi-Fi or local network, or On a different network.
 4. Once the selected route connects, copy the Editing invite privately to your co-writer. They open the link in Cold Open, check the invitation and choose Join. If their messaging app shows plain text, they can paste the link into File > Join Co-writing Session….
 
-Earlier beta 8 builds show invites immediately and use an Invite over choice when Tailscale is available. The newer panel asks for the co-writer's location first.
-
 Connection diagnostics in the panel show the local address versus a live connection, so a no-network situation is visible instead of silent.
 
 ## On the same network
@@ -46,11 +44,11 @@ The Co-writing panel offers Sync Through Folder: save as a `.screenplay` file in
 
 ## Invites and leaving
 
-Use the copy buttons in the Co-writing panel (or Copy Co-writing Invite and Copy Read-only Invite in the Command Palette) to re-copy invites; read-only is what you hand Backlot or an iPhone reader. Stop Sharing ends a session hosted on your Mac. On a team relay, Leave Session disconnects your Mac. Other writers can keep working and the existing invites can still be used.
+Use the copy buttons in the Co-writing panel (or Copy Co-writing Invite and Copy Read-only Invite in the Command Palette) to re-copy invites; read-only is what you hand Backlot or an iPhone reader. Stop Sharing ends a session hosted on your Mac. On a team relay, Leave Session disconnects your Mac. Other writers can keep working and the existing invites can still be used. To return to that session, join with an invite you copied earlier; sharing again starts a new session.
 
 ## One more thing that follows the script
 
-Backlot can follow this same draft as it is written: see "Live script" in the [Backlot pages](backlot.md).
+Backlot can follow this same draft as it is written: hand it the read-only invite from [Invites and leaving](#invites-and-leaving) above. Backlot then shows up in the session as a read-only participant, and the Production changes panel can mark which scenes it has scheduled. The reviewed handoff is in the [Backlot pages](backlot.md).
 
 ## Video walkthrough
 

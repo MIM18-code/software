@@ -11,20 +11,22 @@ Cold Open leaves state readable on purpose: errors stay in a place you can open 
 ## The AI provider is not ready
 
 1. Settings > AI: choose Test connection. Settings > Local features shows whether each provider reports ready; a ready provider can still fail a request or hit a usage limit.
-2. Local (Ollama): choose Tools > Set up AI… > Set up local AI for me, or Download writing model if Ollama is already running. Earlier beta 8 builds show separate install/start buttons. If using a custom model, check Settings > AI > Advanced; its name must exist in Ollama (`ollama list` in a terminal shows what is pulled).
+2. Local (Ollama): choose Tools > Set up AI… > Set up local AI for me, or Download writing model if Ollama is already running. If using a custom model, check Settings > AI > Advanced; its name must exist in Ollama (`ollama list` in a terminal shows what is pulled).
 3. ChatGPT: sign in again from Settings > AI if the status is stale; the browser opens, then the connection resumes. Usage limits are your plan's, not Cold Open's.
 4. API keys: check the key and its remaining balance with your provider.
 
-Nothing switches from local to cloud (or the reverse) by itself; if a provider is down, the feature that used it is down until you pick another provider.
+Apart from draft formatting, which follows Format with under Settings > Dictation, nothing switches from local to cloud (or the reverse) by itself. Even for formatting, if the chosen provider fails partway through a take, Cold Open keeps your text rather than falling back to another model.
 
 ## Format Draft says it has no model
 
+Format Draft uses your selected AI model when **Settings > Dictation > Format with** is set to "My selected AI model" and a cloud provider is ready in Settings > AI. Otherwise (or when set to "Only a model on this Mac"), it uses the local Ollama model:
+
 1. Tools > Manage Local Formatting Models….
-2. Choose Set up formatting on this Mac… and confirm Download model. In earlier beta 8 builds, install and open Ollama first, then choose Refresh model status.
+2. Choose Set up formatting on this Mac… and confirm Download model.
 3. Wait for the formatter download, then choose Pin and use this version for Format Draft. The model manager displays 3.10 GB for the model alone.
 4. A broken or partial download resumes rather than restarting; Pause cancels Cold Open's request only.
 
-Format Draft for pasted text needs no microphone, only this model.
+Format Draft for pasted text needs no microphone, only a ready formatter (your selected AI provider, or this local model).
 
 ## Dictation does not start
 

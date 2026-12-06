@@ -32,9 +32,9 @@ No Tailscale and not on one network? Follow the [self-hosted relay setup](co-wri
 Local, free, private:
 
 1. Tools > Set up AI… > Run on this Mac.
-2. Choose Set up local AI for me, or Download writing model if Ollama is already running. Earlier beta 8 builds show separate Ollama install/start and model download buttons; see [AI setup](ai.md).
+2. Choose Set up local AI for me, or Download writing model if Ollama is already running.
 3. If the model is already ready, choose Use AI on this Mac when offered. Wait for AI on this Mac is ready, then choose Done.
-4. Open Ask (Tools > Ask About the Script…) or request breakdown suggestions. Format Draft has its own pinned-model controls under Tools > Manage Local Formatting Models….
+4. Open Ask (Tools > Ask About the Script…) or request breakdown suggestions. Format Draft and dictation use a ready cloud AI provider when one is selected, or the separate local formatting model under Tools > Manage Local Formatting Models… (change this in Settings > Dictation > Format with).
 
 With your ChatGPT plan:
 
