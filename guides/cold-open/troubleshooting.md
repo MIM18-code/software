@@ -57,6 +57,15 @@ Format Draft for pasted text needs no microphone, only a ready formatter (your s
 3. Paired through Tailscale: check that Tailscale is on and signed in to the same account on the iPhone and on the Mac.
 4. What you wrote is not lost. It waits on the iPhone, or goes to the iCloud Drive folder if you chose one, and sends when the iPhone reaches the Mac again.
 
+## Backlot will not connect or schedule flags are missing
+
+1. "Open this project in Backlot first, then try again." A handoff talks to the running Backlot project. Open that exact project in Backlot, then choose Reconnect in the handoff dialog (or choose `project.json` again).
+2. "That file is not valid JSON" or "This is not a Backlot project file." Select the `project.json` file inside your Backlot project folder, not a script file or unrelated JSON. Cold Open keeps your previous linked project if you pick an invalid file.
+3. "The Backlot project file can't be found." The project folder moved or was renamed. Choose Choose Backlot project… in the Production changes panel (or Settings > AI > Production data) to point at the new location.
+4. "This Backlot is newer than Cold Open knows." Update Cold Open so it matches the newer Backlot project contract.
+5. Apply reviewed import… is disabled. Resolve every unmatched scene in the preview list (match it to an existing scene or choose Create a new scene) and choose Review revised choices so Cold Open gets a fresh preview before applying.
+6. Duplicate scene numbers block preview. Open Production > Scene Number Conflicts… to resolve duplicate scene numbers before sending a draft to Backlot.
+
 ## One scene number, two scenes
 
 1. Production > Scene Number Conflicts….
