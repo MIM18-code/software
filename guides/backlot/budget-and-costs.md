@@ -6,10 +6,11 @@ The Budget view (`⌘4`) plans spending. The Costs view (`⌘5`) records what ac
 
 ## Build the budget
 
-1. Add accounts, then lines under them.
-2. Lines support arithmetic expressions.
-3. Lines can take a global value, for example Shoot days. Changing the global re-prices every line that uses it. The global does not follow the board: the Mismatches row in the Budget view tells you when it, or a day-priced line, disagrees with the board's day count.
-4. Add rates and fringes per line. The union status from project creation sets the SAG agreement.
+1. In an empty budget, choose **Preview default chart** to see the account names and numbers. **Add default chart** creates the empty accounts. You can also add your own accounts.
+2. Choose **+** beside an account to add a cost. Enter a quantity, unit and rate. A line can also use an arithmetic expression.
+3. For a cost that depends on the length of the shoot, choose **+ global**. Backlot suggests the current number of shoot days on the board. Adjust the estimate if needed, then link the lines that use it. Changing a global recalculates every linked line.
+4. If the schedule changes, check **Mismatches**. Select a day count there to review the line or the Shoot days global. The board leaves your quantities and rates alone. A crew member who works through prep and wrap may need more days than the shoot.
+5. Add fringes as needed. The Parameters row holds the union status and agreement you chose when creating the project. Changing these updates the DOOD and rule checks while keeping the rates you entered.
 
 Keyboard basics in the budget grid: `⌘Enter` adds a line below the current line, Enter commits and moves down, Tab moves to the next field, and `1,000` is accepted as 1000.
 
@@ -30,9 +31,11 @@ Each line, account and section reports four figures: committed, spent, forecast 
 
 ## Purchase orders, invoices, petty cash
 
-1. Raise a purchase order to reserve a number before committing.
-2. Enter an invoice when the bill arrives; then approve, receive, pay or void it.
-3. For petty cash, issue an envelope to a contact and reconcile it later.
+1. Raise a purchase order (New PO) to reserve a number before committing. It starts as a draft. Approve it, then Receive it when the goods or service arrive. An approved or received PO counts as committed.
+2. When the vendor's bill for that PO arrives, either choose Pay on the PO, which moves the amount from committed to spent, or enter the bill with New invoice and choose the PO under Bills PO. A linked invoice counts as spent and takes its amount off the PO's commitment, so the charge counts once. An invoice with no PO chosen counts beside the PO, so the charge would count twice.
+3. For a charge that had no PO, use New invoice and leave Bills PO at No PO. Backlot adds an invoice as received, which counts as spent at once; choose Pay when you pay it.
+4. Void a PO, invoice or credit to keep it in the journal and remove its effect on the totals.
+5. For petty cash, issue an envelope to a contact and reconcile it later.
 
 ## Which board am I looking at
 

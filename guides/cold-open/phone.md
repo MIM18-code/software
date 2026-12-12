@@ -7,7 +7,7 @@ Tools > Phone Companion… opens the Phone panel.
 ## Connect at home (Wi-Fi)
 
 1. Connect the Mac and iPhone to the same Wi-Fi.
-2. Open Tools > Phone Companion… and choose Home network under Connect through.
+2. Open Tools > Phone Companion… and check that **Connect through** shows **Home network**. You can skip **Use from anywhere** on the same Wi-Fi.
 3. Choose Start phone pairing….
 4. In Cold Open on the iPhone, tap **Pair** at the top left (or swipe left), then tap **Scan code** and point at the QR code on the Mac. Or choose **Copy app pairing code** on the Mac and **Paste a pairing code** on the phone.
 
@@ -15,7 +15,7 @@ A pairing made this way works only while the iPhone is on the same network as th
 
 The link is encrypted automatically. The QR code carries a secret that never crosses the network, and both devices encrypt everything they send with keys made from it. There is no certificate to install and nothing to choose. Keep the QR code and the copied pairing code private: whoever has one can read the script while the pairing lasts.
 
-A one-off pairing expires after two hours; tick Remember this iPhone to survive restarts. A remembered iPhone uses a fixed port, shown under Advanced; keep it unchanged while the phone is remembered.
+A one-off pairing expires after two hours. To reconnect after a restart, save the script first and select **Remember this iPhone** before pairing. Keep the port under Advanced unchanged while the phone is remembered.
 
 If the iPhone answers a fresh code with "Scan the code in the Mac's Phone panel", update Cold Open on the iPhone. An iPhone that an earlier Cold Open remembered over Wi-Fi no longer connects, because that pairing was not encrypted. The Mac lists it with "Pair this iPhone again": pair it again, then revoke the old entry. Takes still waiting on that iPhone can be sent to the Mac by AirDrop first.
 

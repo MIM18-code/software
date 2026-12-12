@@ -1,42 +1,39 @@
 # Script import, revisions, and live script
 
-Scripts get into Backlot three ways, and revised drafts re-import with a review step.
+Import a file to work from a saved draft. If the writer uses Cold Open, they can send a draft directly or let you watch for changes as they write.
 
-## Import
+## Import a file
 
-Script import is included in Backlot beta 8. FDX and Fountain work without Python, another reader or AI. You can also use [manual scene entry](getting-started.md#add-one-scene-without-importing-a-script).
+1. Open Breakdown (`⌘1`) and choose **Import script**.
+2. Select a Final Draft (`.fdx`) or Fountain (`.fountain`) file. Both readers come with Backlot. You can also [enter scenes by hand](getting-started.md#add-one-scene-without-importing-a-script).
+3. Check the proposed scenes, cast and page counts. A tagged Final Draft file also brings in breakdown elements such as props.
+4. Choose **Confirm import** to update the project.
 
+Dialogue cues supply cast names. NELL and NELL (V.O.) count as one character. YOUNG NELL stays separate. A speaker who also appears silently in an action line can appear in that scene’s cast.
 
-1. In the Breakdown view, choose Import FDX.
-2. Pick an `.fdx` (tagged or not) or a `.fountain` file.
-3. Review the proposed changes and choose Confirm import. Backlot reads the scenes, the cast from dialogue cues, and from a tagged FDX the breakdown elements in their categories.
+Backlot uses scene lengths measured by Cold Open or stored in a Final Draft file. If a file leaves lengths out or uses placeholders, Backlot marks its own estimates. A new estimate won’t replace a page count you already have.
 
-The screenplay reader is included. If a valid script cannot be read, keep the original and see [Troubleshooting](troubleshooting.md).
+If a file won’t open, keep the original and see [Troubleshooting](troubleshooting.md).
 
-Review the cast and page changes before confirming. Cue extensions such as V.O. and CONT'D share the speaker's identity; different cue names such as NELL and YOUNG NELL remain separate. Known speakers mentioned silently in action can also appear in the scene cast.
+## Review a revised draft
 
-Backlot preserves reliable page lengths stored in an FDX. When those lengths are missing or are converter placeholders, it estimates them with the included screenplay engine and marks them as estimated. These estimates can differ from older Backlot versions. Re-import previews the proposed page changes before applying them.
+Choose **Import script** again for a revised file. To send a draft from Cold Open, choose **File > Review Draft in Backlot…** in Cold Open and check the project name before you approve it.
 
-## Re-import a revised draft
+- Check the matches, especially when a scene changed numbers or two scenes share a heading.
+- Look for script edits and check the shoot days they affect. A single line can change without changing the page count. If production split the scene across days, check each day.
+- An issued call sheet means someone issued a sheet for that day. Check the issued copy before deciding whether to send a correction. Importing a draft never sends one.
+- In Backlot, decide what to do with each missing scene. **Keep active** leaves it in the breakdown. **Omit** keeps its record at zero pages so you can restore it later. Scheduled scenes need a choice. If the draft reuses the number, omit the old scene or cancel and renumber it first.
 
-1. Import the new draft.
-2. Backlot previews the change: matched, added and missing scenes, with scenes whose text changed listed.
-3. Confirm the import only after reviewing the proposal.
-
-Backlot proposes marking missing scenes as omitted rather than deleting them; omitted scenes show greyed at zero pages until you restore one. Changed scenes get a colored tab in standard revision order: white, blue, pink, yellow, then later colors. The confirm step exists so nothing lands on the board unread.
-
-The Cold Open handoff ("Review Draft in Backlot…") keeps matched scene identities from the last reviewed import, so renaming a scene heading keeps it the same scene.
+Confirm the import when the preview matches your decisions. Backlot marks changed scenes with a colored tab for the revision.
 
 ## Live script
 
-To follow a script while it is still being written:
+1. In Cold Open, the writer chooses **File > Share for Co-writing…**. Under **Send a script invite**, they copy a **Read-only invite** for you.
+2. In Backlot, open **Breakdown > Watch for changes…** and paste the invite. Writers in the session can see which scenes are scheduled and which are on a day with an issued call sheet.
+3. When the writer pauses, Backlot checks for new, missing, renumbered or retitled scenes. It also flags text edits and length changes as small as 1/8 page.
+4. Choose **Review changes** to check a copy of the script as it stood when you clicked. You decide which changes to import. The writer can keep working.
 
-1. In Cold Open, choose File > Copy Read-only Invite (from the Co-writing panel).
-2. In Backlot, choose Breakdown > Live script… and paste the invite.
-3. Backlot lists what changed since your last reconcile: added, removed, renumbered or retitled scenes, and any scene whose length moved by 2/8 page or more.
-4. Choose Reconcile. The review opens on a frozen copy of the live script.
-
-Backlot cannot edit the script and refuses a read-write invite for exactly that reason. If the host stops sharing, Backlot keeps the last script it saw.
+Backlot cannot edit the writer’s script. If the writer stops sharing, you can still review the last copy Backlot received.
 
 ## Video walkthrough
 

@@ -9,7 +9,9 @@ Everything lives in the File menu, except exports from Terminal at the end of th
 | Export Final Draft (.fdx)… | `.fdx` | Revision colors, tags, script notes, scene numbers, dual dialogue, styles. |
 | Export Movie Magic Scheduling (.sex)… | `.sex` | Scene data and breakdown tags for Movie Magic Scheduling. |
 | Export Fountain… | `.fountain` | Text and element types only. No revision colors, tags, locked scene numbers or script notes. |
-| Save (`⌘S`) | `.screenplay` | Everything, including history identity, project material and structure points. |
+| Save As… (`⌘⇧S`) | `.screenplay` | Everything, including history identity, project material and structure points. |
+
+Save (`⌘S`) updates the open file in its current format. Choose Save As… to keep an original Final Draft or Fountain file untouched and continue in a Cold Open copy.
 
 Two cautions before an export:
 
@@ -30,9 +32,11 @@ PDF export keeps every character even when the layout font has no glyph for it; 
 
 ![Delivery preview](images/cmd-delivery.open.png)
 
-File > Delivery PDF, Watermarks and Actor Sides… previews before it exports:
+File > Actor Sides PDF… opens the scene picker. File > Delivery PDF with Watermarks… starts with the full screenplay without a title page. Both use the working draft named in the preview.
 
-1. Choose the document: Full screenplay (without title page), Actor / scene sides, or Selected elements in screenplay layout.
+For shoot-day sides, check the approved draft in [Backlot](backlot.md), then open Call sheets and choose Make sides.
+
+1. For actor sides, choose a speaking character or check scene numbers. Add silent appearances by hand. To switch to Final Draft or Fountain with those scenes selected, click **Export editable sides…**.
 2. Optionally set Recipient, Watermark, Header and Footer. Fields available in header and footer: `{title}`, `{date}`, `{page}`, `{pages}`, `{recipient}`, `{source}`. Page counts refer to the delivery itself; `{source}` references the original draft.
 3. Optionally tick Emphasize the selected character's lines to bold the actor's own speeches in sides.
 4. Choose the Clean preset or the Recipient preset, then Export previewed PDF….

@@ -46,10 +46,14 @@ Cold Open costs nothing and no account is needed. Writing, saving and exports wo
 2. Press `⌘N` (File > New) to start a new script.
 3. Type a scene heading, for example `INT. KITCHEN - NIGHT`.
 4. Press Return once. The new paragraph is Action. Type a line of action.
-5. Press Return, then `⌘3`. The paragraph becomes a Character cue. Type `DANA`.
+5. Press Return, then Tab on the blank action line. Type the speaker’s name, `DANA`.
 6. Press Return once. The paragraph becomes Dialogue. Type the speech.
 7. Repeat with any element from the Format menu or the element picker in the top toolbar: Scene Heading `⌘1`, Action `⌘2`, Character `⌘3`, Parenthetical `⌘4`, Dialogue `⌘5`, Transition `⌘6`, Shot `⌘7`, General `⌘0`.
-8. Press `⌘S` (File > Save), name the file, and save it.
+8. Click **Save script…** or press `⌘S`. Name the file and choose where to keep it.
+
+The tips above the page follow your first scene through the first line of dialogue. Click **Hide tips** to turn them off. Turn them on again in Settings > Editor.
+
+**Local backup only** means Cold Open has a recovery copy on this Mac. **Backup pending** means your latest edits still need a recovery copy. Click the message to save your work to a file. To have Cold Open update a saved `.screenplay` file every 30 seconds, turn on Settings > Autosave.
 
 Cold Open's own `.screenplay` format saves revision colors, tags, scene number locks, notes, structure points and a history identifier. History snapshots stay separately on this Mac; copying the screenplay alone does not transfer those saved versions. `.fdx` keeps Final Draft's data. `.fountain` keeps plain text only.
 
@@ -63,6 +67,7 @@ The [tagged Final Draft sample](sample/Night-Ferry-tagged.fdx) includes prop and
 
 1. Press `⌘O` (File > Open…).
 2. Choose a `.fdx`, `.fountain` or `.screenplay` file.
+3. To keep a Final Draft or Fountain original untouched, choose File > Save As… and save a Cold Open copy. After that, `⌘S` updates your copy.
 
 Every page in this guide:
 

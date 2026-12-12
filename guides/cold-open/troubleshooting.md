@@ -83,7 +83,7 @@ A script note is detached from the text it was pinned to. Reattach it from the S
 
 ## The file changed while Cold Open was saving
 
-The app pauses autosave rather than overwriting an externally changed file; Settings > Native autosave offers Save / resolve file conflict… to settle it. External-change detection covers ordinary edits; make a backup copy before you trust a conflicted merge by hand.
+If the file changes outside Cold Open, autosave pauses. Open Settings > Autosave > Review file conflict… and choose Save a copy… to keep both versions. Reloading the disk version discards edits that only exist in the open draft.
 
 ## Cold Open crashed
 

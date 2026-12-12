@@ -22,33 +22,32 @@ The app does not update itself. To update without Terminal, repeat these steps w
 
 Projects is the starting screen. On a new installation, Recent says Nothing opened yet. Create a project or open a file. An empty list is expected.
 
-Version 0.7.0 beta 8 includes the script reader and desktop PDF renderer. No Python environment, separate Chrome installation or AI download is needed for the workflows below.
+Version 0.7.0 beta 11 includes the script reader and desktop PDF renderer. No Python environment, separate Chrome installation or AI download is needed for the workflows below.
 
 ## Make an empty practice project
 
-Use the title Night Ferry Practice for this example.
+1. Click **New project** and enter **Night Ferry Practice** in Title.
+2. Click **Choose folder** and select Documents. Backlot will make a folder named Night Ferry Practice inside it. You can also pick a folder when you click Create.
+3. Choose **Non-union** for this practice project. For a real production, use its union status or leave **Unknown** until you confirm it. A SAG-AFTRA production also asks for its agreement.
+4. Click **Create**. Backlot opens an empty Stripboard, ready for a script or a scene.
 
-1. Click New project.
-2. Click Choose folder. Choose an empty folder where you want to keep this practice project. You can make one in Finder with File > New Folder, then select it in Backlot's folder window. Apple's [folder instructions](https://support.apple.com/guide/mac-help/mh26885/mac) show that step.
-3. Enter Night Ferry Practice in Title.
-4. Leave the generated Project file value unchanged for this first project. Backlot has filled in the file location for you.
-5. Leave Company, Prepared by, Script path, Budget JSON to import and Scenes JSON blank. They are optional.
-6. For this fictional practice project, choose Non-union under Union status. For a real production, choose its actual status, or Unknown until you have confirmed it. A SAG-AFTRA project also asks for its SAG agreement.
-7. Click Create. Backlot opens the new project on an empty Stripboard.
-
-![The new-project form on a fresh installation](images/first-run-new-project.png)
-
-The current form shows technical file and JSON fields even when you only want an empty project. Leaving those optional fields blank is the intended route here. Choosing a script path attaches a source file; it does not import scenes.
+If Night Ferry Practice already exists, Backlot keeps your choices and offers Night Ferry Practice 2. Click **Create** again to use the suggested folder, or choose another location.
 
 Keep the whole project folder when you back it up or move it. Its project file, attachments, journal and saved documents belong together.
 
+## Start with a script
+
+If you already have a screenplay, use **Choose script** in New project. Pick a Final Draft or Fountain file. Backlot suggests a title from the filename if Title is blank. Click **Create and review** to go straight to the preview. You can cancel the import and keep the project. Click **Review attached script** in Breakdown to return to the preview.
+
+For a script in Cold Open, choose **Start from Cold Open** in New project and click **Create and see steps**. Open your script in Cold Open and choose **File > Review Draft in Backlot…**. Select the project you just created, check the changes and approve the draft. To follow later edits, choose **Watch for changes…** in Breakdown and paste a read-only invite from Cold Open’s Co-writing panel.
+
 ## Import a screenplay
 
-1. In the left sidebar, click Breakdown.
-2. Click Import FDX and choose a `.fdx` or `.fountain` screenplay. You can use the [six-scene Fountain sample](sample/Night-Ferry.fountain) or [tagged Final Draft sample](sample/Night-Ferry-tagged.fdx).
-3. Review the proposed scenes, page lengths, cast and tags. Cancel returns to the unchanged project.
-4. Click Confirm import when the preview matches your script. The scenes appear in Breakdown and in Stripboard's unscheduled drawer.
-5. Use Read scene to check a scene's source text. An invalid file leaves the project unchanged; keep the original and report the error if a valid script cannot be read.
+1. On an empty Stripboard or in Breakdown, click **Import script**.
+2. Choose a `.fdx` or `.fountain` screenplay. You can use the [six-scene Fountain sample](sample/Night-Ferry.fountain) or [tagged Final Draft sample](sample/Night-Ferry-tagged.fdx).
+3. Review the proposed scenes, page lengths, cast and tags. Cancel keeps the project unchanged.
+4. Click **Confirm import** when the preview matches your script. The scenes appear in Breakdown and under Unscheduled in Stripboard.
+5. Use **Read scene** to check a scene’s source text. In Stripboard, click **Start with scene 1** to schedule the opening scene, or drag a different scene onto the board.
 
 Fountain carries no breakdown tags. Both formats work without AI or another reader. [Script import and revisions](script-import-and-revisions.md) explains revised drafts and missing-scene choices.
 
@@ -56,12 +55,11 @@ Fountain carries no breakdown tags. Both formats work without AI or another read
 
 ## Add one scene without importing a script
 
-1. In the left sidebar, click Breakdown.
-2. Click Add scene.
-3. Enter `1` for Scene number and `INT. KITCHEN - DAY` for Slug line.
-4. Leave Pages (eighths) at `8`, which means one page. Optionally add a short Synopsis.
-5. Click Create. The scene is now in the breakdown.
-6. Click Stripboard to start arranging your scenes. The new scene waits in the unscheduled drawer until you add it to the board. Follow [Stripboard](stripboard.md) when you are ready to build shooting days.
+1. Click **Add scene** on an empty Stripboard, or **+ Scene** in Breakdown.
+2. Enter `1` for Scene number and `INT. KITCHEN - DAY` for Slug line.
+3. Leave Pages (eighths) at `8`, which means one page. Optionally add a short Synopsis.
+4. Click **Create**. The scene is now in the breakdown.
+5. Click **Stripboard**. The new scene waits under Unscheduled until you add it to the board. Follow [Stripboard](stripboard.md) to build shooting days.
 
 ![A manually created scene](images/first-run-manual-scene.png)
 
@@ -82,8 +80,8 @@ The sample scripts are fictional and can be imported directly after installing B
 
 | What you see | What to do |
 | --- | --- |
-| Create is unavailable | Fill in Title and check the highlighted required fields. Choose Union status. |
-| The project file already exists | Use Open file… to open the existing project, or start New project again and choose a different empty parent folder. Do not overwrite the existing project. |
+| Create is unavailable | Enter a title. You can leave Union status at Unknown. |
+| The project folder already exists | Click Create again for the suggested folder or choose another location. To resume the original project, cancel and click Open file… |
 | A script cannot be read | Keep the original, dismiss the error and check that the file is a valid FDX or Fountain screenplay. The project is unchanged. Update an older Backlot installation if it reports a missing Python reader. |
 | An older Backlot asks for Chrome | Update to beta 8 or later. The desktop PDF renderer is now included. |
 | AI is not ready | Close the AI sheet and keep working, or follow its setup and retry steps in [Setup and AI providers](setup-and-ai.md). |
