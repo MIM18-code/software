@@ -27,11 +27,12 @@
 <td>Text and element types only. No revision colors, tags, locked scene numbers or script notes.</td>
 </tr>
 <tr>
-<td>Save (<code>⌘S</code>)</td>
+<td>Save As… (<code>⌘⇧S</code>)</td>
 <td><code>.screenplay</code></td>
 <td>Everything, including history identity, project material and structure points.</td>
 </tr>
 </tbody></table>
+<p>Save (<code>⌘S</code>) updates the open file in its current format. Choose Save As… to keep an original Final Draft or Fountain file untouched and continue in a Cold Open copy.</p>
 <p>Two cautions before an export:</p>
 <ul>
 <li>Draft history snapshots stay on this Mac. A <code>.screenplay</code> master preserves their identifier; neither native nor exchange files carry the snapshots to another Mac.</li>
@@ -47,9 +48,10 @@
 <p>PDF export keeps every character even when the layout font has no glyph for it; the fallback borrows a system font, discloses the substitution and lets you consent first. Cyrillic and Greek render in Courier New, which is lighter than Courier.</p>
 <h2 id="delivery-pdfs-and-actor-sides">Delivery PDFs and actor sides</h2>
 <p><img src="images/cmd-delivery.open.png" alt="Delivery preview"></p>
-<p>File &gt; Delivery PDF, Watermarks and Actor Sides… previews before it exports:</p>
+<p>File &gt; Actor Sides PDF… opens the scene picker. File &gt; Delivery PDF with Watermarks… starts with the full screenplay without a title page. Both use the working draft named in the preview.</p>
+<p>For shoot-day sides, check the approved draft in <a href="backlot.html">Backlot</a>, then open Call sheets and choose Make sides.</p>
 <ol>
-<li>Choose the document: Full screenplay (without title page), Actor / scene sides, or Selected elements in screenplay layout.</li>
+<li>For actor sides, choose a speaking character or check scene numbers. Add silent appearances by hand. To switch to Final Draft or Fountain with those scenes selected, click <strong>Export editable sides…</strong>.</li>
 <li>Optionally set Recipient, Watermark, Header and Footer. Fields available in header and footer: <code>{title}</code>, <code>{date}</code>, <code>{page}</code>, <code>{pages}</code>, <code>{recipient}</code>, <code>{source}</code>. Page counts refer to the delivery itself; <code>{source}</code> references the original draft.</li>
 <li>Optionally tick Emphasize the selected character&#39;s lines to bold the actor&#39;s own speeches in sides.</li>
 <li>Choose the Clean preset or the Recipient preset, then Export previewed PDF….</li>

@@ -4,26 +4,17 @@ Backlot is MindInMotion's separate scheduling and production app for breakdowns,
 
 ## Find and link your Backlot project
 
-Every Backlot project lives in its own folder on disk and contains a `project.json` file alongside its breakdown and schedule data. Choose that `project.json` file to link the project in Cold Open.
+Open your production in Backlot. In Cold Open, open the script you want to send. Choose **File > Review Draft in Backlot…** or open **Production changes** and choose the Backlot project folder. You can also select the project file inside it.
 
-You can link a project in any of these places:
-
-- In the **Production changes** panel: choose **Choose Backlot project…** and select the project's `project.json`.
-- In **Settings > AI > Production data**: choose **Choose…** and select `project.json` so the AI assistant can also answer read-only production questions.
-- In **File > Review Draft in Backlot…**: choose **Choose open Backlot project…** when sending a draft. Cold Open remembers the linked project and reconnects automatically the next time you open the handoff dialog.
+Cold Open remembers the production for this script on this Mac. **Save As** carries the link with you. Open **Production changes** to check the title, change projects or unlink. A new script needs its own selection. Access for the AI assistant is a separate choice in **Settings > AI > Production data**.
 
 ## Send the script
 
-File > Review Draft in Backlot… opens the handoff dialog:
-
-![Backlot handoff dialog](images/cmd-backlot.handoff.png)
-
-1. Open the project in Backlot first. If you already linked it, Cold Open reconnects automatically (or offers **Reconnect** after you open Backlot). Otherwise, choose **Choose open Backlot project…** and select that project's `project.json`.
-2. Choose **Cast updates**: add script cast and keep existing cast, leave cast assignments unchanged, or synchronize script cast including removals.
-3. Keep or edit the **Revision label** (required).
-4. Choose **Preview captured draft** to see what will change.
-5. Review the **Checked by Backlot** schedule warnings, scene matches, cast changes and breakdown elements in the dialog. Resolve any unmatched scenes. If you change choices, choose **Review revised choices** right above the apply button.
-6. Choose **Apply reviewed import…** and confirm to apply the reviewed draft to Backlot. Then review the schedule in Backlot.
+1. Choose **File > Review Draft in Backlot…**. Check the project title. If the production was closed, open it in Backlot and choose **Reconnect**.
+2. Review the cast choice and revision label. By default Backlot adds new names and keeps existing cast.
+3. Choose **Preview captured draft**. Cold Open includes the scene lengths and start pages from the printed layout. The preview stays fixed while you review it. To include later edits, close and reopen the dialog.
+4. Check the highlighted shooting days and call sheets. Match any uncertain scenes. A missing scene stays active by default. For each missing scheduled scene, choose **Keep active** or **Mark omitted**. If another scene uses the same number, mark the old one omitted or close the preview and renumber the draft. Choose **Review revised choices** if prompted.
+5. Choose **Apply reviewed import…** and confirm. You can undo the import in Backlot. With a compatible Backlot open on this Mac, use the button to open an affected day or the shooting schedule.
 
 Preview saves a read-only Final Draft snapshot inside the selected Backlot project folder without changing the production project. Earlier snapshots stay on disk so Backlot can keep its import history. Cold Open does not change your schedule, send call sheets, or run AI breakdown automatically. If Backlot's own synopsis automation is turned on, it may run after the import.
 
@@ -38,12 +29,18 @@ View > Show Production changes opens a panel that compares this draft with the l
 - Every scene that has not been sent yet shows as Added.
 - Choose **Review in Backlot…** to open the handoff dialog, or **Choose Backlot project…** to link a project without going to Settings.
 - When Backlot is open on this Mac (or sharing live in a co-writing session), Cold Open reads live schedule and issued call-sheet status directly from Backlot and marks affected scenes with **Needs Backlot review**.
-- During a handoff preview, Cold Open sends the outgoing change summary and Backlot checks those changed scenes against its own schedule board, returning a **Checked by Backlot** list that calls out scheduled scenes and any scenes (including split parts) on a day with an issued call sheet.
+- During a handoff preview, Cold Open sends the outgoing change summary and Backlot checks those changed scenes against its own schedule board, returning a list of affected shooting days that calls out scheduled scenes and any scenes (including split parts) on a day with an issued call sheet.
 - When Backlot is closed, Cold Open reads `project.json` if it uses a format Cold Open knows, or keeps the last flags seen in this session with a timestamp until you reopen the project in Backlot.
+
+## Watch for changes as you write
+
+To share ongoing changes, expand **Watch for changes instead** in the handoff dialog. Start sharing in **Co-writing**, then copy the **Read-only invite**. In Backlot, open **Breakdown > Watch for changes…** and paste the invite. The other person can follow edits. Choose **Review changes** in Backlot to approve a new draft. Stop watching to disconnect.
+
+A change to a line of action or dialogue can affect production even when the scene length stays the same. Cold Open compares the text after the first handoff with this feature. Only the current excerpt is shown.
 
 ## From Backlot's side
 
-Backlot imports `.fdx` files (with tags), Fountain, and the same handoff you produced above. Its user guide in the Backlot repo's docs folder covers that side of the flow.
+Backlot imports `.fdx` files (with tags), Fountain, and the same handoff you produced above. See the [Backlot guide to reviewing a script](https://mindinmotionsoftware.com/guides/backlot/script-import-and-revisions.html) for the next steps.
 
 ## Save the master
 

@@ -24,10 +24,8 @@ Cold Open's reports are script reports. Availability, day breaks, day out of day
 
 ## Actor sides
 
-File > Export Sides (.fdx / .fountain)… exports scenes for actors to read at rehearsal:
+Choose the file your reader needs.
 
-1. Choose the scenes with the checkboxes; Select all and Select none set the range. Include any scenes where the actor appears without speaking.
-2. Choose Final Draft (.fdx) or Fountain (.fountain) format.
-3. Choose Export… and save.
-
-For PDF sides in screenplay layout, use File > Delivery PDF, Watermarks and Actor Sides…, described in [Exports](exports.md) under delivery PDFs.
+- **PDF for rehearsal**. File > Actor Sides PDF… lets you choose a speaking character, add silent scenes by hand and preview the pages. See [Exports](exports.md).
+- **Editable scenes**. File > Export Sides for Editing (.fdx / .fountain)… lets you check scenes, choose Final Draft or Fountain and click Export…. Click Preview actor PDF… to switch formats with the same scenes selected.
+- **Shoot-day sides**. Cold Open uses the working draft. Check the approved draft in [Backlot](backlot.md), then open Call sheets and choose Make sides.

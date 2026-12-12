@@ -24,6 +24,8 @@ Export production book writes every report into one dated folder. Hand the folde
 
 These exports are what a line producer or an accountant asks for when they want to keep working in the tools they know.
 
+The Gorilla and Movie Magic exports need a separate budget engine that Backlot does not ship. In a standard install their buttons are disabled; see [Gorilla or Movie Magic export is disabled](troubleshooting.md#gorilla-or-movie-magic-export-is-disabled). The transactions and payroll timecard CSVs need nothing extra.
+
 ## Script imports and the Cold Open handoff
 
 FDX with breakdown tags, Fountain files, and the "Review Draft in Backlot…" handoff from Cold Open all land in the Breakdown view; see [Script import, revisions and live script](script-import-and-revisions.md).

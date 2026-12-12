@@ -8,12 +8,12 @@ Cold Open > Settings… (`⌘,`) opens a single window with these panes. A few r
 | --- | --- |
 | Appearance | Match the system, Light, Dark. |
 | Readability | Interface text size, control spacing, paper appearance (match theme, white or warm), high-contrast interface, continuous writing view. These are display only and change no page counts or exported typography. |
-| Editor | Zoom (fixed percents stay fixed), and the "After Return, start a new" chain that defines element order as you type. |
+| Editor | Zoom, writing tips in new scripts and which element follows Return. |
 | Writing & navigation | Typewriter mode, native document tabs, focus mode behavior, and the View shortcut reference… button. |
 | Keyboard shortcuts | Presets (Default, Final Draft elements, WriterDuet-style elements), per-command remapping, collision warnings, export/import of a map. Bare letter and Option-letter shortcuts are refused so they stay free for typing. |
 | SmartType lists | Add or exclude character names, locations, transitions, times of day and cue extensions per project. Save project lists with a `.screenplay` master. |
 | Draft history | Automatic local history for saved native documents (checked once a minute); Browse draft history… |
-| Native autosave | Off by default. Saves an already-saved `.screenplay` master every 30 seconds. Exchange formats are never autosaved; an externally changed file pauses autosave instead of overwriting it. |
+| Autosave | Off by default. Turn it on to save changes to `.screenplay` files every 30 seconds. Save the file once first. Cold Open pauses autosave if the file changes outside the app. Recovery copies work even with autosave off. |
 | Workspace memory | Return to the last writing position when reopening a saved script; reopen up to 20 saved scripts and window positions at launch. Positions live in this Mac's settings, never in the file or a cloud. |
 | Local features | Table-read voice packs, the Format Draft formatter, speech-helper diagnostics, optional AI provider readiness, clear generated speech cache. |
 | Formatting models | The pinned Ollama model Format Draft uses on this Mac (see [Format Draft and dictation](dictation.md)). |
@@ -28,4 +28,4 @@ Two panes in this window have their own dialogs in the Tools menu for reachabili
 
 ## The command palette
 
-Tools > Command Palette… (`⌘K`, or `⌘⇧P`) runs any command by name, including commands whose current state makes them unavailable: they stay listed with the reason.
+Open Tools > Command Palette… (`⌘K` or `⌘⇧P`) and type what you want to do. Try “save PDF”, “import Fountain”, “pair iPhone”, “make actor sides” or “send to Backlot”. Press Return to run the selected command. If a command is unavailable, select it to see why.

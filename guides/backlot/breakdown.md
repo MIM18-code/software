@@ -6,13 +6,9 @@ Breakdown tags each scene's cast, props, vehicles, special equipment and other p
 
 ## Bring in a script
 
-Script import is included in Backlot beta 8. FDX and Fountain work without Python, another reader or AI. You can also use [manual scene entry](getting-started.md#add-one-scene-without-importing-a-script).
-
-
-1. Breakdown, then choose Import FDX (Breakdown · `⌘1`).
-2. Choose an `.fdx` or a `.fountain` file.
-3. Review the proposed scene and cast changes, then choose Confirm import to bring in the scenes and tags.
-4. An FDX with breakdown tags arrives with its elements attached (Final Draft's tag data travels in FDX files). A Fountain file has no tags, so its scenes arrive with none.
+1. Open Breakdown (`⌘1`) and choose **Import script**.
+2. Choose a Final Draft (`.fdx`) or Fountain (`.fountain`) file. You can also [enter scenes by hand](getting-started.md#add-one-scene-without-importing-a-script).
+3. Check the scenes, cast and any changes to scheduled shoot days. Choose **Confirm import** when you’re ready. A tagged Final Draft file brings its breakdown elements with it.
 
 ## Tag the elements
 
@@ -26,7 +22,7 @@ Page eighths are counted from the scenes: Backlot writes two and five eighths as
 
 ## Reading a script while it is written
 
-Breakdown has Live script… to follow a Cold Open draft as it is written; see [Script import, revisions and live script](script-import-and-revisions.md).
+Choose **Watch for changes…** and paste a read-only invite from Cold Open. Choose **Review changes** to check the draft before updating the project. See [Script import, revisions and live script](script-import-and-revisions.md).
 
 ## What comes next
 

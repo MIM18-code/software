@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Budget and costs · Backlot</title><link rel="stylesheet" href="guide.css"></head>
-<body><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="index.html">Backlot user guide</a><a href="https://mindinmotionsoftware.com/#backlot">Get Backlot</a><a href="https://mindinmotionsoftware.com/downloads/Backlot-user-guide.zip" download>Download complete guide</a></header><div class="layout"><nav aria-label="Guide pages"><details><summary>Guide pages</summary><ul><li><a href="index.html">Guide home</a></li><li><a href="breakdown.html">Breakdown</a></li><li><a aria-current="page" href="budget-and-costs.html">Budget and costs</a></li><li><a href="calendar.html">Calendar</a></li><li><a href="call-sheets.html">Call sheets</a></li><li><a href="day-reports.html">Day reports</a></li><li><a href="getting-started.html">Getting started with Backlot</a></li><li><a href="how-do-i.html">How do I…?</a></li><li><a href="people-and-dood.html">People and the DOOD</a></li><li><a href="projects-and-sending.html">Projects, backups, and sending a copy</a></li><li><a href="reports-and-exports.html">Reports and exports</a></li><li><a href="script-import-and-revisions.html">Script import, revisions, and live script</a></li><li><a href="setup-and-ai.html">Setup and AI providers</a></li><li><a href="stripboard.html">Stripboard</a></li><li><a href="troubleshooting.html">Troubleshooting Backlot</a></li><li><a href="videos/index.html">Video walkthroughs</a></li></ul></details></nav><main id="content"><h1 id="budget-and-costs">Budget and costs</h1>
+<body><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="index.html">Backlot user guide</a><a href="https://mindinmotionsoftware.com/#backlot">Get Backlot</a><a href="https://mindinmotionsoftware.com/downloads/Backlot-user-guide.zip" download>Download complete guide</a></header><div class="layout"><nav aria-label="Guide pages"><details><summary>Guide pages</summary><ul><li><a href="index.html">Guide home</a></li><li><a href="breakdown.html">Breakdown</a></li><li><a aria-current="page" href="budget-and-costs.html">Budget and costs</a></li><li><a href="calendar.html">Calendar</a></li><li><a href="call-sheets.html">Call sheets</a></li><li><a href="day-reports.html">Day reports</a></li><li><a href="getting-started.html">Getting started with Backlot</a></li><li><a href="how-do-i.html">How do I…?</a></li><li><a href="people-and-dood.html">People and the DOOD</a></li><li><a href="projects-and-sending.html">Projects, backups, and sending a copy</a></li><li><a href="reports-and-exports.html">Reports and exports</a></li><li><a href="script-import-and-revisions.html">Script import, revisions, and live script</a></li><li><a href="setup-and-ai.html">Setup and AI providers</a></li><li><a href="sharing.html">Sharing a project</a></li><li><a href="stripboard.html">Stripboard</a></li><li><a href="troubleshooting.html">Troubleshooting Backlot</a></li><li><a href="videos/index.html">Video walkthroughs</a></li></ul></details></nav><main id="content"><h1 id="budget-and-costs">Budget and costs</h1>
 <p><img src="images/budget.png" alt="A sample production budget"></p>
 <p>The Budget view (<code>⌘4</code>) plans spending. The Costs view (<code>⌘5</code>) records what actually went out. Both live in this guide page.</p>
 <h2 id="build-the-budget">Build the budget</h2>
 <ol>
-<li>Add accounts, then lines under them.</li>
-<li>Lines support arithmetic expressions.</li>
-<li>Lines can take a global value, for example Shoot days. Changing the global re-prices every line that uses it. The global does not follow the board: the Mismatches row in the Budget view tells you when it, or a day-priced line, disagrees with the board&#39;s day count.</li>
-<li>Add rates and fringes per line. The union status from project creation sets the SAG agreement.</li>
+<li>In an empty budget, choose <strong>Preview default chart</strong> to see the account names and numbers. <strong>Add default chart</strong> creates the empty accounts. You can also add your own accounts.</li>
+<li>Choose <strong>+</strong> beside an account to add a cost. Enter a quantity, unit and rate. A line can also use an arithmetic expression.</li>
+<li>For a cost that depends on the length of the shoot, choose <strong>+ global</strong>. Backlot suggests the current number of shoot days on the board. Adjust the estimate if needed, then link the lines that use it. Changing a global recalculates every linked line.</li>
+<li>If the schedule changes, check <strong>Mismatches</strong>. Select a day count there to review the line or the Shoot days global. The board leaves your quantities and rates alone. A crew member who works through prep and wrap may need more days than the shoot.</li>
+<li>Add fringes as needed. The Parameters row holds the union status and agreement you chose when creating the project. Changing these updates the DOOD and rule checks while keeping the rates you entered.</li>
 </ol>
 <p>Keyboard basics in the budget grid: <code>⌘Enter</code> adds a line below the current line, Enter commits and moves down, Tab moves to the next field, and <code>1,000</code> is accepted as 1000.</p>
 <h2 id="alternatives">Alternatives</h2>
@@ -24,8 +25,10 @@
 </ul>
 <h2 id="purchase-orders-invoices-petty-cash">Purchase orders, invoices, petty cash</h2>
 <ol>
-<li>Raise a purchase order to reserve a number before committing.</li>
-<li>Enter an invoice when the bill arrives; then approve, receive, pay or void it.</li>
+<li>Raise a purchase order (New PO) to reserve a number before committing. It starts as a draft. Approve it, then Receive it when the goods or service arrive. An approved or received PO counts as committed.</li>
+<li>When the vendor&#39;s bill for that PO arrives, either choose Pay on the PO, which moves the amount from committed to spent, or enter the bill with New invoice and choose the PO under Bills PO. A linked invoice counts as spent and takes its amount off the PO&#39;s commitment, so the charge counts once. An invoice with no PO chosen counts beside the PO, so the charge would count twice.</li>
+<li>For a charge that had no PO, use New invoice and leave Bills PO at No PO. Backlot adds an invoice as received, which counts as spent at once; choose Pay when you pay it.</li>
+<li>Void a PO, invoice or credit to keep it in the journal and remove its effect on the totals.</li>
 <li>For petty cash, issue an envelope to a contact and reconcile it later.</li>
 </ol>
 <h2 id="which-board-am-i-looking-at">Which board am I looking at</h2>

@@ -2,11 +2,11 @@
   {
     "app": "cold-open",
     "repository": "MIM18-code/screenwriting-app",
-    "revision": "6631083961ec705656e053f491dc3da6da3a40fc"
+    "revision": "68e2b522753520c97611b0332cb3d437ccada58a"
   },
   {
     "app": "backlot",
     "repository": "MIM18-code/backlot-private",
-    "revision": "4f1dba0df047a5f0743e335a7666fe5925a13048"
+    "revision": "49badfa771e427aa9bdea1a9baf6e7a19ef9b734"
   }
 ]

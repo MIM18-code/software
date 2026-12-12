@@ -14,9 +14,11 @@ Beta 8 includes FDX/Fountain reading, tagged FDX export, actor sides and desktop
 
 ## A project will not create
 
-If Create is disabled, fill Title and check the required fields highlighted by the form. Keep the generated Project file location for your first project, and leave the optional script and JSON fields blank.
+If **Create** is disabled, enter a title. Leave **Advanced** closed unless you need company details, budget files or a custom project file. Backlot asks where to save the project if you haven’t picked a folder yet.
 
-If Backlot says the project file already exists, choose Open file… to reopen that project. For a separate practice project, start New project again and choose a different empty parent folder. The title alone does not change the generated file location in this version.
+If a folder with the same name already exists, your form stays open. Click **Create** again to accept the suggested folder name, or use **Choose folder** to save elsewhere. A custom project file in Advanced overrides the suggested folder. Clear that field to return to the automatic folder name.
+
+To reopen the existing project instead, click **Cancel** and choose it under Recent, or use **Open file…** to select its project file.
 
 ## Reports will not save as PDF
 
@@ -24,7 +26,7 @@ The desktop app includes its PDF renderer. Keep the project open, retry Save PDF
 
 ## Script import fails
 
-Import first previews the changes; it does not change the project until you confirm. If a file cannot be parsed, dismiss the error and keep the original. Check that it is a real FDX or Fountain screenplay and report a valid file that fails. No separate reader or AI connection is required in beta 8.
+Backlot previews a script before importing scenes. If you cancel the preview during project creation, the new project stays open. Choose **Review attached script** in Breakdown to try again. If the file cannot be read, keep the original and use **Import script** to choose another Final Draft or Fountain file. Report a valid file that fails.
 
 If an older app reports a missing screenwriting bridge or Python interpreter, update Backlot. Do not install development repositories to make the basic import workflow work.
 
@@ -46,9 +48,23 @@ In-app call-sheet email needs a configured email service and confirmation site. 
 
 The provider is one explicit setting with no silent fallback. Open the AI settings from the AI pill in the top bar and check the active provider; every response names the provider that answered.
 
+## Sharing problems
+
+Backlot's own message names the cause. The common ones:
+
+1. "Backlot couldn't reach Dana Ruiz's Mac…": the host's Backlot must be open on the project with Sharing on, the Mac awake, and both Macs on the same Wi-Fi or both on Tailscale. On a different network, install Tailscale on both and ask for a new invite.
+2. macOS asked about incoming connections and the host chose Deny: allow Backlot in System Settings > Network > Firewall, then turn Sharing off and on.
+3. "This invite was already used or has expired": an invite works once, within 72 hours. Ask for a new one. If you did not use it, tell the host, who should revoke any device they do not recognize.
+4. The two device codes differ: the host revokes the person and sends a new invite.
+5. "Dana Ruiz's Mac is busy issuing or importing. Try again in a moment.": the host's Mac is rendering or importing. Try again.
+6. "Backlot can't store sharing keys securely on this Mac because the Keychain isn't available": sharing and joining need the macOS Keychain on that Mac.
+7. A strip across the top says the host's Mac went to sleep or quit: the project stays on screen read-only and Backlot reconnects when the host is back.
+
+For help with invites, access or revoking a device, see [Sharing a project](sharing.md).
+
 ## Union status changed after project start
 
-Recalculate. The union status set at creation drives hold calculations, the SAG agreement and DOOD assumptions; changing it later does not silently re-price what is on the board.
+There is nothing to recalculate. Change Union status, and the SAG agreement for a SAG-AFTRA project, in the Parameters row of the Budget view. The DOOD and the agreement rule checks follow the new status at once. Rates and fringes you entered on budget lines stay as they are, so review the cast lines against the new agreement.
 
 ## A change went the wrong way
 

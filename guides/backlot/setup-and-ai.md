@@ -15,7 +15,7 @@ Extra setup belongs to the feature you choose to use. A warning about one missin
 | Gorilla and Movie Magic interchange files | Separate budget-export tools not included in the current installer | No |
 | In-app call-sheet email and receipt confirmations | An email service and a configured confirmation site | No |
 
-Backlot beta 8 includes script reading, tag writing, sides and desktop PDF output. Gorilla/Movie Magic budget and schedule interchange tools remain separate integrations, with their buttons disabled when absent. AI setup does not install those integrations.
+Backlot includes script reading, tag writing, sides and desktop PDF output. Gorilla/Movie Magic budget and schedule interchange tools remain separate integrations, with their buttons disabled when absent. AI setup does not install those integrations.
 
 ## Choose whether you want AI
 
@@ -35,16 +35,16 @@ Click the AI pill at the top, then Set up AI…. The sheet also appears when an 
 
 ![Backlot AI setup choices](images/ai-setup.png)
 
-Older beta 7 installations have earlier provider settings and no Set up AI… button. Update to beta 8 for the current setup sheet, or use the earlier-settings notes below.
+Older beta 7 installations have earlier provider settings and no Set up AI… button. Update Backlot for the current setup sheet, or use the earlier-settings notes below.
 
 ### Use your ChatGPT plan
 
-1. Click Sign in with ChatGPT. Complete the sign-in in the browser, then return to Backlot.
+1. Click Continue with ChatGPT. Complete the sign-in in the browser, then return to Backlot.
 2. If asked, click Enable ChatGPT plan usage. Being signed in without plan usage is not enough to run an assist.
 3. If already signed in, click Use ChatGPT. Choose an available model when prompted. Backlot can reuse an existing model choice if it is still available.
 4. Wait for ChatGPT is ready, then click Done.
 
-If the browser sign-in is cancelled, return to the sheet and try Sign in with ChatGPT again. If it still says it is waiting, click Cancel sign-in first. If the account offers no models, click Try again; if the list remains empty, close the sheet and continue without AI or choose another provider. Project editing does not depend on completing this sign-in.
+If the browser sign-in is cancelled, return to the sheet and try Continue with ChatGPT again. If it still says it is waiting, click Cancel sign-in first. If the account offers no models, click Try again; if the list remains empty, close the sheet and continue without AI or choose another provider. Project editing does not depend on completing this sign-in.
 
 ### Run AI on this Mac
 
@@ -56,6 +56,8 @@ If the browser sign-in is cancelled, return to the sheet and try Sign in with Ch
 6. Wait for AI on this Mac is ready, then click Done.
 
 Closing the sheet leaves an active model download running. Not now closes the sheet without requiring you to finish setup. A pending Breakdown request retries after setup is saved successfully.
+
+With AI on this Mac, Backlot can write a one-line synopsis in the background for each scene that has none (the "Write a synopsis for scenes that have none" box in AI settings). It does this only with Ollama on this Mac, never with a cloud provider. If you set the Ollama URL to another computer, background synopses are off, Set up AI does not offer AI on this Mac, and every assist you run sends the scene's script text to that computer, unencrypted if the URL starts with `http://`. To keep script text on this Mac, leave the Ollama URL at `127.0.0.1` or `localhost`.
 
 ## Public beta 7: earlier AI settings
 

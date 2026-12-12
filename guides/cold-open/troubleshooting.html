@@ -77,7 +77,7 @@
 <h2 id="an-fdx-export-refuses-to-run">An FDX export refuses to run</h2>
 <p>A script note is detached from the text it was pinned to. Reattach it from the Script Notes panel and export again. Cold Open blocks the export instead of saving a changed note.</p>
 <h2 id="the-file-changed-while-cold-open-was-saving">The file changed while Cold Open was saving</h2>
-<p>The app pauses autosave rather than overwriting an externally changed file; Settings &gt; Native autosave offers Save / resolve file conflict… to settle it. External-change detection covers ordinary edits; make a backup copy before you trust a conflicted merge by hand.</p>
+<p>If the file changes outside Cold Open, autosave pauses. Open Settings &gt; Autosave &gt; Review file conflict… and choose Save a copy… to keep both versions. Reloading the disk version discards edits that only exist in the open draft.</p>
 <h2 id="cold-open-crashed">Cold Open crashed</h2>
 <p>Recovery is separate from autosave and from history. On the next launch, accept the recovery prompt; the recovered snapshot is per document and explicit. If you chose Keep for later, open File &gt; Recover Unsaved Scripts… to bring the prompt back. File &gt; Draft History / Named Snapshot… (<code>⌘⇧H</code>) holds up to 64 versions (128 MB) per document with up to 20 named snapshots protected from pruning.</p>
 <h2 id="gatekeeper-will-not-open-the-app">Gatekeeper will not open the app</h2>
