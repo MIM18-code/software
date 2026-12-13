@@ -59,11 +59,11 @@ Format Draft for pasted text needs no microphone, only a ready formatter (your s
 
 ## Backlot will not connect or schedule flags are missing
 
-1. "Open this project in Backlot first, then try again." A handoff talks to the running Backlot project. Open that exact project in Backlot, then choose Reconnect in the handoff dialog (or choose `project.json` again).
-2. "That file is not valid JSON" or "This is not a Backlot project file." Select the `project.json` file inside your Backlot project folder, not a script file or unrelated JSON. Cold Open keeps your previous linked project if you pick an invalid file.
-3. "The Backlot project file can't be found." The project folder moved or was renamed. Choose Choose Backlot project… in the Production changes panel (or Settings > AI > Production data) to point at the new location.
+1. "Open this project in Backlot first, then try again." A handoff talks to the running Backlot project. Open that exact project in Backlot, then choose Reconnect in the handoff dialog (or pick the open project from the list).
+2. "That file is not valid JSON" or "This is not a Backlot project file." Select the folder Backlot created for your project (or its `project.json` file), not a script file or unrelated JSON. Cold Open keeps your previous linked project if you pick an invalid file.
+3. "The Backlot project file can't be found." The project folder moved or was renamed. Choose Change project… in the Production changes panel (or Settings > AI > Production data) to point at the new location.
 4. "This Backlot is newer than Cold Open knows." Update Cold Open so it matches the newer Backlot project contract.
-5. Apply reviewed import… is disabled. Resolve every unmatched scene in the preview list (match it to an existing scene or choose Create a new scene) and choose Review revised choices so Cold Open gets a fresh preview before applying.
+5. Update Backlot… is disabled. Resolve every unmatched scene in the preview list (match it to an existing scene or choose Create a new scene) and choose Update preview so Cold Open gets a fresh preview before updating Backlot.
 6. Duplicate scene numbers block preview. Open Production > Scene Number Conflicts… to resolve duplicate scene numbers before sending a draft to Backlot.
 
 ## One scene number, two scenes

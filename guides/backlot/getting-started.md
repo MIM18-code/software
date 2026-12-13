@@ -22,7 +22,7 @@ The app does not update itself. To update without Terminal, repeat these steps w
 
 Projects is the starting screen. On a new installation, Recent says Nothing opened yet. Create a project or open a file. An empty list is expected.
 
-Version 0.7.0 beta 11 includes the script reader and desktop PDF renderer. No Python environment, separate Chrome installation or AI download is needed for the workflows below.
+Version 0.7.0 beta 12 includes the script reader and desktop PDF renderer. No Python environment, separate Chrome installation or AI download is needed for the workflows below.
 
 ## Make an empty practice project
 
