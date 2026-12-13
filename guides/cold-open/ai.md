@@ -56,7 +56,7 @@ Off by default. In Settings > AI choose Off, When I press `⌘Return`, or When I
 The Production data section in Settings > AI can point at a Backlot project:
 
 1. Choose Choose…
-2. Select the Backlot project's `project.json`.
+2. Select your Backlot project folder (or the `project.json` file inside it).
 
 The assistant then answers production questions with that project's data. Neither app changes anything in the other's files for this.
 

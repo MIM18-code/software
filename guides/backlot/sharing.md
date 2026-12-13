@@ -1,10 +1,10 @@
 # Sharing a project
 
-Your Mac hosts the project. A guest connects from another Mac over your local network or Tailscale. You both work on the same project.
+Sharing lets someone else open and work in your project from their own Mac. Your Mac keeps the only copy of the files. They work in it live, over your Wi-Fi or over Tailscale. Nothing goes through a cloud server.
 
 In this chapter the person who owns the project is the host, and the person who joins is the guest. The examples use Dana Ruiz hosting, Sam Okafor joining and a project called "Lantern Road".
 
-To give someone an independent file instead, use [Send a Copy](projects-and-sending.md). Later changes stay in the copy where you made them.
+Sharing is not the same as Send a Copy. Send a Copy hands someone a separate file, and the two copies drift apart. Sharing keeps one project that both of you work in. See [Projects, backups, and sending a copy](projects-and-sending.md) for Send a Copy.
 
 ## Before you start
 
@@ -23,7 +23,7 @@ To give someone an independent file instead, use [Send a Copy](projects-and-send
 
 "Keep this Mac awake while sharing" is checked by default. Closing the lid still puts the Mac to sleep, and guests lose the connection until it wakes.
 
-The panel lists the addresses your invites will point to: "Invites point to 192.168.1.20 (Wi-Fi or local network) and 100.101.7.3 (Tailscale or VPN). People away from your network need Tailscale on both Macs." You can change the Port while nobody is connected. Leave it unless another app uses it.
+The panel shows a plain-English readiness line ("Ready for teammates on the same Wi-Fi" or "Ready for teammates on your Wi-Fi or working remotely with Tailscale") and an expandable guide for sharing across different locations with Tailscale. Exact network addresses and the Port setting live under **Network & advanced settings** at the bottom of the panel (leave the Port as-is unless another app uses it).
 
 Sharing stays on for that project. When you open the same project in Backlot again, sharing resumes.
 
@@ -41,7 +41,7 @@ Each person you have invited has a row with the access menu, Rename… and Revok
 ## Join a shared project (guest)
 
 1. Click the link in the invite. Or choose File > Join Shared Project…, paste the whole invite message and choose Continue.
-2. Backlot shows what the invite says: who it is from, which access it gives, and which addresses it will connect to. Nothing has connected yet. If you did not expect this invite, choose Cancel.
+2. Backlot shows who the invite is from and which access it gives (expand **Connection details** if you want to check the exact network addresses and port first). Nothing has connected yet. If you did not expect this invite, choose Cancel.
 3. Choose Join. Backlot says "Connecting to Dana Ruiz's Mac…" and opens the project in your window.
 
 The top bar shows "Shared by Dana Ruiz · Can edit" where the project switcher normally sits. Click it to see your device code.

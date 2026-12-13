@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sharing a project · Backlot</title><link rel="stylesheet" href="guide.css"></head>
 <body><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="index.html">Backlot user guide</a><a href="https://mindinmotionsoftware.com/#backlot">Get Backlot</a><a href="https://mindinmotionsoftware.com/downloads/Backlot-user-guide.zip" download>Download complete guide</a></header><div class="layout"><nav aria-label="Guide pages"><details><summary>Guide pages</summary><ul><li><a href="index.html">Guide home</a></li><li><a href="breakdown.html">Breakdown</a></li><li><a href="budget-and-costs.html">Budget and costs</a></li><li><a href="calendar.html">Calendar</a></li><li><a href="call-sheets.html">Call sheets</a></li><li><a href="day-reports.html">Day reports</a></li><li><a href="getting-started.html">Getting started with Backlot</a></li><li><a href="how-do-i.html">How do I…?</a></li><li><a href="people-and-dood.html">People and the DOOD</a></li><li><a href="projects-and-sending.html">Projects, backups, and sending a copy</a></li><li><a href="reports-and-exports.html">Reports and exports</a></li><li><a href="script-import-and-revisions.html">Script import, revisions, and live script</a></li><li><a href="setup-and-ai.html">Setup and AI providers</a></li><li><a aria-current="page" href="sharing.html">Sharing a project</a></li><li><a href="stripboard.html">Stripboard</a></li><li><a href="troubleshooting.html">Troubleshooting Backlot</a></li><li><a href="videos/index.html">Video walkthroughs</a></li></ul></details></nav><main id="content"><h1 id="sharing-a-project">Sharing a project</h1>
-<p>Your Mac hosts the project. A guest connects from another Mac over your local network or Tailscale. You both work on the same project.</p>
+<p>Sharing lets someone else open and work in your project from their own Mac. Your Mac keeps the only copy of the files. They work in it live, over your Wi-Fi or over Tailscale. Nothing goes through a cloud server.</p>
 <p>In this chapter the person who owns the project is the host, and the person who joins is the guest. The examples use Dana Ruiz hosting, Sam Okafor joining and a project called &quot;Lantern Road&quot;.</p>
-<p>To give someone an independent file instead, use <a href="projects-and-sending.html">Send a Copy</a>. Later changes stay in the copy where you made them.</p>
+<p>Sharing is not the same as Send a Copy. Send a Copy hands someone a separate file, and the two copies drift apart. Sharing keeps one project that both of you work in. See <a href="projects-and-sending.html">Projects, backups, and sending a copy</a> for Send a Copy.</p>
 <h2 id="before-you-start">Before you start</h2>
 <ul>
 <li>Both Macs need the same Backlot release.</li>
@@ -20,7 +20,7 @@
 <li>macOS may ask whether Backlot can accept incoming connections. Choose Allow. If you choose Deny, no one can connect.</li>
 </ol>
 <p>&quot;Keep this Mac awake while sharing&quot; is checked by default. Closing the lid still puts the Mac to sleep, and guests lose the connection until it wakes.</p>
-<p>The panel lists the addresses your invites will point to: &quot;Invites point to 192.168.1.20 (Wi-Fi or local network) and 100.101.7.3 (Tailscale or VPN). People away from your network need Tailscale on both Macs.&quot; You can change the Port while nobody is connected. Leave it unless another app uses it.</p>
+<p>The panel shows a plain-English readiness line (&quot;Ready for teammates on the same Wi-Fi&quot; or &quot;Ready for teammates on your Wi-Fi or working remotely with Tailscale&quot;) and an expandable guide for sharing across different locations with Tailscale. Exact network addresses and the Port setting live under <strong>Network &amp; advanced settings</strong> at the bottom of the panel (leave the Port as-is unless another app uses it).</p>
 <p>Sharing stays on for that project. When you open the same project in Backlot again, sharing resumes.</p>
 <h2 id="invite-someone-host">Invite someone (host)</h2>
 <ol>
@@ -34,7 +34,7 @@
 <h2 id="join-a-shared-project-guest">Join a shared project (guest)</h2>
 <ol>
 <li>Click the link in the invite. Or choose File &gt; Join Shared Project…, paste the whole invite message and choose Continue.</li>
-<li>Backlot shows what the invite says: who it is from, which access it gives, and which addresses it will connect to. Nothing has connected yet. If you did not expect this invite, choose Cancel.</li>
+<li>Backlot shows who the invite is from and which access it gives (expand <strong>Connection details</strong> if you want to check the exact network addresses and port first). Nothing has connected yet. If you did not expect this invite, choose Cancel.</li>
 <li>Choose Join. Backlot says &quot;Connecting to Dana Ruiz&#39;s Mac…&quot; and opens the project in your window.</li>
 </ol>
 <p>The top bar shows &quot;Shared by Dana Ruiz · Can edit&quot; where the project switcher normally sits. Click it to see your device code.</p>

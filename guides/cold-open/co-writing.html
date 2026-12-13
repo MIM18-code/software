@@ -7,14 +7,14 @@
 <ol>
 <li>Open the <code>.screenplay</code> file you want to share. Co-writing is a native-format feature.</li>
 <li>Choose File &gt; Share for Co-writing….</li>
-<li>Cold Open opens the session. Under Where is your co-writer?, choose On the same Wi-Fi or local network, or On a different network.</li>
+<li>Cold Open opens the session. Under Where is your co-writer?, choose On the same Wi-Fi or local network, or In a different location (over the internet).</li>
 <li>Once the selected route connects, copy the Editing invite privately to your co-writer. They open the link in Cold Open, check the invitation and choose Join. If their messaging app shows plain text, they can paste the link into File &gt; Join Co-writing Session….</li>
 </ol>
 <p>Connection diagnostics in the panel show the local address versus a live connection, so a no-network situation is visible instead of silent.</p>
 <h2 id="on-the-same-network">On the same network</h2>
 <p>Connect both Macs to the same trusted Wi-Fi or local network. Choose that route under Where is your co-writer?. If no network is found, the local option says On this Mac only; connect to the network before sending a local invite.</p>
 <h2 id="in-another-city-tailscale">In another city: Tailscale</h2>
-<p>Choose On a different network. Install Tailscale on both Macs, sign in and connect. If the co-writer cannot see your Mac, use Share on the Mac&#39;s entry in the Tailscale Machines page and send that access invitation privately. After they accept it, return to Cold Open and choose Check Tailscale again if shown. Copy the Editing invite when it appears. Keep the host Mac awake with the script open. Tailscale offers a free Personal plan for non-commercial use; check its <a href="https://tailscale.com/pricing">current plans</a> for your production. Accounts belong to Tailscale.</p>
+<p>Choose In a different location (over the internet). Cold Open connects your Macs directly so your script never sits on a third-party cloud server; for different locations, both Macs use Tailscale (a free, private connection app). Install Tailscale on both Macs, sign in, and turn it on. If the co-writer cannot see your Mac, open your Tailscale Machines page, choose Share next to this Mac, and send them the link. After they accept it, return to Cold Open and choose Check connection again if shown. Copy the Editing invite when it appears. Keep the host Mac awake with the script open. Tailscale offers a free Personal plan for non-commercial use; check its <a href="https://tailscale.com/pricing">current plans</a> for your production. Accounts belong to Tailscale.</p>
 <h2 id="in-another-city-your-own-relay">In another city: your own relay</h2>
 <p>Settings &gt; Co-writing has a Self-hosted relay box. Leave it empty to share over the local network. Otherwise run the relay from a clone of this repository after installing its dependencies with <code>npm install</code>. It requires the Node version listed in the repository&#39;s <code>package.json</code>. From the repository root:</p>
 <pre><code class="language-bash">node packages/relay/src/cli.ts --port 4455 --host 0.0.0.0

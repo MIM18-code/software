@@ -8,7 +8,7 @@ Cold Open shares the live script with other writers. Everyone edits the same dra
 
 1. Open the `.screenplay` file you want to share. Co-writing is a native-format feature.
 2. Choose File > Share for Co-writing….
-3. Cold Open opens the session. Under Where is your co-writer?, choose On the same Wi-Fi or local network, or On a different network.
+3. Cold Open opens the session. Under Where is your co-writer?, choose On the same Wi-Fi or local network, or In a different location (over the internet).
 4. Once the selected route connects, copy the Editing invite privately to your co-writer. They open the link in Cold Open, check the invitation and choose Join. If their messaging app shows plain text, they can paste the link into File > Join Co-writing Session….
 
 Connection diagnostics in the panel show the local address versus a live connection, so a no-network situation is visible instead of silent.
@@ -19,7 +19,7 @@ Connect both Macs to the same trusted Wi-Fi or local network. Choose that route 
 
 ## In another city: Tailscale
 
-Choose On a different network. Install Tailscale on both Macs, sign in and connect. If the co-writer cannot see your Mac, use Share on the Mac's entry in the Tailscale Machines page and send that access invitation privately. After they accept it, return to Cold Open and choose Check Tailscale again if shown. Copy the Editing invite when it appears. Keep the host Mac awake with the script open. Tailscale offers a free Personal plan for non-commercial use; check its [current plans](https://tailscale.com/pricing) for your production. Accounts belong to Tailscale.
+Choose In a different location (over the internet). Cold Open connects your Macs directly so your script never sits on a third-party cloud server; for different locations, both Macs use Tailscale (a free, private connection app). Install Tailscale on both Macs, sign in, and turn it on. If the co-writer cannot see your Mac, open your Tailscale Machines page, choose Share next to this Mac, and send them the link. After they accept it, return to Cold Open and choose Check connection again if shown. Copy the Editing invite when it appears. Keep the host Mac awake with the script open. Tailscale offers a free Personal plan for non-commercial use; check its [current plans](https://tailscale.com/pricing) for your production. Accounts belong to Tailscale.
 
 ## In another city: your own relay
 
