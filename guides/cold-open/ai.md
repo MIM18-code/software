@@ -62,7 +62,7 @@ The assistant then answers production questions with that project's data. Neithe
 
 ## AI users' first-use consent
 
-The first time you use casting help or sentence completion on a cloud provider, Cold Open asks once before sending anything. It always names the provider that answered in the answer's header.
+The first time you use casting help, sentence completion, or card summaries with a cloud provider (or Ollama on another machine), Cold Open asks once before sending anything. It always names the provider that answered in the answer's header.
 
 ## Video walkthrough
 

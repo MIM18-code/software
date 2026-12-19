@@ -30,7 +30,7 @@ Format Draft for pasted text needs no microphone, only a ready formatter (your s
 
 ## Dictation does not start
 
-1. Settings > Dictation: choose Prepare engine. The app includes Parakeet and loads it locally. Apple speech requires macOS 26 or later and may download the system speech asset for your language; prepare it before going offline.
+1. Dictate panel or Settings > Dictation: download the offline Parakeet speech engine once (about 603 MB; a paused or interrupted download resumes from where it stopped), then choose Prepare engine if needed. Apple speech requires macOS 26 or later and may download the system speech asset for your language; prepare it before going offline.
 2. macOS needs microphone permission the first time. Check System Settings > Privacy & Security > Microphone.
 3. The speech helper path is found automatically; if it is not, Choose… points at it manually.
 
