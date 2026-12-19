@@ -46,15 +46,29 @@ File > New from Template… starts a script with a template's layout and act str
 
 To change an existing script's layout, use Format > Document Layout and Templates…. You can edit margins and every element's indents, spacing, caps and alignment. The commit is one undoable edit and a preview shows the new page count before you apply it.
 
-## Smart paste
+## Pasting scripts and Smart Paste
 
-Three paste choices live in the Edit menu:
+Four paste choices live in the Edit menu:
 
-1. Paste (`⌘V`) and Paste and Match Style use the clipboard's own text.
-2. Edit > Paste Literal Text puts the text into the current element with no interpretation.
-3. Edit > Smart Paste / Clean PDF Text… (`⌘⌥⇧V`) guesses screenplay elements, shows the result before inserting, and never drops lines. For text copied from a PDF, suspected page numbers, headers and footers start unchecked so you tick only the lines you want removed, and lowercase continuation lines are joined only if you turn that option on.
+1. Paste (`⌘V`) preserves screenplay elements and inline formatting when you paste from Final Draft, Fade In, WriterDuet, Arc Studio, Highland, Google Docs, Fountain, or another Cold Open script.
+2. Paste and Match Style (`⌘⌥⇧V`) pastes plain text into the current element without splitting or reformatting it.
+3. Edit > Paste Literal Text inserts the clipboard text literally into the current element with no interpretation.
+4. Edit > Smart Paste / Clean PDF Text… (`⌘⇧V`) previews screenplay guesses before inserting and never drops lines. For text copied from a PDF, suspected page numbers, headers and footers start unchecked so you tick only the lines you want removed, and lowercase continuation lines join only if you turn that option on.
 
 Nothing is discarded without a preview. One Undo restores the original draft.
+
+## A reference script beside yours
+
+File > Open Reference Script… opens another script in the Reference right panel, read-only, to read and copy from while you write. You can also drop an `.fdx`, `.fountain`, `.screenplay`, `.spmd` or `.txt` file on the panel. Jump to a scene from the menu at the top. Copied text pastes into your script with its element types. Cold Open never saves the reference file. Choose another… swaps it, Close puts it away, and the panel's edge drags wider.
+
+## Rhyming dictionary
+
+Tools > Find Rhymes for Word (or the Rhymes right panel) searches an offline rhyming dictionary built into the app. Nothing goes to the network.
+
+- Opening the panel looks up the word under your cursor, or the last word of a selected phrase.
+- Results group perfect rhymes by syllable count, followed by last-syllable rhymes and near rhymes.
+- Rare words, names and places stay hidden until you check Include rare words.
+- Click a word to copy it; press Return on a word, or click `↵`, to insert it at your cursor.
 
 ## Finding things
 

@@ -21,11 +21,13 @@ If Auto-format held a take for review, pressing `⌘⇧Enter` or choosing **Form
 
 Turn on **Auto-format** beside Format Draft, or use Settings > Draft formatting > Automatically format incoming text. Wispr Flow's completed dictation and plain-text paste from other apps then format automatically. The option is off until you enable it.
 
+Auto-format and Format Draft check for a formatter before they run. With no AI set up, the Set up AI sheet opens first and Auto-format stays off until setup finishes; close the sheet and nothing changes. Once setup finishes and you close the sheet, Auto-format turns on, or Format Draft formats the passage you asked for. If AI was set up but stopped working (Ollama not running, the formatting model missing, ChatGPT signed out or an API key missing), a message says what is wrong and opens the place to fix it.
+
 Each incoming passage goes into its own paragraph. The cursor moves to a fresh line so you can dictate again or keep typing while formatting runs. Earlier writing stays outside the replacement range, including text before and after a paste made in the middle of a paragraph. Successive takes format in order.
 
 If you edit or undo an incoming passage before formatting finishes, that result cannot replace your work. Turning Auto-format off cancels pending formatting, clears any held review take, and keeps the incoming text. Incoming passages format cleanly right onto the page without inserting review notes. Missing times of day are inferred from the scene context, and speech with no named speaker uses `UNKNOWN` (keeping any extension such as `(V.O.)`).
 
-Only an unavailable formatter or damage to the words (dropped, added, or reordered text) leaves the incoming passage unchanged. The notice explains why in plain terms for pasted or dictated text ("original words", "the scene"). When Auto-format holds a formatted result for review, pressing `⌘⇧Enter` or choosing **Format Draft** (on that passage, or from the blank line right below it where Auto-format left your cursor) opens that held result immediately without running the model again. Editing the passage, switching documents, or turning Auto-format off clears the held result. If the formatter was unavailable or returned an error, no result is cached; select or place the cursor in the passage and run **Format Draft** again once the formatter is ready.
+Only an unavailable formatter or damage to the words (dropped, added, or reordered text) leaves the incoming passage unchanged. The notice explains why in plain terms for pasted or dictated text ("original words", "the scene"). Editing a held passage, switching documents, or turning Auto-format off clears the held result. If the formatter was unavailable or returned an error, no result is cached; select or place the cursor in the passage and run **Format Draft** again once the formatter is ready.
 
 A highlighted selection uses normal paste. Text copied within Cold Open keeps its existing screenplay formatting. Normal typing does not trigger automatic formatting.
 
@@ -62,7 +64,7 @@ Dictated passages format cleanly right onto the page without inserting review no
 To set the engine, open Settings > Dictation:
 
 1. Speech engine: Parakeet (recommended), Apple speech recognition (macOS 26 or later), or Whisper.
-2. Choose Prepare engine. Cold Open includes the Parakeet speech model. You can use it offline from the first recording. Apple speech needs macOS 26 or later. Prepare engine may download and install the [system speech asset](https://developer.apple.com/documentation/speech/assetinventory) for your selected language if it is missing. Prepare it while online before recording offline.
+2. Download the offline Parakeet speech engine once (about 603 MB) from the Dictate panel or Settings > Dictation. It stays installed across Cold Open updates and runs offline on your Mac afterward. Choose Prepare engine to warm it before recording. Apple speech needs macOS 26 or later and may download the [system speech asset](https://developer.apple.com/documentation/speech/assetinventory) for your language when you choose Prepare engine; prepare it while online before recording offline.
 3. Dictation button: click to start and stop, or hold to talk.
 
 macOS asks for microphone access the first time; only recording needs it.
@@ -76,7 +78,7 @@ The Dictate panel also accepts a pasted transcript. Paste it, choose Format, the
 - Cold Open itself is free.
 - The local formatter model is a 3.10 GB Ollama model, downloaded once, on your disk.
 - Formatting with ChatGPT counts against your ChatGPT plan's usage; with an API key, the provider bills that key.
-- Dictation runs on your Mac. The app download includes Parakeet. Wispr Flow users can use Flow's normal shortcut in the script editor.
+- Dictation runs offline on your Mac after a one-time 603 MB Parakeet download inside the app. Wispr Flow users can use Flow's normal shortcut in the script editor.
 - Wispr Flow, if you use it, bills under its own plan; Cold Open only receives its text.
 
 ## Video walkthrough

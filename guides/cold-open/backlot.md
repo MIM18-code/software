@@ -40,7 +40,7 @@ A change to a line of action or dialogue can affect production even when the sce
 
 ## From Backlot's side
 
-Backlot imports `.fdx` files (with tags), Fountain, and the same handoff you produced above. See the [Backlot guide to reviewing a script](https://mindinmotionsoftware.com/guides/backlot/script-import-and-revisions.html) for the next steps.
+Backlot imports `.fdx` files (with tags), Fountain, and the same handoff you produced above. Its user guide in the Backlot repo's docs folder covers that side of the flow.
 
 ## Save the master
 

@@ -26,7 +26,9 @@ Script > Duplicate / Move / Split / Merge Scene… opens a preview before it tou
 3. For duplicate, choose whether attached notes, replies and alternatives come along to the new scene.
 4. Choose the action button (Duplicate scene, Move scene, Split scene, or Merge scenes). Each operation is one Undo.
 
-Numbered or page-locked drafts are refused. Split needs the caret placed in the script first.
+Numbered or page-locked drafts are refused. Split needs the cursor placed in the script first.
+
+To start a new scene right from the script page, highlight text inside a scene and click **New scene here** above the selection (or choose Script > New Scene at Selection). Cold Open inserts a blank scene heading right before the selection with your cursor ready to type, keeping your words and attached notes intact. One Undo restores the original scene.
 
 ## The views
 
@@ -35,7 +37,7 @@ The switcher in the middle of the title bar reads Brainstorm, Write and Plan. Wr
 | View | Shortcut | What it shows |
 | --- | --- | --- |
 | Script | `⌃⌘1` | The page. |
-| Cards | `⌃⌘2` | One card per scene with cast and page position, in small, medium or large. |
+| Cards | `⌃⌘2` | One card per scene with cast, page position, opening-action preview when a scene has no synopsis, and optional AI summaries, in small, medium or large. |
 | Outline | `⌃⌘3` | Scene headings and lengths, collapsible sections. |
 | Story Map | `⌃⌘4` | Timeline of scenes by page length with target structure points. |
 | Beats | `⌃⌘5` | Ideas parked before you promote them into scenes. |
@@ -43,6 +45,8 @@ The switcher in the middle of the title bar reads Brainstorm, Write and Plan. Wr
 | Brainstorm | `⌃⌘7` | A new note ready to type or dictate, with your open notes under it. |
 
 In Cards and Outline, drag a scene to move it, or focus its card or heading and press `⌥` with an arrow key.
+
+In Cards, scenes without a synopsis show their opening action in grey until you type a synopsis. When an AI provider is ready in Settings > AI, each card offers **Summarize** (or **⋯ > Rewrite summary** once a synopsis exists), and the toolbar offers **Summarize all cards** to fill cards without a synopsis while keeping any synopsis you already wrote. Every summary is one Undo step.
 
 ## Story Map and structure points
 

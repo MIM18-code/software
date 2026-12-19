@@ -19,7 +19,7 @@ Cold Open > Settings… (`⌘,`) opens a single window with these panes. A few r
 | Formatting models | The pinned Ollama model Format Draft uses on this Mac (see [Format Draft and dictation](dictation.md)). |
 | Draft formatting | Auto-format incoming dictation and plain-text paste; preview manual changes; configure the formatter. |
 | AI | Set up AI… guided setup, provider choice and keys, Advanced local address/model, sentence completion, proofreading checks, Backlot production data (see [AI setup](ai.md)). |
-| Dictation | Speech engine (Parakeet recommended, Apple speech recognition, Whisper), dictation button style, Format with (your selected AI model or only a model on this Mac), model server. |
+| Dictation | Speech engine (Parakeet recommended, Apple speech recognition, Whisper), download or remove the offline Parakeet speech engine, dictation button style, Format with (your selected AI model or only a model on this Mac), model server. |
 | Printing | Scene numbers, (CONT'D) behavior, header text, paper, title page, revision marks (see [Exports](exports.md)). |
 | Co-writing | Your display name and the optional self-hosted relay (see [Co-writing](co-writing.md)). |
 | Workspace & optional goals | Three workspace presets (writing, rewriting, rehearsal), Save current workspace, Restore saved workspace, and an optional private word goal shown in the status bar. Off by default; no streaks, reminders or analytics. |

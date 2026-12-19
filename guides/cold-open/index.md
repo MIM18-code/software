@@ -2,14 +2,14 @@
 
 Cold Open is a free, open-source screenwriting app for Apple silicon Macs (macOS 14+). It writes screenplays with Final Draft's elements and pagination, works with Final Draft and Fountain files, and shares one live script with co-writers, an iPhone and the Backlot production app.
 
-Cold Open is in beta. This guide covers 0.1.0 beta 40, including bundled offline Parakeet dictation, cloud or local draft formatting with Auto-format, and the current AI setup, Backlot and co-writing screens. Some recordings show earlier screens, which the guide identifies.
+Cold Open is in beta. This guide covers 0.1.0 beta 41, including Final Draft paste formatting, the side-by-side reference script, offline rhyming dictionary, card previews and AI summaries, New Scene at Selection, on-demand offline Parakeet dictation, and the current AI setup, Backlot and co-writing screens. Some recordings show earlier screens, which the guide identifies.
 
 ## Pages
 
 | Page | Read it to |
 | --- | --- |
 | [Getting started](getting-started.md) | Install (DMG or Homebrew), first launch, and a five-minute first project. |
-| [Writing and formatting](writing.md) | Elements, keyboard flow, SmartType, templates, smart paste, find and replace, tabs. |
+| [Writing and formatting](writing.md) | Elements, keyboard flow, SmartType, templates, paste formatting, reference script, rhymes, find and replace, tabs. |
 | [Format Draft and dictation](dictation.md) | Turn rough text into screenplay elements, choose which model formats, dictate. |
 | [Scenes, the navigator, and views](scenes-and-views.md) | Reorder scenes, scene operations, Cards, Outline, Story Map, Beats, Canvas, Brainstorm. |
 | [Title page, revisions, and locked scene numbers](title-page-and-revisions.md) | Title pages, colored revisions, locked pages and numbers, omissions, draft history. |
