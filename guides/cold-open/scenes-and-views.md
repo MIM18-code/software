@@ -17,6 +17,25 @@ The list shows every scene with its number, its length in page eighths, and tota
 - View > Go to Page… (`⌘⌥G`) jumps to a page; locked page numbers such as 12A work.
 - View > Back to Previous Location (`⌘⌥Left`) and Forward to Next Location (`⌘⌥Right`) retrace your cursor's path during the session, skipping deleted positions.
 
+## Rewrite a scene on a blank page
+
+On the Mac, click in a scene and choose **Rewrite scene…** at the bottom of the scene navigator. You can also choose **Script > Rewrite Scene in New Window…**.
+
+The new window opens on an empty Action line under the scene heading. The number, page layout and character suggestions come from your script. You can edit the heading and use Return, Tab and the usual element shortcuts. Keep the rewrite to one scene. The original stays in place while you write.
+
+Choose **Review rewrite…** when you're ready.
+
+- **Whole scene** replaces the scene through its last line. The next heading, section or act break stays in place.
+- **Opening only** lets you choose the first original line to keep. Check where the new text meets the old, then choose **Replace opening**. A character cue, its parentheticals and dialogue stay together, as do both halves of dual dialogue.
+
+If you end on an action paragraph or complete speech that appears exactly once in the original, Cold Open suggests keeping the lines that follow. You can change the choice before applying. For example, if you like the last exchange, choose the first speaker in that exchange under **Keep the original from**. You don't have to retype it.
+
+The cursor lands at the end of your new text. One Undo (`⌘Z`) in the script restores the original. For a saved `.screenplay` with automatic [Draft History](title-page-and-revisions.md#draft-history) on, Cold Open also keeps the previous draft there.
+
+The scene keeps its number, synopsis and standalone notes. Tags and inline notes on words you replace go with those words. Notes pinned to deleted text may need to be [reattached](script-notes.md#script-notes).
+
+**Save Rewrite** (`⌘S`) saves a separate file. Close the rewrite without applying to leave the original alone. You can keep editing other scenes while the rewrite is open. If someone edits the same scene or you close the original script, Cold Open keeps the rewrite open so you can copy or save it separately.
+
 ## Scene operations
 
 Script > Duplicate / Move / Split / Merge Scene… opens a preview before it touches anything:

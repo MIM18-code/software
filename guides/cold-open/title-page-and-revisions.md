@@ -1,6 +1,6 @@
 # Title page, revisions, and locked scene numbers
 
-Everything a production draft needs lives under these two areas: File > Title Page… and the Production menu.
+Use Edit > Track Changes… to review wording with a co-writer. Use the Production menu to mark a revision set or lock scene numbers for a shoot.
 
 ![Revisions dialog with a new revision set](images/cmd-revisions.newSet.png)
 
@@ -12,6 +12,18 @@ File > Title Page… opens the title page editor: Title, Credit ("written by" wo
 2. Choose Save.
 
 The title sits centered a third of the way down the page, the contact block prints at the bottom left and the draft date at the bottom right. The title page prints with the script when "Print the title page" is checked in Settings > Printing.
+
+## Track changes
+
+1. Choose **Edit > Track Changes…**. Check your name. This is also the name other writers see when you co-write.
+2. Turn on **Track changes** for the script. New insertions, replacements, deletions and paragraph breaks appear in the panel. A run of typing usually counts as one change. Each writer has a color.
+3. Use **Previous** and **Next** to move through the script, or click marked words with the panel open. **Go to change** takes you to the passage. The panel shows the deleted wording so it stays off the printed page.
+4. **Accept** keeps the new wording. **Reject** restores the earlier wording, including its formatting. **Accept All…** and **Reject All…** ask before applying the whole batch. Press `⌘Z` to undo a decision.
+5. Turn off **Show changes on page** to read a clean page while continuing to track. Turn off **Track changes** to stop recording edits. Pending changes stay available from the status bar.
+
+If another edit overlaps a proposal, review the newer one first. Cold Open disables Reject where it can no longer identify the passage. If two writers replaced overlapping parts of a sentence while disconnected, you may need to edit the sentence by hand. Accept clears that mark and keeps the current text.
+
+Choose **File > Save As…** and keep a `.screenplay` master to reopen or share the review. FDX, Fountain and PDF exports carry the current script wording. Track Changes records text edits. If [Revision Mode](#revisions) is also on, it marks edits for production, including wording restored with Reject.
 
 ## Number scenes
 

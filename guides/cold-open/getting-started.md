@@ -66,7 +66,7 @@ The [tagged Final Draft sample](sample/Night-Ferry-tagged.fdx) includes prop and
 ## Bring in an existing draft
 
 1. Press `⌘O` (File > Open…).
-2. Choose a `.fdx`, `.fountain` or `.screenplay` file.
+2. Choose a `.fdx`, `.fountain` or `.screenplay` file. For a PDF, [preview the layout and open an editable copy](exports.md#import-a-pdf).
 3. To keep a Final Draft or Fountain original untouched, choose File > Save As… and save a Cold Open copy. After that, `⌘S` updates your copy.
 
 Every page in this guide:

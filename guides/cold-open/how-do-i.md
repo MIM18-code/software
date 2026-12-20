@@ -65,6 +65,10 @@ For a shoot day, check the approved draft in [Backlot](backlot.md), then open Ca
 3. Production > New Revision Set…: pick the color of your next draft, set the date and mark, Create revision set.
 4. Rewrite. Changed text carries the mark; Settings > Printing decides whether marked pages print in color.
 
+## Rewrite the opening and keep the ending
+
+Click in the scene and choose **Script > Rewrite Scene in New Window…**. Write the new opening under the heading. Choose **Review rewrite… > Opening only**, pick the first line of the ending you want to keep and choose **Replace opening**. See [Rewrite a scene on a blank page](scenes-and-views.md#rewrite-a-scene-on-a-blank-page).
+
 ## Keep a dangerous cut
 
 1. Select the passage.
