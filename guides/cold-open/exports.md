@@ -6,7 +6,7 @@ Everything lives in the File menu, except exports from Terminal at the end of th
 
 | Command (File menu) | Produces | Keeps |
 | --- | --- | --- |
-| Export Final Draft (.fdx)… | `.fdx` | Revision colors, tags, script notes, scene numbers, dual dialogue, styles. |
+| Export Final Draft (.fdx)… | `.fdx` | Revision colors, tags, script notes, scene numbers, dual dialogue, styles and [alternate dialogue](script-notes.md#alternate-dialogue). |
 | Export Movie Magic Scheduling (.sex)… | `.sex` | Scene data and breakdown tags for Movie Magic Scheduling. |
 | Export Fountain… | `.fountain` | Text and element types only. No revision colors, tags, locked scene numbers or script notes. |
 | Save As… (`⌘⇧S`) | `.screenplay` | Everything, including history identity, project material and structure points. |
@@ -19,6 +19,16 @@ Two cautions before an export:
 - If a script note lost the text it was pinned to, Cold Open blocks the FDX export and tells you, rather than silently saving a changed note. Reattach the note and export again.
 
 File > Show in Finder reveals the saved screenplay you have open. To find an export, use the folder you chose in its save dialog.
+
+## Import a PDF
+
+1. Choose **File > Import PDF…** or open a PDF with `⌘O`. Cold Open reads selectable text on your Mac.
+2. Check **First page is a title page** if the first page contains credits. Check the title and author in the preview. Uncheck it to keep that page in the script.
+3. Review the element labels and line breaks. The option to remove page numbers and repeated headers or footers appears when Cold Open detects them. Turn it off to keep those lines.
+4. Choose **Open editable copy**. If another draft is open, the copy opens separately. Check character cues, columns, scene numbers and page breaks against the original. You can edit credits in **File > Title Page…**.
+5. Press `⌘S` to save the new script. The original PDF stays unchanged.
+
+The preview shows up to 150 script elements. Import includes all detected text after the choices above. A PDF describes where text sits on a page, so unusual layouts may need manual corrections. Image-only pages need text recognition (OCR) first. For password-protected files choose an unlocked copy. Split large files into parts of at most 50 MB, 1,000 pages and two million characters each.
 
 ## PDF and printing
 

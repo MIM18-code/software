@@ -3,7 +3,7 @@
 Two note systems, each with a different job:
 
 - Script notes ride along with the screenplay and reach Final Draft as script notes.
-- Everything else (threaded notes, bookmarks, cuts, alternatives, beats) is project material that stays in your `.screenplay` file.
+- Threaded notes, bookmarks, cuts and beats stay in your `.screenplay` file. [Alternate dialogue](#alternate-dialogue) also travels with a Final Draft script.
 
 ## Script notes
 
@@ -31,7 +31,17 @@ The Tools menu keeps them together: Tools > Notes, Bookmarks and Alternatives op
 
 The panel groups them under Project material with filters: Notes, Bookmarks, Alternatives, Cuts, and Include resolved notes. Searching filters them as you type.
 
-None of this prints or exports with ordinary script exports. Save a `.screenplay` file to keep the project material across sessions and edits.
+Save a `.screenplay` master to keep all the project material. Only the active wording prints.
+
+## Alternate dialogue
+
+1. Place the caret in a dialogue paragraph. Choose **Tools > New Alternative…** and write a different take. **Keep alternative** saves it without changing the speech on the page.
+2. Choose **Script > Alternate Dialogue** to see saved takes, including those that came from Final Draft. Search by speaker or wording. **Go to text** shows the line in context.
+3. Choose **Swap into draft…** to make a take active. The previous line becomes an alternative. Press `⌘Z` to reverse the swap. If Track Changes is on, rejecting the swap also puts both lines back.
+
+Saving or exporting a full Final Draft file shares the other takes attached to dialogue, even when you haven't swapped them in. Keep private experiments in the Dialogue Desk. Project names, authors, unfinished Dialogue Desk drafts, unattached wording and alternatives to action, lyrics or parentheticals stay in the `.screenplay` file. Fountain and PDF include only the active take.
+
+If Cold Open cannot interpret a group of takes, it keeps the original FDX data and warns you. The editor can hold up to 400 project items, including alternate lines.
 
 ## Brainstorm
 
