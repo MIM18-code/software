@@ -160,8 +160,8 @@ APPS = {
         "what": "Free camera card offload and verification for Mac",
         "tagline": "Copy a camera card to several drives and check the backups.",
         "summary": "Dumptruck copies camera cards to backup drives and verifies the new copies with checksums in Full mode. Pick a folder or a few clips to copy just those files. Keep the card after a partial offload.",
-        "shot": "dumptruck-running",
-        "shot_alt": "Dumptruck copying card A001 to two destinations: a truck on an orange bar at 66% copied, and a blue verified bar for each destination.",
+        "shot": "dumptruck-copying",
+        "shot_alt": "Dumptruck copying card A001 to two destinations: a truck on an orange bar at 62% copied, and a blue verified bar for each destination.",
         "lede": "Copy a camera card to several drives at once. In Full mode, Dumptruck reads back each new copy and checks it against the source. For a whole-card backup, select the card itself. If you choose a folder, the result covers only that folder.",
         "note": "SAFE TO CLEAR applies to the whole card at the time of the check. A drive can fail later. Dumptruck is still a beta, so keep your usual backup routine and check your copies before erasing a card. Dumptruck has no erase button.",
         "features": [
