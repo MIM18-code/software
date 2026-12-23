@@ -160,7 +160,8 @@ APPS = {
         "what": "Free camera card offload and verification for Mac",
         "tagline": "Copy a camera card to several drives and check the backups.",
         "summary": "Dumptruck copies camera cards to backup drives and verifies the new copies with checksums in Full mode. Pick a folder or a few clips to copy just those files. Keep the card after a partial offload.",
-        "shot_alt": "Dumptruck after an offload: card A001 marked VERIFIED, with a green lane for each of two backup drives.",
+        "shot": "dumptruck-running",
+        "shot_alt": "Dumptruck copying card A001 to two destinations: a truck on an orange bar at 66% copied, and a blue verified bar for each destination.",
         "lede": "Copy a camera card to several drives at once. In Full mode, Dumptruck reads back each new copy and checks it against the source. For a whole-card backup, select the card itself. If you choose a folder, the result covers only that folder.",
         "note": "SAFE TO CLEAR applies to the whole card at the time of the check. A drive can fail later. Dumptruck is still a beta, so keep your usual backup routine and check your copies before erasing a card. Dumptruck has no erase button.",
         "features": [
@@ -174,7 +175,8 @@ APPS = {
             ("Camera formats", "The optional camera helpers read R3D, BRAW and ARRIRAW metadata. The bundled ARRIRAW helper can render ALEXA Mini previews using the camera’s Rec.709 look. You can copy and verify files without enabling the helpers."),
         ],
         "clips": [
-            ("offload", "Offloading one card to two drives"),
+            ("two-destinations", "Copying one card to two destinations",
+             "Dumptruck copies A001 to two destinations and verifies every file. The card and both destinations are disk images on one Mac, so it shows VERIFIED and tells you to keep the card."),
         ],
         "install_note": "Open the disk image and drag Dumptruck to Applications. If you have 0.6.8 or earlier, finish your transfers and quit the old version before replacing it. Requires an Apple Silicon Mac with macOS 14 Sonoma or later.",
         "brew": "dumptruck",
@@ -278,11 +280,12 @@ def masthead(root, current=None):
 def shot(slug, root, *, lazy, wide=False, link=None):
     app = APPS[slug]
     from PIL import Image  # only for the real pixel sizes
-    w, h = Image.open(ROOT / f"assets/shots/{slug}-1600.webp").size
+    pic = app.get("shot", slug)
+    w, h = Image.open(ROOT / f"assets/shots/{pic}-1600.webp").size
     loading = ' loading="lazy" decoding="async"' if lazy else ' fetchpriority="high"'
     sizes = "(max-width: 1100px) 94vw, 1044px" if wide else "(max-width: 900px) 94vw, 620px"
-    img = (f'<img src="{root}assets/shots/{slug}-1600.webp" '
-           f'srcset="{root}assets/shots/{slug}-800.webp 800w, {root}assets/shots/{slug}-1600.webp {w}w" '
+    img = (f'<img src="{root}assets/shots/{pic}-1600.webp" '
+           f'srcset="{root}assets/shots/{pic}-800.webp 800w, {root}assets/shots/{pic}-1600.webp {w}w" '
            f'sizes="{sizes}" width="{w}" height="{h}" alt="{esc(app["shot_alt"])}"{loading}>')
     if link:
         img = f'<a href="{link}" aria-label="More about {esc(app["name"])}">{img}</a>'
@@ -360,13 +363,13 @@ def clips_section(slug, root):
     if "clips" not in app:
         return ""
     figures = []
-    for name, title in app["clips"]:
+    for name, title, *caption in app["clips"]:
         w, h = media_size(f"assets/video/{slug}-{name}.webp")
         figures.append(
             f'<figure><video controls muted playsinline preload="none" width="{w}" height="{h}" '
             f'poster="{root}assets/video/{slug}-{name}.webp" aria-label="{esc(title)}">'
             f'<source src="{root}assets/video/{slug}-{name}.mp4" type="video/mp4"></video>'
-            f"<figcaption>{esc(title)}</figcaption></figure>")
+            f"<figcaption>{esc(caption[0] if caption else title)}</figcaption></figure>")
     hint = ""
     if "guide" in app:
         guide = app["guide"][0].rsplit("/", 1)[0] + "/videos/index.html"
@@ -477,7 +480,7 @@ def build_app(slug):
         "downloadUrl": rel["dmg"],
         "license": "https://spdx.org/licenses/" + {"GPL-3.0": "GPL-3.0-only"}.get(app["license"], app["license"]) + ".html",
         "image": f"{SITE}/{app['icon']}",
-        "screenshot": f"{SITE}/assets/shots/{slug}-1600.webp",
+        "screenshot": f"{SITE}/assets/shots/{app.get('shot', slug)}-1600.webp",
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
         "author": {"@type": "Organization", "name": "MindInMotion", "url": SITE + "/"},
     }
@@ -568,7 +571,7 @@ def build_og():
         d = ImageDraw.Draw(im)
         d.text((60, 54), app["name"], font=ImageFont.truetype(bold, 86), fill="black")
         d.text((62, 160), app["what"], font=ImageFont.truetype(regular, 32), fill="black")
-        s = Image.open(ROOT / f"assets/shots/{slug}-1600.webp").convert("RGB")
+        s = Image.open(ROOT / f"assets/shots/{app.get('shot', slug)}-1600.webp").convert("RGB")
         s = s.resize((1080, round(s.height * 1080 / s.width)), Image.LANCZOS)
         frame = Image.new("RGB", (s.width + 6, s.height + 6), "black")
         frame.paste(s, (3, 3))
