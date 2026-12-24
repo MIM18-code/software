@@ -22,7 +22,7 @@ Each app page has its own title, description, canonical link and `SoftwareApplic
 
 Cold Open and Backlot have browsable guides under `guides/`, with screenshots, captioned videos and sample scripts. `downloads/` holds complete offline ZIP bundles and `GUIDE-SHA256SUMS`. Unzip a bundle and open its `index.html`; page navigation and videos work offline. Account sign-in and external support/download links still need internet access.
 
-The reviewed Markdown and media are checked in alongside generated HTML. `guides/sources.json` records the source revisions. A plain-language wording pass on 2026-12-24 changed the Markdown here and not in the app repositories, so carry those edits over before replacing these files with a newer copy. Public copies use public support links and keep the two Backlot technical references inside its guide. Clean screenshots from the public Cold Open build replace earlier captures with a baseline-restore error. The Recent dialog image was omitted because it exposed a temporary file path. One outdated credential sentence in the AI reference was corrected to describe the provider connection used by requests.
+The reviewed Markdown and media are checked in alongside generated HTML. `guides/sources.json` records the source revisions. Public copies use public support links and keep the two Backlot technical references inside its guide. Clean screenshots from the public Cold Open build replace earlier captures with a baseline-restore error. The Recent dialog image was omitted because it exposed a temporary file path. One outdated credential sentence in the AI reference was corrected to describe the provider connection used by requests.
 
 To update the HTML and bundles, use Node 20.11 or later and Python 3:
 
