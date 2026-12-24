@@ -1,5 +1,94 @@
-:root{color-scheme:light dark;--page:#eef0f2;--panel:#fff;--ink:#18202e;--muted:#4a5466;--rule:#c4cad3;--link:#2457a6;--accent:#a9c4f2;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--page)}
-*{box-sizing:border-box}body{margin:0}a{color:var(--link);text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}a:focus-visible,summary:focus-visible{outline:3px solid var(--link);outline-offset:4px}.skip{position:absolute;left:1rem;top:-5rem;background:var(--panel);padding:.6rem;z-index:2}.skip:focus{top:1rem}header{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap;padding:1rem 2rem;border-bottom:1px solid var(--rule);background:var(--panel)}header a{font-size:.9rem}.brand{font-size:1.2rem;font-weight:700;margin-right:auto;color:var(--ink)}.layout{display:grid;grid-template-columns:260px minmax(0,900px);gap:2rem;max-width:1240px;margin:0 auto;padding:2rem 1.5rem}nav{font-size:.85rem}nav summary{font-weight:700;cursor:pointer}nav ul{display:block;list-style:none;padding:0;margin:1rem 0}nav li{margin:.5rem 0}nav a{display:block;padding:.25rem .55rem;border-radius:4px}nav [aria-current]{background:var(--accent);color:#18202e;font-weight:600}main{min-width:0;background:var(--panel);padding:clamp(1rem,3vw,2.5rem);border:1px solid var(--rule);border-radius:6px}h1,h2,h3{line-height:1.25;scroll-margin-top:1.5rem}h1{font-size:2rem;margin-top:0}h2{margin-top:2rem;font-size:1.4rem}h3{font-size:1.1rem;margin-top:1.6rem}p,ul,ol{margin:1rem 0}li{margin:.4rem 0}img,video{display:block;width:100%;height:auto;margin:1.25rem 0;border:1px solid var(--rule);border-radius:4px}video{background:#111}table{display:block;overflow-x:auto;border-collapse:collapse;width:100%;font-size:.9rem}th,td{padding:.65rem;border:1px solid var(--rule);text-align:left;vertical-align:top}th{background:var(--page)}code{font: .88em ui-monospace,SFMono-Regular,monospace;overflow-wrap:anywhere}pre{overflow-x:auto;padding:1rem;background:var(--page);border:1px solid var(--rule)}blockquote{margin-left:0;padding-left:1rem;border-left:4px solid var(--accent)}footer{margin-top:3rem;border-top:1px solid var(--rule);padding-top:1rem;color:var(--muted);font-size:.8rem}.walkthrough{margin-top:2rem}
-@media(max-width:800px){header{padding:1rem;gap:.8rem}.layout{display:block;padding:1rem}nav{margin-bottom:1rem}nav details:not([open]) ul{display:none}main{padding:1.1rem}h1{font-size:1.65rem}}
-@media(prefers-color-scheme:dark){:root{--page:#141a24;--panel:#1b2330;--ink:#e4e8ee;--muted:#a3acba;--rule:#354155;--link:#a9c4f2}}
-@media print{header,nav,.skip{display:none}.layout{display:block;padding:0}main{border:0;padding:0}video{display:none}:root{color:#000;background:#fff}a{color:inherit}}
+/* The user guides. Same look as assets/site.css: black page, white and neutral
+   grey text, Libre Franklin. The build copies this file, the font and the logo
+   into each guide, so the offline bundle looks the same with no connection. */
+@font-face {
+  font-family: 'Libre Franklin';
+  src: url('libre-franklin-latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --page: #000; --panel: #141414; --ink: #fff; --ink-2: #d6d6d6; --ink-3: #a3a3a3;
+  --line: rgba(255, 255, 255, .16); --line-2: rgba(255, 255, 255, .38);
+  --gut: clamp(20px, 4vw, 56px);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--page); -webkit-text-size-adjust: 100%; font-synthesis: none; }
+body {
+  margin: 0; background: var(--page); color: var(--ink-2);
+  font: 430 1.125rem/1.65 'Libre Franklin', 'Franklin Gothic Medium', 'Helvetica Neue', Arial, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+a { color: var(--ink); text-underline-offset: .2em; text-decoration-thickness: 1px; text-decoration-color: var(--line-2); }
+a:hover { text-decoration-color: currentColor; }
+b, strong, th, h1, h2, h3, h4 { font-weight: 700; color: var(--ink); }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.skip { position: absolute; left: 12px; top: -5rem; z-index: 2; padding: 10px 14px; background: var(--ink); color: var(--page); }
+.skip:focus { top: 12px; }
+
+header { border-bottom: 1px solid var(--line); min-height: 72px; padding: 0 max(var(--gut), calc((100vw - 1200px) / 2)); display: flex; align-items: center; flex-wrap: wrap; gap: 0 28px; }
+header a { display: inline-flex; align-items: center; min-height: 44px; font-size: 1rem; color: var(--ink-2); text-decoration: none; }
+header a:hover { color: var(--ink); text-decoration: underline; }
+header .brand { gap: 12px; margin-right: auto; font-weight: 700; color: var(--ink); letter-spacing: -.01em; }
+header .brand:hover { text-decoration: none; }
+.brand img { width: 30px; height: 30px; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
+
+.layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 32px 80px; max-width: calc(1200px + 2 * var(--gut)); margin: 0 auto; padding: clamp(36px, 5vw, 72px) var(--gut) 96px; align-items: start; }
+nav { font-size: 1rem; line-height: 1.4; }
+nav summary { font-weight: 700; color: var(--ink); cursor: pointer; }
+nav ul { list-style: none; margin: 12px 0 0; padding: 0; }
+nav li { margin: 0; }
+nav a { display: block; padding: 7px 0; color: var(--ink-3); text-decoration: none; }
+nav a:hover { color: var(--ink); text-decoration: underline; }
+nav [aria-current] { color: var(--ink); font-weight: 700; }
+
+main { min-width: 0; }
+h1, h2, h3 { line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; scroll-margin-top: 24px; }
+h1 { margin: 0 0 24px; font-size: clamp(2.125rem, 1.7rem + 1.7vw, 3.25rem); line-height: 1.05; letter-spacing: -.03em; }
+h2 { margin: 64px 0 16px; font-size: clamp(1.4375rem, 1.32rem + .476vw, 1.75rem); }
+h3 { margin: 40px 0 10px; font-size: 1.25rem; letter-spacing: -.01em; }
+p, ul, ol { margin: 0 0 1.1em; }
+p, main li, blockquote { max-width: 68ch; }
+main ul, main ol { padding-left: 1.3em; }
+li { margin: .4em 0; }
+main img, video { display: block; width: 100%; height: auto; margin: 28px 0; border-radius: 8px; background: var(--panel); box-shadow: 0 0 0 1px var(--line); }
+table { display: block; width: 100%; overflow-x: auto; border-collapse: collapse; margin: 0 0 28px; font-size: 1rem; line-height: 1.5; }
+th, td { padding: 12px 24px 12px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { border-bottom-color: var(--line-2); }
+code { font: .875em var(--mono); color: var(--ink); overflow-wrap: anywhere; }
+td code, th code { overflow-wrap: normal; white-space: nowrap; }
+pre { overflow-x: auto; padding: 14px 16px; background: var(--panel); border: 1px solid var(--line); line-height: 1.6; }
+blockquote { margin: 28px 0; padding: 16px 20px; border: 1px solid var(--line-2); }
+blockquote > :last-child { margin-bottom: 0; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
+main details { margin: 0 0 1.1em; }
+main summary { cursor: pointer; font-weight: 700; color: var(--ink); }
+main summary + p { margin-top: 14px; }
+.walkthrough { margin-top: 56px; }
+footer { margin-top: 80px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 1rem; line-height: 1.5; color: var(--ink-3); }
+
+/* On a wide screen the page list is always open */
+@media (min-width: 901px) {
+  nav details::details-content { content-visibility: visible; display: block; block-size: auto; }
+  nav summary { list-style: none; pointer-events: none; }
+  nav summary::-webkit-details-marker { display: none; }
+}
+@media (max-width: 900px) {
+  .layout { display: block; padding-top: 24px; }
+  nav { margin-bottom: 40px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+  nav summary { min-height: 44px; padding-block: 10px; }
+}
+@media (max-width: 760px) {
+  header { padding-block: 10px 6px; }
+  header .brand { flex-basis: 100%; }
+  th, td { padding-right: 14px; }
+  th:last-child, td:last-child { padding-right: 0; }
+}
+@media print {
+  :root { color-scheme: light; --page: #fff; --panel: #f3f3f3; --ink: #000; --ink-2: #000; --ink-3: #444; --line: #bbb; --line-2: #888; }
+  header, nav, .skip, video { display: none; }
+  .layout { display: block; padding: 0; }
+}

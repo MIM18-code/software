@@ -12,7 +12,6 @@ python3 scripts/check-guides.py
 - The words, page titles and descriptions are in `scripts/build-site.py`.
 - Release facts (version, size, download link, checksum) are in `releases.json`. The pages also read the newest GitHub release when they load, so `releases.json` is only what shows when GitHub cannot be reached. After an app release, edit that app's entry, rebuild and commit.
 - The look is `assets/site.css`, matched to mindinmotion.tv: black, white and neutral greys, Libre Franklin, no accent color. Running text is a little brighter and heavier than on the film site, because these pages are mostly reading. The font is served from `assets/fonts/` (SIL Open Font License, `OFL.txt` beside it), so the pages load nothing from another site except the release lookup. `assets/site.js` holds the copy buttons and that lookup.
-- The share images in `assets/og/` are drawn with macOS system fonts, so the build skips them on other systems.
 - The build also writes `sitemap.xml`, `robots.txt`, `404.html` and the share images in `assets/og/`.
 - Each app's main screenshot is in `assets/shots/` as WebP at two widths, `<app>-1600.webp` and `<app>-800.webp`.
 - The extra screenshots (`assets/shots/<app>-<name>-1440.webp` and `-720.webp`) and the walkthrough clips (`assets/video/`) are made from the guide images and recordings by `python3 scripts/build-media.py`, which needs ffmpeg. Run it when those sources change, then list the new file under the app's `gallery` or `clips` in `scripts/build-site.py`.

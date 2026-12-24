@@ -27,7 +27,6 @@ ORDER = ["cold-open", "backlot", "dumptruck", "writers-block", "lacquer"]
 APPS = {
     "cold-open": {
         "name": "Cold Open",
-        "color": "green",
         "icon": "assets/cold-open-512.png",
         "macos": "macOS 14 Sonoma or later", "license": "GPL-3.0",
         "category": "DesignApplication",
@@ -74,7 +73,6 @@ APPS = {
     },
     "writers-block": {
         "name": "Writers Block",
-        "color": "teal",
         "icon": "assets/writers-block-512.png",
         "macos": "macOS 14 Sonoma or later", "license": "MIT",
         "category": "DesignApplication",
@@ -106,7 +104,6 @@ APPS = {
     },
     "backlot": {
         "name": "Backlot",
-        "color": "blue",
         "icon": "assets/backlot-mark.svg",
         "macos": "macOS 13 Ventura or later", "license": "GPL-3.0",
         "category": "BusinessApplication",
@@ -154,7 +151,6 @@ APPS = {
     },
     "dumptruck": {
         "name": "Dumptruck",
-        "color": "yellow",
         "icon": "assets/dumptruck-512.png",
         "macos": "macOS 14 Sonoma or later", "license": "Apache-2.0",
         "category": "MultimediaApplication",
@@ -196,7 +192,6 @@ APPS = {
     },
     "lacquer": {
         "name": "Lacquer",
-        "color": "red",
         "icon": "assets/lacquer-512.png",
         "macos": "macOS 13 Ventura or later", "license": "GPL-3.0",
         "category": "MultimediaApplication",
@@ -241,7 +236,7 @@ def head(*, title, description, path, root, image, extra_ld=None):
     ld = [{
         "@context": "https://schema.org", "@type": "Organization",
         "name": "MindInMotion", "url": SITE + "/",
-        "logo": SITE + "/assets/dumptruck-512.png",
+        "logo": SITE + "/assets/mindinmotion-logo.png",
     }]
     if extra_ld:
         ld.append(extra_ld)
@@ -262,7 +257,7 @@ def head(*, title, description, path, root, image, extra_ld=None):
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}/{image}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='3' width='28' height='6' fill='%234CC97A'/%3E%3Crect x='2' y='10' width='28' height='6' fill='%236FA0FF'/%3E%3Crect x='2' y='17' width='28' height='6' fill='%23F7BF34'/%3E%3Crect x='2' y='24' width='28' height='6' fill='%23F4705C'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="{root}assets/mindinmotion-logo.png">
 <link rel="preload" href="{root}assets/fonts/libre-franklin-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{root}assets/site.css?v={CSS_VERSION}">
 {blocks}
@@ -574,38 +569,39 @@ def build_meta():
 
 
 def build_og():
-    """Share images: the app's strip color, its name, and its screenshot."""
+    """Share images: the name, one line about it, and the app's window, on black like the site."""
     from PIL import Image, ImageDraw, ImageFont
-    colors = {"green": "#4CC97A", "teal": "#2CC0B2", "blue": "#6FA0FF", "yellow": "#F7BF34", "red": "#F4705C"}
-    bold = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
-    regular = "/System/Library/Fonts/Supplemental/Arial.ttf"
+    ink, soft, line = "#ffffff", "#c8c8c8", "#3a3a3a"
+
+    def face(size, weight):
+        font = ImageFont.truetype(str(ROOT / "assets/fonts/libre-franklin-latin.woff2"), size)
+        font.set_variation_by_axes([weight])
+        return font
+
+    def window(slug, width):
+        shot = APPS[slug].get("shot", slug)
+        s = Image.open(ROOT / f"assets/shots/{shot}-1600.webp").convert("RGB")
+        s = s.resize((width, round(s.height * width / s.width)), Image.LANCZOS)
+        frame = Image.new("RGB", (s.width + 2, s.height + 2), line)
+        frame.paste(s, (1, 1))
+        return frame
+
     out = ROOT / "assets/og"
     out.mkdir(exist_ok=True)
     for slug in ORDER:
         app = APPS[slug]
-        im = Image.new("RGB", (1200, 630), colors[app["color"]])
+        im = Image.new("RGB", (1200, 630), "black")
         d = ImageDraw.Draw(im)
-        d.text((60, 54), app["name"], font=ImageFont.truetype(bold, 86), fill="black")
-        d.text((62, 160), app["what"], font=ImageFont.truetype(regular, 32), fill="black")
-        s = Image.open(ROOT / f"assets/shots/{app.get('shot', slug)}-1600.webp").convert("RGB")
-        s = s.resize((1080, round(s.height * 1080 / s.width)), Image.LANCZOS)
-        frame = Image.new("RGB", (s.width + 6, s.height + 6), "black")
-        frame.paste(s, (3, 3))
-        im.paste(frame, (60, 236))
+        d.text((60, 44), app["name"], font=face(80, 700), fill=ink)
+        d.text((62, 150), app["what"], font=face(34, 430), fill=soft)
+        im.paste(window(slug, 1080), (60, 226))
         im.save(out / f"{slug}.png", optimize=True)
     im = Image.new("RGB", (1200, 630), "black")
     d = ImageDraw.Draw(im)
-    band = 630 // 6
-    d.text((60, 22), "Free Mac apps for making a film", font=ImageFont.truetype(bold, 62), fill="white")
-    for i, slug in enumerate(ORDER):
-        app = APPS[slug]
-        top = band * (i + 1)
-        d.rectangle([0, top, 1200, top + band], fill=colors[app["color"]])
-        d.text((60, top + 22), app["name"], font=ImageFont.truetype(bold, 54), fill="black")
-        size = 26  # shrink a long tagline until it fits beside the name
-        while d.textlength(app["tagline"], font=ImageFont.truetype(regular, size)) > 650 and size > 16:
-            size -= 1
-        d.text((490, top + 52), app["tagline"], font=ImageFont.truetype(regular, size), fill="black", anchor="lm")
+    d.text((60, 44), "Free Mac apps for filmmakers", font=face(72, 700), fill=ink)
+    d.text((62, 144), ", ".join(APPS[s]["name"] for s in ORDER), font=face(32, 430), fill=soft)
+    im.paste(window("backlot", 800), (460, 290))
+    im.paste(window("cold-open", 800), (60, 226))
     im.save(out / "index.png", optimize=True)
 
 
@@ -614,8 +610,5 @@ if __name__ == "__main__":
     for slug in ORDER:
         build_app(slug)
     build_meta()
-    if pathlib.Path("/System/Library/Fonts/Supplemental/Arial Bold.ttf").exists():
-        build_og()
-    else:
-        print("skipped share images (macOS fonts not found)")
+    build_og()
     print("built index.html,", ", ".join(f"{s}/index.html" for s in ORDER), "sitemap.xml, robots.txt, 404.html and share images")
