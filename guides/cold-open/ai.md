@@ -1,6 +1,6 @@
 # The assistant and AI setup
 
-Cold Open can ask questions about your script, proofread as you write, and complete sentences. When you choose a cloud provider here, Dictate, Format Draft, Auto-format, and iPhone dictation also use it by default unless you pick "Only a model on this Mac" in Settings > Dictation. Every AI feature is optional: writing, saving, and exports work with no AI at all. Ask, proofreading, and completions never change your script without your approval. Auto-format (off by default) sends incoming text and applies formatting automatically when turned on, and opening the Phone panel formats incoming uncued iPhone dictation and scene suggestions for review in the inbox before you apply them.
+Cold Open can answer questions about your script, proofread as you write, and complete sentences. When you choose a cloud provider here, Dictate, Format Draft, Auto-format, and iPhone dictation also use it by default unless you pick "Only a model on this Mac" in Settings > Dictation. Every AI feature is optional: writing, saving, and exports work with no AI at all. Ask, proofreading, and completions never change your script without your approval. Auto-format (off by default) sends incoming text and formats it automatically when turned on, and opening the Phone panel formats incoming unformatted iPhone dictation and scene suggestions for review in the inbox before you apply them.
 
 ## Choose a provider
 
@@ -37,7 +37,7 @@ Choose Test connection in Settings > AI to check the selected provider. Settings
 
 ## Ask about the script
 
-Tools > Ask About the Script… opens the Ask panel. It reads your scenes, searches and looks up characters one step at a time; the note under each answer counts what it used. Quick prompts handle common jobs: Summarize scene, Check continuity across the script.
+Tools > Ask About the Script… opens the Ask panel. It reads scenes, searches the text and looks up characters as it needs to, and a note under each answer counts what it used. Quick prompts cover common jobs: Summarize scene, Check continuity across the script.
 
 Tools > Notes on This Scene, Tools > Summarize This Scene, and Tools > Find Continuity Issues run those checks directly from the menu.
 

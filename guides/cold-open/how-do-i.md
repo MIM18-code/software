@@ -8,7 +8,7 @@ Short recipes for common jobs.
 2. Open the project in Backlot.
 3. In Cold Open, File > Review Draft in Backlot….
 4. Pick the project, set cast reconciliation, choose Preview captured draft.
-5. Review the scene matches, cast changes and tags in Cold Open. Resolve any unmatched identities; choose Review revised choices after changing options.
+5. Review the scene matches, cast changes and tags in Cold Open. Resolve anything left unmatched; choose Review revised choices after changing options.
 6. Choose Apply reviewed import…. Then check the affected days in Backlot.
 
 ## Export a breakdown to Movie Magic
@@ -73,7 +73,7 @@ Click in the scene and choose **Script > Rewrite Scene in New Window…**. Write
 
 1. Select the passage.
 2. Tools > Save Selected Passage to Cuts….
-3. Delete from the script with confidence. The copy stays in the Notes panel under Cuts; nothing prints.
+3. Delete it from the script. The copy stays in the Notes panel under Cuts and never prints.
 
 ## Draft in bed on the phone
 

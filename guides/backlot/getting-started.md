@@ -20,9 +20,9 @@ The app does not update itself. To update without Terminal, repeat these steps w
 
 ![Projects on a fresh installation, with no recent projects](images/first-run-home.png)
 
-Projects is the starting screen. On a new installation, Recent says Nothing opened yet. Create a project or open a file. An empty list is expected.
+Projects is the starting screen. On a new installation, Recent says "Nothing opened yet". Create a project or open a file to start.
 
-Version 0.7.0 beta 12 includes the script reader and desktop PDF renderer. No Python environment, separate Chrome installation or AI download is needed for the workflows below.
+Version 0.7.0 beta 12 includes script import and PDF output. You do not need Python, Chrome or an AI download for the steps below.
 
 ## Make an empty practice project
 
@@ -71,7 +71,7 @@ A created scene is saved in the project folder. You can stop here and return to 
 | --- | --- |
 | Use AI suggestions | Follow [Setup and AI providers](setup-and-ai.md). You can close AI settings and keep working. |
 | Import a revised screenplay | Follow [Script import](script-import-and-revisions.md) and review the changes before confirming. |
-| Save PDFs or issue a call sheet | Use Save PDF or Issue in the app. The desktop PDF renderer is included. |
+| Save PDFs or issue a call sheet | Use Save PDF or Issue in the app. PDF output is built in. |
 | Email a call sheet | Use [Call sheets](call-sheets.md). In-app delivery needs extra configuration; manual email attachments are an alternative after a PDF is saved. |
 
 The sample scripts are fictional and can be imported directly after installing Backlot.
@@ -83,7 +83,7 @@ The sample scripts are fictional and can be imported directly after installing B
 | Create is unavailable | Enter a title. You can leave Union status at Unknown. |
 | The project folder already exists | Click Create again for the suggested folder or choose another location. To resume the original project, cancel and click Open file… |
 | A script cannot be read | Keep the original, dismiss the error and check that the file is a valid FDX or Fountain screenplay. The project is unchanged. Update an older Backlot installation if it reports a missing Python reader. |
-| An older Backlot asks for Chrome | Update to beta 8 or later. The desktop PDF renderer is now included. |
+| An older Backlot asks for Chrome | Update to beta 8 or later, which has PDF output built in. |
 | AI is not ready | Close the AI sheet and keep working, or follow its setup and retry steps in [Setup and AI providers](setup-and-ai.md). |
 
 More recovery steps are in [Troubleshooting](troubleshooting.md).

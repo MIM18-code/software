@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Troubleshooting · Cold Open</title><link rel="stylesheet" href="guide.css"></head>
-<body><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="index.html">Cold Open user guide</a><a href="https://mindinmotionsoftware.com/#cold-open">Get Cold Open</a><a href="https://mindinmotionsoftware.com/downloads/ColdOpen-user-guide.zip" download>Download complete guide</a></header><div class="layout"><nav aria-label="Guide pages"><details><summary>Guide pages</summary><ul><li><a href="index.html">Guide home</a></li><li><a href="ai.html">The assistant and AI setup</a></li><li><a href="backlot.html">Handoff to Backlot</a></li><li><a href="breakdown.html">Breakdown tagging</a></li><li><a href="co-writing.html">Co-writing</a></li><li><a href="dictation.html">Format Draft and dictation</a></li><li><a href="exports.html">Exports: PDF, FDX, Fountain, Movie Magic, delivery PDFs and actor sides</a></li><li><a href="getting-started.html">Getting started with Cold Open</a></li><li><a href="how-do-i.html">How do I…?</a></li><li><a href="phone.html">The phone remote</a></li><li><a href="reports.html">Reports and sides</a></li><li><a href="scenes-and-views.html">Scenes, the navigator, and views</a></li><li><a href="script-notes.html">Script notes and project material</a></li><li><a href="settings.html">Settings</a></li><li><a href="table-read.html">Table read and voice packs</a></li><li><a href="title-page-and-revisions.html">Title page, revisions, and locked scene numbers</a></li><li><a aria-current="page" href="troubleshooting.html">Troubleshooting</a></li><li><a href="writing.html">Writing and formatting</a></li><li><a href="videos/index.html">Video walkthroughs</a></li></ul></details></nav><main id="content"><h1 id="troubleshooting">Troubleshooting</h1>
-<p>Cold Open leaves state readable on purpose: errors stay in a place you can open and act on, not in a toast that vanishes.</p>
-<h2 id="first-addresses">First addresses</h2>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Troubleshooting · Cold Open</title><link rel="icon" type="image/png" href="mindinmotion-logo.png"><link rel="stylesheet" href="guide.css"></head>
+<body><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="index.html"><img src="mindinmotion-logo.png" alt="" width="30" height="30">Cold Open user guide</a><a href="https://mindinmotionsoftware.com/#cold-open">Get Cold Open</a><a href="https://mindinmotionsoftware.com/downloads/ColdOpen-user-guide.zip" download>Download complete guide</a></header><div class="layout"><nav aria-label="Guide pages"><details><summary>Guide pages</summary><ul><li><a href="index.html">Guide home</a></li><li><a href="ai.html">The assistant and AI setup</a></li><li><a href="backlot.html">Handoff to Backlot</a></li><li><a href="breakdown.html">Breakdown tagging</a></li><li><a href="co-writing.html">Co-writing</a></li><li><a href="dictation.html">Format Draft and dictation</a></li><li><a href="exports.html">Exports: PDF, FDX, Fountain, Movie Magic, delivery PDFs and actor sides</a></li><li><a href="getting-started.html">Getting started with Cold Open</a></li><li><a href="how-do-i.html">How do I…?</a></li><li><a href="phone.html">The phone remote</a></li><li><a href="reports.html">Reports and sides</a></li><li><a href="scenes-and-views.html">Scenes, the navigator, and views</a></li><li><a href="script-notes.html">Script notes and project material</a></li><li><a href="settings.html">Settings</a></li><li><a href="table-read.html">Table read and voice packs</a></li><li><a href="title-page-and-revisions.html">Title page, revisions, and locked scene numbers</a></li><li><a aria-current="page" href="troubleshooting.html">Troubleshooting</a></li><li><a href="writing.html">Writing and formatting</a></li><li><a href="videos/index.html">Video walkthroughs</a></li></ul></details></nav><main id="content"><h1 id="troubleshooting">Troubleshooting</h1>
+<p>Errors stay where you can open and act on them after the popup closes.</p>
+<h2 id="where-to-look-first">Where to look first</h2>
 <ol>
-<li>Tools &gt; Operation Error History…: lists up to 50 errors from this session so you can read them after a toast closes (use the panel or status bar for feature-specific retry buttons).</li>
-<li>The status bar and the panels&#39; own headers carry per-feature state (model, sync, phone) with their retry paths.</li>
+<li>Tools &gt; Operation Error History…: lists up to 50 errors from this session so you can read them after a popup closes (use the panel or status bar for each feature&#39;s retry buttons).</li>
+<li>The status bar and panel headers show each feature&#39;s status (model, sync, phone) and how to retry.</li>
 <li>Tools &gt; Command Palette… lists any command with the reason it is currently unavailable.</li>
 </ol>
 <h2 id="the-ai-provider-is-not-ready">The AI provider is not ready</h2>
@@ -36,7 +36,7 @@
 <li>Cold Open &gt; Settings… &gt; Local features: Refresh voice packs.</li>
 <li>In the packs dialog, cancel and resume the download; a resumed pack continues rather than restarting.</li>
 <li>Neural packs need macOS 15. On macOS 14, use installed Apple Premium or Enhanced voices (System Settings &gt; Accessibility &gt; Spoken Content &gt; System Voice &gt; Manage Voices). Quick Read uses a neural pack and also needs macOS 15.</li>
-<li>Clearing the speech cache never removes weights; if disk space is tight, clear the cache, not the packs.</li>
+<li>Clearing the speech cache never removes voice packs; if disk space is tight, clear the cache, not the packs.</li>
 </ol>
 <h2 id="co-writing-will-not-connect">Co-writing will not connect</h2>
 <ol>
@@ -45,7 +45,7 @@
 <li>With no network at all, the invite only works on this Mac; Cold Open says so when you share.</li>
 <li>Tailscale: both Macs signed in, MagicDNS on, and the same tailnet.</li>
 <li>A self-hosted relay: check the relay address in Settings &gt; Co-writing and that the relay is running.</li>
-<li>Folder sync: the shown status is local truth. Confirm the file actually arrived on the other Mac before you trust it.</li>
+<li>Folder sync: the status covers only this Mac. Confirm the file arrived on the other Mac before you rely on it.</li>
 </ol>
 <h2 id="the-iphone-can39t-reach-the-mac">The iPhone can&#39;t reach the Mac</h2>
 <ol>
@@ -59,7 +59,7 @@
 <li>&quot;Open this project in Backlot first, then try again.&quot; A handoff talks to the running Backlot project. Open that exact project in Backlot, then choose Reconnect in the handoff dialog (or pick the open project from the list).</li>
 <li>&quot;That file is not valid JSON&quot; or &quot;This is not a Backlot project file.&quot; Select the folder Backlot created for your project (or its <code>project.json</code> file), not a script file or unrelated JSON. Cold Open keeps your previous linked project if you pick an invalid file.</li>
 <li>&quot;The Backlot project file can&#39;t be found.&quot; The project folder moved or was renamed. Choose Change project… in the Production changes panel (or Settings &gt; AI &gt; Production data) to point at the new location.</li>
-<li>&quot;This Backlot is newer than Cold Open knows.&quot; Update Cold Open so it matches the newer Backlot project contract.</li>
+<li>&quot;This Backlot is newer than Cold Open knows.&quot; Update Cold Open to match the newer Backlot project format.</li>
 <li>Update Backlot… is disabled. Resolve every unmatched scene in the preview list (match it to an existing scene or choose Create a new scene) and choose Update preview so Cold Open gets a fresh preview before updating Backlot.</li>
 <li>Duplicate scene numbers block preview. Open Production &gt; Scene Number Conflicts… to resolve duplicate scene numbers before sending a draft to Backlot.</li>
 </ol>
@@ -79,7 +79,7 @@
 <h2 id="the-file-changed-while-cold-open-was-saving">The file changed while Cold Open was saving</h2>
 <p>If the file changes outside Cold Open, autosave pauses. Open Settings &gt; Autosave &gt; Review file conflict… and choose Save a copy… to keep both versions. Reloading the disk version discards edits that only exist in the open draft.</p>
 <h2 id="cold-open-crashed">Cold Open crashed</h2>
-<p>Recovery is separate from autosave and from history. On the next launch, accept the recovery prompt; the recovered snapshot is per document and explicit. If you chose Keep for later, open File &gt; Recover Unsaved Scripts… to bring the prompt back. File &gt; Draft History / Named Snapshot… (<code>⌘⇧H</code>) holds up to 64 versions (128 MB) per document with up to 20 named snapshots protected from pruning.</p>
-<h2 id="gatekeeper-will-not-open-the-app">Gatekeeper will not open the app</h2>
+<p>Recovery is separate from autosave and from history. On the next launch, accept the recovery prompt. Each document is recovered separately. If you chose Keep for later, open File &gt; Recover Unsaved Scripts… to bring the prompt back. File &gt; Draft History / Named Snapshot… (<code>⌘⇧H</code>) holds up to 64 versions (128 MB) per document with up to 20 named snapshots kept from automatic cleanup.</p>
+<h2 id="macos-will-not-open-the-app">macOS will not open the app</h2>
 <p>Cold Open ships signed and notarized. &quot;Cold Open is an app downloaded from the Internet&quot; needs one click on Open, once. If macOS shows &quot;damaged&quot; instead, the download is broken: delete the app and download the <code>.dmg</code> again, or reinstall the Homebrew cask.</p>
 <footer>MindInMotion LLC. Beta software; the guide identifies differences between released and newer screens. <a href="LICENSE.txt">Guide license</a>.</footer></main></div></body></html>

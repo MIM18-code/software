@@ -16,7 +16,7 @@ Open the Breakdown panel (View > Show Breakdown) to work scene by scene, or tag 
 5. Optionally tick Replace other tags inside this selection.
 6. Choose Apply breakdown tag.
 
-The text itself is untouched. Removing a tag with the same dialog (Remove tags from selection) leaves its definition available again for reuse since the definition is stored once and referenced by position.
+The text itself is untouched. Removing a tag with the same dialog (Remove tags from selection) keeps the element, so you can use it again.
 
 ## Suggestions
 
@@ -30,8 +30,8 @@ Tools > Suggest Breakdown Tags… opens the Breakdown panel from the menu bar.
 
 ## Review
 
-1. View > Show Breakdown Tags overlays every tag on the script as underlined spans.
-2. Tools > Reports… > Tags by scene (and Tags by tag) lists occurrences, again matching the visible sort.
+1. View > Show Breakdown Tags underlines every tagged passage in the script.
+2. Tools > Reports… > Tags by scene (and Tags by tag) lists occurrences in the current sort order.
 3. View > Show Breakdown Tags again turns the overlay off.
 
 ## Handoff with the tags

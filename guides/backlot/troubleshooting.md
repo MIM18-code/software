@@ -22,17 +22,17 @@ To reopen the existing project instead, click **Cancel** and choose it under Rec
 
 ## Reports will not save as PDF
 
-The desktop app includes its PDF renderer. Keep the project open, retry Save PDF or Issue, and report the exact message if it fails. An issue that fails to produce its PDF remains a draft. A separately launched headless service still needs Chrome; this does not apply to the packaged desktop workflow.
+PDF output is built into the Mac app. Keep the project open, retry Save PDF or Issue, and report the exact message if it fails. An issue that fails to produce its PDF remains a draft. Only a separately launched background service still needs Chrome. The Mac app does not.
 
 ## Script import fails
 
 Backlot previews a script before importing scenes. If you cancel the preview during project creation, the new project stays open. Choose **Review attached script** in Breakdown to try again. If the file cannot be read, keep the original and use **Import script** to choose another Final Draft or Fountain file. Report a valid file that fails.
 
-If an older app reports a missing screenwriting bridge or Python interpreter, update Backlot. Do not install development repositories to make the basic import workflow work.
+If an older app reports a missing screenwriting bridge or Python interpreter, update Backlot. You do not need to install any developer code to import scripts.
 
 ## Gorilla or Movie Magic export is disabled
 
-These budget/schedule interchange formats use a separate integration that this installer does not supply. PDF reports and CSV exports still work. Signing into AI does not enable those formats.
+These budget and schedule formats need a separate export tool that this installer does not include. PDF reports and CSV exports still work. Signing into AI does not enable those formats.
 
 ## Call sheet delivery looks stuck
 
@@ -46,7 +46,7 @@ In-app call-sheet email needs a configured email service and confirmation site. 
 
 ## An AI assist answers with the wrong provider
 
-The provider is one explicit setting with no silent fallback. Open the AI settings from the AI pill in the top bar and check the active provider; every response names the provider that answered.
+Backlot uses only the AI provider you pick and never switches on its own. Open the AI settings from the AI button in the top bar and check the active provider; every response names the provider that answered.
 
 ## Sharing problems
 
@@ -68,7 +68,7 @@ There is nothing to recalculate. Change Union status, and the SAG agreement for 
 
 ## A change went the wrong way
 
-Undo it in the History view (or `⌘Z` outside a text field), or restore a backup from the Home view. Both actions are journaled, so undoing the undo is possible.
+Undo it in the History view (or `⌘Z` outside a text field), or restore a backup from the Home view. Both are recorded, so you can undo the undo.
 
 ## Ask for help
 

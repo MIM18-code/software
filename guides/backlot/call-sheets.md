@@ -22,11 +22,11 @@ Choose **Make sides** for your day to save a PDF. If the attached pages differ f
 
 Issue a call sheet, then send it by email, as a text message, or as a phone-friendly published page. Recipients confirm receipt from their copy, and you can remind anyone who has not confirmed.
 
-Confirmation links need the deployed confirm pages and a shared secret (see [Setup and AI providers](setup-and-ai.md#email-and-confirmation-links)); without them, save the issued PDF and attach it manually in your own mail app. Backlot's distribution panel has no attachment-only email mode.
+Confirmation links need a confirmation site you have set up and its shared secret (see [Setup and AI providers](setup-and-ai.md#email-and-confirmation-links)); without them, save the issued PDF and attach it yourself in your mail app. Backlot cannot email the PDF without those links.
 
 ## What the phone page uploads
 
-When the confirmation site is set up, every email or text you send uploads one phone page per recipient to that site. The office's own Netlify confirm site stores it in its `sheets` store. Each page holds the same details as that person's call sheet:
+When the confirmation site is set up, every email or text you send uploads one phone page per recipient to that site, which is your office's own Netlify site. The pages are kept there in a store named `sheets`. Each page holds the same details as that person's call sheet:
 
 - the production name, shoot day, date and general call
 - the recipient's name and their own call, pickup, makeup and on-set times, and any personal note
@@ -38,7 +38,7 @@ Only someone with that person's link can open the page. The link carries a long 
 
 When they tap "Got it", the site also records the issue, the time and the phone's browser name for that link.
 
-While Backlot is open, it checks now and then for shoot days more than 30 days past and removes the pages and confirmation records of the issues this Mac sent for them, saving any confirmations first; a day already more than 90 days past is left to the confirm site. Publishing a page starts the confirm site's periodic cleanup, which removes pages last published more than 60 days ago. When you send a correction, each earlier page shows only a notice that the sheet was replaced, without the earlier sheet's names, times or phone numbers.
+While Backlot is open, it checks now and then for shoot days more than 30 days past. For the sheets this Mac sent, it saves any confirmations, then removes the pages and confirmation records. A day already more than 90 days past is left to the confirm site. Publishing a page also starts the confirm site's own cleanup, which removes pages last published more than 60 days ago. When you send a correction, each earlier page shows only a notice that the sheet was replaced, without the earlier sheet's names, times or phone numbers.
 
 ## Corrections
 

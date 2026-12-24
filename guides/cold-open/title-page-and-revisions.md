@@ -33,7 +33,7 @@ Locked numbers keep their value even when earlier scenes change length; A-number
 
 ## Revisions
 
-The Production menu is the revision room:
+Use the Production menu for revisions:
 
 1. Choose Production > Revision Mode to start marking changes.
 2. Choose Production > Current Revision… to see and clear the current set. A first set defaults to Blue dated today.
@@ -57,10 +57,10 @@ Two dialogs under Production help when two writers edit the same script at once:
 1. Production > Scene Number Conflicts… reviews scenes that ended up with the same number; it reports when every number is already unique.
 2. Production > Scene Move Conflicts… collects typing left behind by the other writer's move, so you can cut and paste it into the right place yourself. Cold Open never deletes your words.
 
-Concurrent edits to scene numbers resolve to unique, ordered numbers, and Cold Open tells you which scene moved where.
+When two writers edit scene numbers at once, Cold Open keeps the numbers unique and in order, and tells you which scene moved where.
 
 ## Draft history
 
 File > Draft History / Named Snapshot… (`⌘⇧H`) opens the local history: up to 64 versions and 128 MB per document, with up to 20 named snapshots protected from pruning. History is stored privately on the Mac, separate from both the screenplay file and crash recovery. Name the current draft there to keep a version before a big move.
 
-A `.screenplay` master keeps its history identity across restarts; exchange files cannot hold one.
+A `.screenplay` file stays linked to its draft history across restarts. Other formats do not.

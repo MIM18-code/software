@@ -1,6 +1,6 @@
 # Reports and exports
 
-The Reports view produces everything the production office asks for, in standard printed layouts.
+The Reports view previews and saves production reports in standard printed layouts.
 
 ![Reports list](images/reports.png)
 
@@ -12,7 +12,7 @@ Select a report to preview its printed layout before saving anything. The previe
 
 ## Export production book
 
-Export production book writes every report into one dated folder. Hand the folder to yourself, a producer, or a bond company.
+Export production book writes every report into one dated folder. Keep it for your records, or give it to a producer or bond company.
 
 ## Interchange exports
 
@@ -22,9 +22,9 @@ Export production book writes every report into one dated folder. Hand the folde
 | Budget and schedule | Movie Magic XML |
 | Written file and payroll | Transactions CSV, payroll timecard CSV |
 
-These exports are what a line producer or an accountant asks for when they want to keep working in the tools they know.
+Use these exports when a line producer or accountant works in other software.
 
-The Gorilla and Movie Magic exports need a separate budget engine that Backlot does not ship. In a standard install their buttons are disabled; see [Gorilla or Movie Magic export is disabled](troubleshooting.md#gorilla-or-movie-magic-export-is-disabled). The transactions and payroll timecard CSVs need nothing extra.
+The Gorilla and Movie Magic exports need a separate budget tool that does not come with Backlot. In a standard install their buttons are disabled; see [Gorilla or Movie Magic export is disabled](troubleshooting.md#gorilla-or-movie-magic-export-is-disabled). The transactions and payroll timecard CSVs need nothing extra.
 
 ## Script imports and the Cold Open handoff
 
@@ -32,4 +32,4 @@ FDX with breakdown tags, Fountain files, and the "Review Draft in Backlot…" ha
 
 ## Printing prerequisites
 
-Desktop PDF printing uses Backlot’s included browser. No separate Chrome installation is needed. See [Troubleshooting](troubleshooting.md) if a report will not print.
+PDF output is built into Backlot, so you do not need Chrome. See [Troubleshooting](troubleshooting.md) if a report will not print.

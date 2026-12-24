@@ -44,7 +44,7 @@ File > New from Template… starts a script with a template's layout and act str
 - Multi-camera sitcom, double-spaced dialogue and lettered scene numbers.
 - Stage play, centered character names and wide dialogue.
 
-To change an existing script's layout, use Format > Document Layout and Templates…. You can edit margins and every element's indents, spacing, caps and alignment. The commit is one undoable edit and a preview shows the new page count before you apply it.
+To change an existing script's layout, use Format > Document Layout and Templates…. You can edit margins and every element's indents, spacing, caps and alignment. A preview shows the new page count before you apply it, and one Undo takes it back.
 
 ## Pasting scripts and Smart Paste
 

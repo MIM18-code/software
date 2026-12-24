@@ -11,7 +11,7 @@ python3 scripts/check-guides.py
 
 - The words, page titles and descriptions are in `scripts/build-site.py`.
 - Release facts (version, size, download link, checksum) are in `releases.json`. The pages also read the newest GitHub release when they load, so `releases.json` is only what shows when GitHub cannot be reached. After an app release, edit that app's entry, rebuild and commit.
-- The look is `assets/site.css`. It uses system fonts, so the pages load nothing from another site except the release lookup. `assets/site.js` holds the copy buttons and that lookup.
+- The look is `assets/site.css`, matched to mindinmotion.tv: black, white and neutral greys, Libre Franklin, no accent color. Running text is a little brighter and heavier than on the film site, because these pages are mostly reading. The font is served from `assets/fonts/` (SIL Open Font License, `OFL.txt` beside it), so the pages load nothing from another site except the release lookup. `assets/site.js` holds the copy buttons and that lookup.
 - The build also writes `sitemap.xml`, `robots.txt`, `404.html` and the share images in `assets/og/`.
 - Each app's main screenshot is in `assets/shots/` as WebP at two widths, `<app>-1600.webp` and `<app>-800.webp`.
 - The extra screenshots (`assets/shots/<app>-<name>-1440.webp` and `-720.webp`) and the walkthrough clips (`assets/video/`) are made from the guide images and recordings by `python3 scripts/build-media.py`, which needs ffmpeg. Run it when those sources change, then list the new file under the app's `gallery` or `clips` in `scripts/build-site.py`.
@@ -22,7 +22,7 @@ Each app page has its own title, description, canonical link and `SoftwareApplic
 
 Cold Open and Backlot have browsable guides under `guides/`, with screenshots, captioned videos and sample scripts. `downloads/` holds complete offline ZIP bundles and `GUIDE-SHA256SUMS`. Unzip a bundle and open its `index.html`; page navigation and videos work offline. Account sign-in and external support/download links still need internet access.
 
-The reviewed Markdown and media are checked in alongside generated HTML. `guides/sources.json` records the source revisions. Public copies use public support links and keep the two Backlot technical references inside its guide. Clean screenshots from the public Cold Open build replace earlier captures with a baseline-restore error. The Recent dialog image was omitted because it exposed a temporary file path. One outdated credential sentence in the AI reference was corrected to describe the provider connection used by requests.
+The reviewed Markdown and media are checked in alongside generated HTML. `guides/sources.json` records the source revisions. A plain-language wording pass on 2026-12-24 changed the Markdown here and not in the app repositories, so carry those edits over before replacing these files with a newer copy. Public copies use public support links and keep the two Backlot technical references inside its guide. Clean screenshots from the public Cold Open build replace earlier captures with a baseline-restore error. The Recent dialog image was omitted because it exposed a temporary file path. One outdated credential sentence in the AI reference was corrected to describe the provider connection used by requests.
 
 To update the HTML and bundles, use Node 20.11 or later and Python 3:
 

@@ -36,11 +36,11 @@ View > Show Production changes opens a panel that compares this draft with the l
 
 To share ongoing changes, expand **Want Backlot to follow your edits live instead?** in the handoff dialog. Start sharing in **Co-writing**, then copy the **Read-only invite**. In Backlot, open **Breakdown > Watch for changes…** and paste the invite. The other person can follow edits. Choose **Review changes** in Backlot to approve a new draft. Stop watching to disconnect.
 
-A change to a line of action or dialogue can affect production even when the scene length stays the same. Cold Open compares the text after the first handoff with this feature. Only the current excerpt is shown.
+A change to a line of action or dialogue can affect production even when the scene length stays the same. After the first handoff, Cold Open compares the text itself and shows only the current excerpt.
 
 ## From Backlot's side
 
-Backlot imports `.fdx` files (with tags), Fountain, and the same handoff you produced above. Its user guide in the Backlot repo's docs folder covers that side of the flow.
+Backlot imports `.fdx` files (with tags), Fountain, and the same handoff you produced above. The [Backlot user guide](https://mindinmotionsoftware.com/guides/backlot/index.html) covers that side.
 
 ## Save the master
 
