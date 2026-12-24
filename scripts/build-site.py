@@ -24,6 +24,7 @@ ORDER = ["cold-open", "backlot", "dumptruck", "writers-block", "lacquer"]
 APPS = {
     "cold-open": {
         "name": "Cold Open",
+        "stage": "Writing",
         "color": "green", "tape": "var(--green)",
         "icon": "assets/cold-open-512.png",
         "macos": "macOS 14 Sonoma or later", "license": "GPL-3.0",
@@ -71,6 +72,7 @@ APPS = {
     },
     "writers-block": {
         "name": "Writers Block",
+        "stage": "Writing",
         "color": "teal", "tape": "var(--teal)",
         "icon": "assets/writers-block-512.png",
         "macos": "macOS 14 Sonoma or later", "license": "MIT",
@@ -103,6 +105,7 @@ APPS = {
     },
     "backlot": {
         "name": "Backlot",
+        "stage": "Pre-production",
         "color": "blue", "tape": "var(--blue)",
         "icon": "assets/backlot-mark.svg",
         "macos": "macOS 13 Ventura or later", "license": "GPL-3.0",
@@ -151,6 +154,7 @@ APPS = {
     },
     "dumptruck": {
         "name": "Dumptruck",
+        "stage": "On set",
         "color": "yellow", "tape": "var(--yellow)",
         "icon": "assets/dumptruck-512.png",
         "macos": "macOS 14 Sonoma or later", "license": "Apache-2.0",
@@ -193,6 +197,7 @@ APPS = {
     },
     "lacquer": {
         "name": "Lacquer",
+        "stage": "Delivery",
         "color": "red", "tape": "var(--red)",
         "icon": "assets/lacquer-512.png",
         "macos": "macOS 13 Ventura or later", "license": "GPL-3.0",
@@ -260,6 +265,7 @@ def head(*, title, description, path, root, image, extra_ld=None):
 <meta property="og:image" content="{SITE}/{image}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='3' width='28' height='6' fill='%234CC97A'/%3E%3Crect x='2' y='10' width='28' height='6' fill='%236FA0FF'/%3E%3Crect x='2' y='17' width='28' height='6' fill='%23F7BF34'/%3E%3Crect x='2' y='24' width='28' height='6' fill='%23F4705C'/%3E%3C/svg%3E">
+<link rel="preload" href="{root}assets/fonts/libre-franklin-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{root}assets/site.css">
 {blocks}
 </head>
@@ -272,8 +278,10 @@ def masthead(root, current=None):
         for slug in ORDER)
     home = "./" if root == "" else root
     return f"""<header class="masthead">
-  <a class="wordmark" href="{home}">MindInMotion Software</a>
-  <nav aria-label="Apps">{links}</nav>
+  <div class="wrap">
+    <a class="wordmark" href="{home}"><img src="{root}assets/mindinmotion-logo.png" alt="" width="30" height="30">MindInMotion Software</a>
+    <nav aria-label="Apps">{links}</nav>
+  </div>
 </header>"""
 
 
@@ -283,7 +291,7 @@ def shot(slug, root, *, lazy, wide=False, link=None):
     pic = app.get("shot", slug)
     w, h = Image.open(ROOT / f"assets/shots/{pic}-1600.webp").size
     loading = ' loading="lazy" decoding="async"' if lazy else ' fetchpriority="high"'
-    sizes = "(max-width: 1100px) 94vw, 1044px" if wide else "(max-width: 900px) 94vw, 620px"
+    sizes = "(max-width: 1440px) 94vw, 1328px" if wide else "(max-width: 900px) 94vw, 620px"
     img = (f'<img src="{root}assets/shots/{pic}-1600.webp" '
            f'srcset="{root}assets/shots/{pic}-800.webp 800w, {root}assets/shots/{pic}-1600.webp {w}w" '
            f'sizes="{sizes}" width="{w}" height="{h}" alt="{esc(app["shot_alt"])}"{loading}>')
@@ -297,9 +305,11 @@ def footer(root):
     return f"""<footer>
   <div class="wrap">
     <div>
-      <p>Copyright MindInMotion LLC. Cold Open, Backlot and Lacquer are GPL-3.0, Dumptruck is Apache-2.0 and Writers Block is MIT. No warranty. Third-party components keep their own licenses, listed in each release.</p>
+      <p class="foot-h"><img src="{root}assets/mindinmotion-logo.png" alt="" width="24" height="24">MindInMotion</p>
+      <p>MindInMotion is a film and video production company in Baltimore. See our work at <a href="https://mindinmotion.tv/">mindinmotion.tv</a>.</p>
+      <p class="fine">Copyright MindInMotion LLC. Cold Open, Backlot and Lacquer are open source under GPL-3.0, and Dumptruck under Apache-2.0. Writers Block is free to use under the MIT license; its source code is not published. No warranty. Third-party components keep their own licenses, listed in each release.</p>
     </div>
-    <nav aria-label="All apps">{links}<a href="https://github.com/MIM18-code">GitHub</a></nav>
+    <nav aria-label="All apps"><p class="foot-h">Apps</p>{links}<a href="https://github.com/MIM18-code">GitHub</a></nav>
   </div>
 </footer>
 <script src="{root}assets/site.js" defer></script>
@@ -321,35 +331,47 @@ def build_index():
         path="/", root="", image="assets/og/index.png",
         extra_ld={"@context": "https://schema.org", "@type": "WebSite",
                   "name": "MindInMotion Software", "url": SITE + "/"})]
-    parts.append('<body>\n<div class="wrap">\n' + masthead("") + """
-<section class="intro">
+    strips = "".join(
+        f'<li style="--tape: {APPS[slug]["tape"]}"><a href="#{slug}">'
+        f'<span class="stage">{esc(APPS[slug]["stage"])}</span>'
+        f'<b>{esc(APPS[slug]["name"])}</b>'
+        f'<span class="line">{esc(APPS[slug]["tagline"])}</span></a></li>'
+        for slug in ORDER)
+    parts.append('<body>\n' + masthead("") + f"""
+<main>
+<section class="intro wrap">
   <h1>Free Mac apps for making a film</h1>
   <p>MindInMotion, an independent film company, makes five free apps for Apple Silicon Macs. Write the screenplay or dictate it into Final Draft, break it down, budget and schedule the shoot, back up the camera cards, and put the finished film on a Blu-ray. Four of the five are open source.</p>
+  <ol class="strips" aria-label="The five apps">{strips}</ol>
 </section>
-<main>
 """)
     first = True
     for slug in ORDER:
         app, rel = APPS[slug], RELEASES[slug]
-        parts.append(f"""<section class="app" id="{slug}" aria-labelledby="{slug}-title" style="--tape: {app["tape"]}">
+        parts.append(f"""<section class="app wrap" id="{slug}" aria-labelledby="{slug}-title" style="--tape: {app["tape"]}">
   <div class="app-text">
     <div class="app-head">
-      <img src="{app["icon"]}" alt="" width="56" height="56">
-      <h2 id="{slug}-title"><a href="{slug}/">{esc(app["name"])}</a></h2>
+      <img src="{app["icon"]}" alt="" width="64" height="64">
+      <div>
+        <p class="stage">{esc(app["stage"])}</p>
+        <h2 id="{slug}-title"><a href="{slug}/">{esc(app["name"])}</a></h2>
+      </div>
     </div>
-    <p class="tagline">{esc(app["tagline"])}</p>
-    <p class="summary">{esc(app["summary"])}</p>
-    <div class="actions">
-      {download_button(slug)}
-      <a class="more" href="{slug}/">More about {esc(app["name"])}</a>
+    <div class="app-body">
+      <p class="tagline">{esc(app["tagline"])}</p>
+      <p class="summary">{esc(app["summary"])}</p>
+      <div class="actions">
+        {download_button(slug)}
+        <a class="more" href="{slug}/">More about {esc(app["name"])}</a>
+      </div>
+      <p class="fineprint">Version <span data-app="{slug}" data-field="version">{rel["version"]}</span>. {esc(app["macos"])}, Apple Silicon. {app["license"]}.</p>
     </div>
-    <p class="fineprint">Version <span data-app="{slug}" data-field="version">{rel["version"]}</span>. {esc(app["macos"])}, Apple Silicon. {app["license"]}.</p>
   </div>
-  {shot(slug, "", lazy=not first, link=f"{slug}/")}
+  {shot(slug, "", lazy=not first, wide=True, link=f"{slug}/")}
 </section>
 """)
         first = False
-    parts.append("</main>\n</div>\n" + footer(""))
+    parts.append("</main>\n" + footer(""))
     (ROOT / "index.html").write_text("".join(parts))
 
 
@@ -500,10 +522,11 @@ def build_app(slug):
     page = head(title=app["title"], description=app["description"], path=f"/{slug}/", root=root,
                 image=f"assets/og/{slug}.png", extra_ld=ld)
     page += f"""<body style="--tape: {app["tape"]}">
+{masthead(root, slug)}
 <div class="wrap">
-  {masthead(root, slug)}
   <header class="app-top">
     <img class="app-icon" src="{root}{app["icon"]}" alt="" width="72" height="72">
+    <p class="stage">{esc(app["stage"])}</p>
     <h1><span class="name">{esc(app["name"])}</span> <span class="what">{esc(app["what"])}</span></h1>
     <p class="lede">{esc(app["lede"])}</p>
     <div class="actions">
@@ -546,7 +569,7 @@ def build_meta():
                 description="That page isn't here. The five MindInMotion apps are listed on the home page.",
                 path="/404.html", root="/", image="assets/og/index.png")
     page = page.replace("<title>", '<meta name="robots" content="noindex">\n<title>', 1)
-    page += ('<body>\n<div class="wrap">\n' + masthead("/") + """
+    page += ('<body>\n' + masthead("/") + '<div class="wrap">' + """
 <section class="intro">
   <h1>That page isn't here</h1>
   <p>It may have moved when each app got a page of its own. <a href="/">The five apps are listed on the home page.</a></p>
@@ -598,5 +621,8 @@ if __name__ == "__main__":
     for slug in ORDER:
         build_app(slug)
     build_meta()
-    build_og()
+    if pathlib.Path("/System/Library/Fonts/Supplemental/Arial Bold.ttf").exists():
+        build_og()
+    else:
+        print("skipped share images (macOS fonts not found)")
     print("built index.html,", ", ".join(f"{s}/index.html" for s in ORDER), "sitemap.xml, robots.txt, 404.html and share images")
