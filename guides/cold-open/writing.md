@@ -17,22 +17,22 @@ Every paragraph in a screenplay has an element type. The Format menu and the too
 | Dialogue | `⌘5` |
 | Transition | `⌘6` |
 | Shot | `⌘7` |
-| General | `⌘0` |
-| Lyrics | `⌘9` |
 | Cast List | `⌘8` |
+| Lyrics | `⌘9` |
+| General | `⌘0` |
 
-Other elements have no shortcut but appear in the same menu: New Act, End of Act, Section, Synopsis, Note.
+Other elements have no shortcut and appear under Format > More Elements: New Act, End of Act, Section, Synopsis, Note.
 
 Choose Character with `⌘3`, or press Tab in an empty Action paragraph. Type the character's name, then press Return once to start Dialogue.
 
-Return advances to the next element in screenplay order. What follows what is editable in Settings > Editor (each element's "After Return, start a new" choice). Bold `⌘B`, italic `⌘I` and underline `⌘U` work as usual.
+Return advances to the next element in screenplay order. You can change what follows each element in Settings > Writing under "What Return starts next". Bold `⌘B`, italic `⌘I` and underline `⌘U` work as usual.
 
-SmartType suggests character names, locations, transitions and times of day while you type. You can add or exclude entries per project in Settings > SmartType lists.
+SmartType suggests character names, locations, transitions and times of day while you type. You can add or exclude entries per project in Settings > Spelling & SmartType.
 
 ## Dual dialogue and acts
 
 - Script > Make Dual Dialogue (`⌘⌥D`) places two speeches side by side.
-- Format > New Act and Format > End of Act mark act breaks. Templates place them on their own pages.
+- Format > More Elements > New Act and Format > More Elements > End of Act mark act breaks. Templates place them on their own pages.
 
 ## Templates
 
@@ -44,16 +44,29 @@ File > New from Template… starts a script with a template's layout and act str
 - Multi-camera sitcom, double-spaced dialogue and lettered scene numbers.
 - Stage play, centered character names and wide dialogue.
 
-To change an existing script's layout, use Format > Document Layout and Templates…. You can edit margins and every element's indents, spacing, caps and alignment. The commit is one undoable edit and a preview shows the new page count before you apply it.
+### Your own templates
 
-## Pasting scripts and Smart Paste
+File > Save as Template… saves the open script as a template. Give it a name and choose what to keep:
+
+- Layout and title page only keeps the page layout, element styles, title page and act headings, with an empty line in each act.
+- Keep the text too also keeps the script's words. Scenes that had numbers are numbered again from the start.
+
+Both keep your SmartType lists, structure points and scene numbering style. Revisions, locked pages and scene numbers, notes, tags, omitted scenes and Draft History stay with the original script.
+
+Your templates come first in File > New from Template…, under My templates, with Rename and Delete beside each one. Every script you start from a template is separate from the template and from the other scripts made from it.
+
+### Changing a script's layout
+
+To change an existing script's layout, choose Format > Page Layout…. Start from a template or change the page margins and each element's edges, spacing, alignment and style. A page of your script beside the settings updates as you type; click any line to pick its element. The new page count appears below. Nothing changes until you click Apply layout, and one Undo restores the old layout.
+
+## Pasting and cleaning up text
 
 Four paste choices live in the Edit menu:
 
 1. Paste (`⌘V`) preserves screenplay elements and inline formatting when you paste from Final Draft, Fade In, WriterDuet, Arc Studio, Highland, Google Docs, Fountain, or another Cold Open script.
 2. Paste and Match Style (`⌘⌥⇧V`) pastes plain text into the current element without splitting or reformatting it.
-3. Edit > Paste Literal Text inserts the clipboard text literally into the current element with no interpretation.
-4. Edit > Smart Paste / Clean PDF Text… (`⌘⇧V`) previews screenplay guesses before inserting and never drops lines. For text copied from a PDF, suspected page numbers, headers and footers start unchecked so you tick only the lines you want removed, and lowercase continuation lines join only if you turn that option on.
+3. Edit > Paste as Plain Text inserts the clipboard text literally into the current element with no interpretation.
+4. Edit > Paste and Clean Up… (`⌘⇧V`) previews screenplay guesses before inserting and never drops lines. For text copied from a PDF, suspected page numbers, headers and footers start unchecked so you check only the lines you want removed, and lowercase continuation lines join only if you turn that option on.
 
 Nothing is discarded without a preview. One Undo restores the original draft.
 
@@ -74,15 +87,16 @@ Tools > Find Rhymes for Word (or the Rhymes right panel) searches an offline rhy
 
 - Edit > Find… (`⌘F`), Find Next (`⌘G`), Find Previous (`⌘⇧G`).
 - Edit > Find and Replace… (`⌘⌥F`) shows the changes before it applies them.
-- Edit > Search Across Script Files… searches the saved versions of up to 30 scripts you choose. It looks nothing up with AI and indexes nothing outside the dialog.
+- Edit > Search Across Scripts… searches the saved versions of up to 30 scripts you choose. It looks nothing up with AI and indexes nothing outside the dialog.
 
 ## Renaming characters
 
-Script > Rename Character… lists every character with its speech count and the names that appear in action lines. Choose one, type the new name, and every cue and capitalized or title-case mention changes. Characters who only appear in action lines are also listed so you can rename them too.
+Script > Rename Character… lists every character with its speech count and the names that appear in action lines. Choose one, type the new name, and every cue and capitalized or title-case mention changes. Characters who only appear in action lines are also listed so you can rename them too. A character's [other names](scenes-and-views.md) and silent appearances follow the rename.
 
 ## Document tabs and focus
 
 - File > New Document Tab (`⌘T`) opens another script in a tab; `⌃Tab` and `⌃⇧Tab` move between them. Each tab keeps its own save state and undo history.
 - View > Focus Mode (`⌘⇧F`) hides both sidebars; Escape brings them back.
 - View > Typewriter Mode keeps the line you type near the center of the window.
-- View > Zoom In (`⌘=`), Zoom Out (`⌘-`), Actual Size (`⌘⌥0`), Fit Script to Width. Fixed percentages stay fixed when a sidebar opens; Fit width resizes.
+- Click a gold marker in the script to read or edit an inline note. Moving the cursor away folds the note so the lines wrap as they will in print. Continuous view leaves notes open.
+- View > Zoom > Zoom In (`⌘=`), Zoom Out (`⌘-`), Actual Size (`⌘⌥0`), Fit Width. Fixed percentages stay fixed when a sidebar opens. Fit Width trims the empty margins first. If the text still needs more room, you can scroll sideways.

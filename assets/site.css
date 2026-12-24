@@ -120,6 +120,7 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -.015em; }
 .clips, .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; }
 .gallery.one, .clips.one { grid-template-columns: minmax(0, 1fr); max-width: 720px; }
 .clips figure, .gallery figure { margin: 0; }
+.clips .walkthrough { grid-column: 1 / -1; }
 figcaption { margin-top: 8px; font-size: 15px; color: var(--soft); }
 
 .faq h3 { margin: 22px 0 4px; font-weight: 600; font-size: 17px; letter-spacing: 0; line-height: 1.35; }

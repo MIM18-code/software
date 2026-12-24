@@ -4,12 +4,12 @@ Short recipes for common jobs.
 
 ## Tag a script and send it to Backlot
 
-1. Tag the script: Tools > Tag Selected Text… per passage (see [Breakdown tagging](breakdown.md)), or Tools > Suggest Breakdown Tags… for a first pass.
+1. Tag the script: Tools > Tag Selected Text… per passage (see [Breakdown tagging](breakdown.md)), or Tools > Suggest Breakdown Tags for a first pass.
 2. Open the project in Backlot.
 3. In Cold Open, File > Review Draft in Backlot….
-4. Pick the project, set cast reconciliation, choose Preview captured draft.
-5. Review the scene matches, cast changes and tags in Cold Open. Resolve any unmatched identities; choose Review revised choices after changing options.
-6. Choose Apply reviewed import…. Then check the affected days in Backlot.
+4. Pick the project, set Cast updates, and choose Preview changes.
+5. Review the scene matches, cast changes, and tags in Cold Open. Match any uncertain scenes and choose Update preview if prompted.
+6. Choose Update Backlot…. Then check the affected days in Backlot.
 
 ## Export a breakdown to Movie Magic
 
@@ -19,42 +19,42 @@ Short recipes for common jobs.
 
 ## Co-write with someone in another city
 
-1. Install Tailscale on both Macs and sign in with the same account (or accounts that share a tailnet).
-2. Cold Open: Settings > Co-writing, set the name your partner sees.
-3. File > Share for Co-writing…; choose On a different network. Connect Tailscale and choose Check Tailscale again if prompted.
-4. Copy the Editing invite privately to your partner. They choose File > Join Co-writing Session… and paste it.
-5. Check the panel's diagnostics if either side cannot reach the other.
+1. Both writers install Tailscale, sign in with separate accounts and turn it on.
+2. In Cold Open, choose **File > Share for Co-writing**, then **In a different location**. Click **Watch setup** for the [48-second walkthrough](co-writing.md#in-another-city-tailscale).
+3. Unless your co-writer already has access to this Mac, [send a Tailscale link](co-writing.md#connect-the-macs). They open it in a browser and accept.
+4. Send the **Editing invite** privately from Cold Open. They paste that second link into **File > Join Co-writing Session…** and click **Join**.
 
 No Tailscale and not on one network? Follow the [self-hosted relay setup](co-writing.md#in-another-city-your-own-relay), then put its address in Settings > Co-writing and share as usual.
 
 ## Get AI working
 
-Local, free, private:
+### On this Mac
 
-1. Tools > Set up AI… > Run on this Mac.
-2. Choose Set up local AI for me, or Download writing model if Ollama is already running.
-3. If the model is already ready, choose Use AI on this Mac when offered. Wait for AI on this Mac is ready, then choose Done.
-4. Open Ask (Tools > Ask About the Script…) or request breakdown suggestions. Format Draft and dictation use a ready cloud AI provider when one is selected, or the separate local formatting model under Tools > Manage Local Formatting Models… (change this in Settings > Dictation > Format with).
+1. Open Tools > Set Up AI….
+2. Choose **Set up local AI**. If Ollama is running, choose **Download writing model** or **Use AI on this Mac**.
+3. Choose **Done**, then open Tools > Ask About the Script.
 
-With your ChatGPT plan:
+For Format Draft and dictation, choose the model separately under Settings > AI > Format with.
 
-1. Tools > Set up AI… > Sign in with ChatGPT.
+### With your ChatGPT plan
+
+1. Tools > Set Up AI… > Sign in with ChatGPT.
 2. Complete the browser sign-in and enable plan usage if requested. If already signed in, choose Use ChatGPT, then Done.
-3. Ask About the Script…; ChatGPT usage counts against your own plan.
+3. Open Tools > Ask About the Script. Requests count toward your plan.
 
-## Get the table read set up
+## Get Table Read set up
 
-1. Tools > Table Read… (Listen panel).
-2. Manage voice packs…; download a local neural pack (see sizes in [Table read](table-read.md)). Apple silicon and macOS 15+ needed for the neural pack route.
+1. Tools > Table Read (Listen panel).
+2. Choose Manage voice packs… and download a local voice pack (see sizes in [Table Read](table-read.md)). Local voice packs need Apple silicon and macOS 15 or later.
 3. Assign a voice per character, Recast until you like them, Lock the ones you want to keep.
-4. Press Play. Export a WAV with Export this range as WAV… when it suits a scene.
+4. Press Play. Choose Export audio… to save a WAV file.
 
 ## Produce sides for tomorrow's rehearsal
 
 1. Choose File > Actor Sides PDF… and check the working draft name.
 2. Select the speaking character. Check any scenes where they appear without speaking.
-3. To bold their lines, tick Emphasize the selected character’s lines. Review the preview and choose Export previewed PDF….
-4. For a Final Draft or Fountain file, choose Export editable sides… to keep your scene selection.
+3. To bold their lines, check Bold the character's lines. Review the preview and choose Export PDF….
+4. For a Final Draft or Fountain file, choose **Export editable sides…** to keep your scene selection.
 
 For a shoot day, check the approved draft in [Backlot](backlot.md), then open Call sheets and choose Make sides.
 
@@ -67,17 +67,17 @@ For a shoot day, check the approved draft in [Backlot](backlot.md), then open Ca
 
 ## Rewrite the opening and keep the ending
 
-Click in the scene and choose **Script > Rewrite Scene in New Window…**. Write the new opening under the heading. Choose **Review rewrite… > Opening only**, pick the first line of the ending you want to keep and choose **Replace opening**. See [Rewrite a scene on a blank page](scenes-and-views.md#rewrite-a-scene-on-a-blank-page).
+Click in the scene and choose **Script > Rewrite Scene in New Window**. Write the new opening under the heading. Choose **Review rewrite…**, select **Opening only**, pick the first line of the ending you want to keep and choose **Replace opening**. See [Rewrite a scene on a blank page](scenes-and-views.md#rewrite-a-scene-on-a-blank-page).
 
 ## Keep a dangerous cut
 
 1. Select the passage.
-2. Tools > Save Selected Passage to Cuts….
-3. Delete from the script with confidence. The copy stays in the Notes panel under Cuts; nothing prints.
+2. Tools > Save Selection to Cuts.
+3. Delete the passage from the script. The copy stays in the Notes panel under Cuts; nothing prints.
 
 ## Draft in bed on the phone
 
-1. Mac and iPhone on one Wi-Fi, or Tailscale on both (see [The phone remote](phone.md)).
-2. Tools > Phone Companion…: choose the connection, then Start phone pairing…. The link is encrypted automatically.
-3. On the iPhone, open the companion, pick the line, and leave notes or dictate takes.
-4. On the Mac, accept the good ones from the Review inbox.
+1. Mac and iPhone on one Wi-Fi, or Tailscale on both (see [Phone Companion](phone.md)).
+2. Open Tools > Phone Companion, choose the connection, and click Start phone pairing…. The link is encrypted.
+3. On the iPhone, open Cold Open, pick a line, and leave notes or dictate takes.
+4. On the Mac, notes appear in Notes; accept the good takes from the Review inbox.

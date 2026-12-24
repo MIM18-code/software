@@ -1,6 +1,14 @@
 # Exports: PDF, FDX, Fountain, Movie Magic, delivery PDFs and actor sides
 
-Everything lives in the File menu, except exports from Terminal at the end of this page.
+Use the File menu to import, print or export a script. See [Export from Terminal](#export-from-terminal) for batch jobs.
+
+## Check the script before sending it
+
+Choose **Tools > Check Script Format** to find incomplete scene headings, unfinished transitions, dialogue without a character cue and cues without lines. The Proofread panel shows the first issue in Write. Choose **Show** to jump to another one, **Accept** to apply a suggested fix or **Ignore** to keep the line as written. **All suggestions** brings back the other proofreading checks.
+
+Cold Open also checks before you print or export a script. If it finds a problem, **Review in Script** takes you to the line. **Print Anyway** or **Export Anyway** keeps your wording. **Cancel** leaves the preview open. Sides and revised pages only flag lines you selected. Movie Magic checks scene headings.
+
+To skip the automatic check, uncheck **Check script format before printing or exporting** in **Settings > Printing**. You can still run it from Tools. Saving your draft never runs this check.
 
 ## Exchange formats
 
@@ -8,17 +16,33 @@ Everything lives in the File menu, except exports from Terminal at the end of th
 | --- | --- | --- |
 | Export Final Draft (.fdx)… | `.fdx` | Revision colors, tags, script notes, scene numbers, dual dialogue, styles and [alternate dialogue](script-notes.md#alternate-dialogue). |
 | Export Movie Magic Scheduling (.sex)… | `.sex` | Scene data and breakdown tags for Movie Magic Scheduling. |
-| Export Fountain… | `.fountain` | Text and element types only. No revision colors, tags, locked scene numbers or script notes. |
-| Save As… (`⌘⇧S`) | `.screenplay` | Everything, including history identity, project material and structure points. |
+| Export Fountain… | `.fountain` | Text, element types, scene numbers, sections, synopses and Fountain notes. No locked pages, revision marks, tags, script notes or scene colors. |
+| Save As… (`⌘⇧S`) | `.screenplay` | Everything, including its Draft History link, notes, bookmarks, cuts, alternate lines, beats and structure points. |
 
 Save (`⌘S`) updates the open file in its current format. Choose Save As… to keep an original Final Draft or Fountain file untouched and continue in a Cold Open copy.
 
+When a Final Draft or Fountain file can't hold something in your script, Cold Open lists it before writing the file, with counts: locked pages, revision marks, breakdown tags, notes, beats and so on. You can go ahead, or save a Final Draft or Cold Open copy that keeps more. After you go ahead, saving again in the same format doesn't ask until the script gains another kind of item the file can't hold.
+
 Two cautions before an export:
 
-- Draft history snapshots stay on this Mac. A `.screenplay` master preserves their identifier; neither native nor exchange files carry the snapshots to another Mac.
+- Draft History versions stay on this Mac. A Cold Open file keeps its link to them here, but copying any script file to another Mac does not carry those saved versions.
 - If a script note lost the text it was pinned to, Cold Open blocks the FDX export and tells you, rather than silently saving a changed note. Reattach the note and export again.
 
+[Draft History](title-page-and-revisions.md#draft-history) shows which version of a saved Cold Open file (`.screenplay`) each export came from.
+
 File > Show in Finder reveals the saved screenplay you have open. To find an export, use the folder you chose in its save dialog.
+
+## Import from another screenwriting app
+
+1. Choose **File > Import Screenplay…** or press `⌘O`. Pick a Highland (`.highland`), Fade In (`.fadein`), Open Screenplay Format (`.osf`) or legacy Celtx (`.celtx`) file.
+2. If a Celtx project contains several scripts, choose one. Check the scene, note and revision counts and review the first 150 elements.
+3. Choose **Open editable copy**. Press `⌘S` to save the new script. The original file stays unchanged.
+
+Highland imports the current Fountain or plain text draft. Header, footer, marker and include instructions appear as notes. Add linked scenes separately. Fade In and OSF bring over the title, script, notes, scene numbers and revision marks the reader can identify. Check title page placement and colors. Celtx imports script pages and leaves scratch pages and media in the project.
+
+Check the copy against your original before sending it out. Custom layouts, alternate takes, page locks, production tags and revision history stay in the source file.
+
+Cold Open reads projects up to 50 MB with up to 32 scripts and 8 MB of script text in total. Each script can have up to 50,000 paragraphs. For a larger project or a protected file, export the script as Final Draft or Fountain from its original app.
 
 ## Import a PDF
 
@@ -34,26 +58,27 @@ The preview shows up to 150 script elements. Import includes all detected text a
 
 - File > Export PDF… (`⌘⇧E`) writes the screenplay with its pagination to a PDF.
 - File > Print… (`⌘P`) prints. Print Preview has a check box to print only the revised pages, and it applies to that printout only.
+- Write shows an automatic (CONT'D) in gray after the name wherever it will print. It is not part of your text. Type your own (CONT'D) and only yours prints.
 - Settings > Printing controls scene number placement (left, right, both, none), automatic (CONT'D), (MORE) and (CONT'D) at page breaks, header text, paper (US Letter or A4), title page, revision marks in the margin and revised pages in their revision color.
 
-PDF export keeps every character even when the layout font has no glyph for it; the fallback borrows a system font, discloses the substitution and lets you consent first. Cyrillic and Greek render in Courier New, which is lighter than Courier.
+PDF export keeps every character even when Courier does not include it. Cold Open asks before using your Mac's fonts instead. Cyrillic and Greek print in Courier New, which is lighter than Courier.
 
 ## Delivery PDFs and actor sides
 
 ![Delivery preview](images/cmd-delivery.open.png)
 
-File > Actor Sides PDF… opens the scene picker. File > Delivery PDF with Watermarks… starts with the full screenplay without a title page. Both use the working draft named in the preview.
+File > Actor Sides PDF… opens the scene picker. File > Watermarked PDF… starts with the full screenplay without a title page. Both use the working draft named in the preview.
 
 For shoot-day sides, check the approved draft in [Backlot](backlot.md), then open Call sheets and choose Make sides.
 
-1. For actor sides, choose a speaking character or check scene numbers. Add silent appearances by hand. To switch to Final Draft or Fountain with those scenes selected, click **Export editable sides…**.
+1. For actor sides, choose a speaking character or check scene numbers. Scenes you added them to without a line in the [Characters panel](scenes-and-views.md) are checked too and say "No lines". To switch to Final Draft or Fountain with those scenes selected, click **Export editable sides…**.
 2. Optionally set Recipient, Watermark, Header and Footer. Fields available in header and footer: `{title}`, `{date}`, `{page}`, `{pages}`, `{recipient}`, `{source}`. Page counts refer to the delivery itself; `{source}` references the original draft.
-3. Optionally tick Emphasize the selected character's lines to bold the actor's own speeches in sides.
-4. Choose the Clean preset or the Recipient preset, then Export previewed PDF….
+3. Optionally check **Bold the character's lines** to bold the actor's own speeches in sides.
+4. Choose **Use recipient's name** to fill in the watermark and footer, or **Reset** to clear them, then choose **Export PDF…**.
 
 Source page positions and scene numbers are preserved, and excluded material is omitted rather than covered up. For a full draft with its title page and production revision controls, use the normal Export PDF….
 
-The compact actor booklet, when you choose it, repaginates and carries original scene and page references so the actor can find their page in the shooting script.
+Checking **Fit scenes on fewer pages** repaginates the sides into a compact booklet while keeping original scene and page references so the actor can find their place in the shooting script.
 
 PDF rendering uses this Mac's fonts. If you deliver in a script with non-Latin text, review the shaping and any font substitution before sending it out.
 
