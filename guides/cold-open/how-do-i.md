@@ -73,7 +73,7 @@ Click in the scene and choose **Script > Rewrite Scene in New Window**. Write th
 
 1. Select the passage.
 2. Tools > Save Selection to Cuts.
-3. Delete the passage from the script. The copy stays in the Notes panel under Cuts; nothing prints.
+3. Delete it from the script. The copy stays in the Notes panel under Cuts and never prints.
 
 ## Draft in bed on the phone
 

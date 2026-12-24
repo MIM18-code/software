@@ -10,7 +10,8 @@ function files(dir) {
 }
 for (const app of apps) {
   const dir = path.join(root, 'guides', app.slug);
-  copyFileSync(path.join(root, 'guides/guide.css'), path.join(dir, 'guide.css'));
+  // Each guide carries its own stylesheet, font and logo so the offline bundle needs nothing else.
+  for (const file of ['guides/guide.css', 'assets/fonts/libre-franklin-latin.woff2', 'assets/fonts/OFL.txt', 'assets/mindinmotion-logo.png']) copyFileSync(path.join(root, file), path.join(dir, path.basename(file)));
   const pages = files(dir).filter(file => file.endsWith('.md'));
   const titles = new Map(pages.map(file => [file, readFileSync(file, 'utf8').match(/^# (.+)$/m)?.[1] ?? path.basename(file)]));
   for (const file of pages) {
@@ -40,8 +41,8 @@ for (const app of apps) {
     }
     const navigation = pages.filter(p => path.dirname(p) === dir && path.basename(p) !== 'index.md').map(p => `<li><a${p === file ? ' aria-current="page"' : ''} href="${escape(relative(p).replace(/\.md$/, '.html'))}">${escape(titles.get(p))}</a></li>`).join('');
     writeFileSync(file.replace(/\.md$/, '.html'), `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${escape(titles.get(file))} · ${app.name}</title><link rel="stylesheet" href="${escape(relative(path.join(dir, 'guide.css')))}"></head>
-<body><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="${escape(relative(path.join(dir, 'index.html')))}">${app.name} user guide</a><a href="https://mindinmotionsoftware.com/#${app.slug}">Get ${app.name}</a><a href="https://mindinmotionsoftware.com/downloads/${app.bundle}" download>Download complete guide</a></header><div class="layout"><nav aria-label="Guide pages"><details><summary>Guide pages</summary><ul><li><a href="${escape(relative(path.join(dir, 'index.html')))}">Guide home</a></li>${navigation}<li><a href="${escape(relative(path.join(dir, 'videos/index.html')))}">Video walkthroughs</a></li></ul></details></nav><main id="content">${body}${videos}<footer>MindInMotion LLC. Beta software; the guide identifies differences between released and newer screens. <a href="${escape(relative(path.join(dir, 'LICENSE.txt')))}">Guide license</a>.</footer></main></div></body></html>\n`);
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${escape(titles.get(file))} · ${app.name}</title><link rel="icon" type="image/png" href="${escape(relative(path.join(dir, 'mindinmotion-logo.png')))}"><link rel="stylesheet" href="${escape(relative(path.join(dir, 'guide.css')))}"></head>
+<body><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="${escape(relative(path.join(dir, 'index.html')))}"><img src="${escape(relative(path.join(dir, 'mindinmotion-logo.png')))}" alt="" width="30" height="30">${app.name} user guide</a><a href="https://mindinmotionsoftware.com/#${app.slug}">Get ${app.name}</a><a href="https://mindinmotionsoftware.com/downloads/${app.bundle}" download>Download complete guide</a></header><div class="layout"><nav aria-label="Guide pages"><details><summary>Guide pages</summary><ul><li><a href="${escape(relative(path.join(dir, 'index.html')))}">Guide home</a></li>${navigation}<li><a href="${escape(relative(path.join(dir, 'videos/index.html')))}">Video walkthroughs</a></li></ul></details></nav><main id="content">${body}${videos}<footer>MindInMotion LLC. Beta software; the guide identifies differences between released and newer screens. <a href="${escape(relative(path.join(dir, 'LICENSE.txt')))}">Guide license</a>.</footer></main></div></body></html>\n`);
   }
   console.log(`${app.name}: ${pages.length} pages`);
 }

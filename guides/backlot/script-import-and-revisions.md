@@ -21,7 +21,7 @@ Choose **Import script** again for a revised file. To send a draft from Cold Ope
 
 - Check the matches, especially when a scene changed numbers or two scenes share a heading.
 - Look for script edits and check the shoot days they affect. A single line can change without changing the page count. If production split the scene across days, check each day.
-- An issued call sheet means someone issued a sheet for that day. Check the issued copy before deciding whether to send a correction. Importing a draft never sends one.
+- If a day already has an issued call sheet, check that copy before deciding whether to send a correction. Importing a draft never sends one.
 - In Backlot, decide what to do with each missing scene. **Keep active** leaves it in the breakdown. **Omit** keeps its record at zero pages so you can restore it later. Scheduled scenes need a choice. If the draft reuses the number, omit the old scene or cancel and renumber it first.
 
 Confirm the import when the preview matches your decisions. Backlot marks changed scenes with a colored tab for the revision.

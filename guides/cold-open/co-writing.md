@@ -57,7 +57,7 @@ Settings > Co-writing: "Your name, as other writers see it". Set it before you s
 
 ## Folder sync through iCloud or Dropbox
 
-The Co-writing panel offers Folder sync (**Sync through folder**, also under **File > Sync Through Folder**). Save as a Cold Open file inside a sync folder and other Macs pick it up. Two limits appear in the panel itself:
+Choose **File > Sync Through Folder** to share a Cold Open file through a synced folder. You can also turn on **Sync through folder** in the Co-writing panel.
 
 1. The status shows only what happened on this Mac. It does not confirm that iCloud or Dropbox uploaded the file or that another Mac received it.
 2. Keep a saved local copy and check the receiving draft before relying on the sync.
@@ -66,6 +66,6 @@ The Co-writing panel offers Folder sync (**Sync through folder**, also under **F
 
 Use the copy buttons in the Co-writing panel (or Copy Editing Invite and Copy Read-only Invite in the Command Palette) to re-copy invites. Read-only is what you hand Backlot or a reader who only needs to follow along. Stop sharing ends a session hosted on your Mac. On a team relay, Leave session disconnects your Mac. Other writers can keep working and the existing invites can still be used. To return to that session, join with an invite you copied earlier. Sharing again starts a new session.
 
-## One more thing that follows the script
+## Let Backlot follow the script
 
 Backlot can follow this same draft as it is written. Hand it the read-only invite from [Invites and leaving](#invites-and-leaving) above. Backlot then shows up in the session as a read-only participant, and the Production Changes panel can mark which scenes it has scheduled. The reviewed update is in the [Backlot pages](backlot.md).

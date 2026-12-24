@@ -1,6 +1,6 @@
 # Ask and AI setup
 
-Ask answers questions about your script. You choose whether to apply suggestions from Ask, proofreading and sentence completion.
+Cold Open can answer questions about your script, proofread as you write and suggest how to finish a sentence. You choose whether to apply suggestions from Ask, proofreading and sentence completion.
 
 If you choose a cloud provider, Dictate, Format Draft, Auto-format and iPhone dictation use it by default. To keep formatting on your Mac, choose Settings > AI > Format with > **Only a model on this Mac**.
 
@@ -38,7 +38,7 @@ To change the local model or server address, open Settings > AI > Advanced. **Te
 
 ## Ask about the script
 
-Tools > Ask About the Script opens the Ask panel. It reads your scenes, searches, and looks up characters one step at a time. The note under each answer counts what it used. Quick prompts handle common jobs: Notes on this scene, Summarize this scene, and Find continuity issues (needs ChatGPT or an API key).
+Tools > Ask About the Script opens the Ask panel. It searches the text and looks up scenes and characters as it needs them. A note under each answer shows what it used. Quick prompts handle common jobs: Notes on this scene, Summarize this scene, and Find continuity issues (needs ChatGPT or an API key).
 
 Tools > Notes on This Scene, Tools > Summarize This Scene, and Tools > Find Continuity Issues run those checks directly from the menu.
 

@@ -28,11 +28,11 @@ New in beta 43, you can [follow a character through the script](scenes-and-views
 
 ## Videos
 
-The [video walkthroughs](videos/index.md) have captions, downloadable SRT files and separate draft narration. Use the [Fountain](sample/Night-Ferry.fountain) or [tagged FDX](sample/Night-Ferry-tagged.fdx) sample to follow along.
+The [video walkthroughs](videos/index.md) have captions and downloadable SRT files. Use the [Fountain](sample/Night-Ferry.fountain) or [tagged FDX](sample/Night-Ferry-tagged.fdx) sample to follow along.
 
 ## Screenshots
 
-The images folder holds screenshots of the running app (light mode, a sample script, 1440x900). Captured from the running app on 2026-11-02.
+The screenshots use a sample script. Some show an earlier version of Cold Open.
 
 ## Tell us
 

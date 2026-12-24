@@ -58,7 +58,7 @@ Your code appears in the top bar menu: "Your code with Dana Ruiz: 482 913". The 
 - **Can edit.** You can change the board, breakdown, budget, people, locations, call sheet drafts and day reports. You can add and delete attachments. You can issue a call sheet.
 - **Can edit with "Can send to crew".** You can also email call sheets and daily reports, remind people, text crew and sync confirmations.
 
-Your changes show on Dana's screen within about a second. Dana sees a toast such as "Sam Okafor: Move scene 12 to Day 2", and History lists the change under your name with "· remote". You see Dana's changes the same way.
+Your changes show on Dana's screen within about a second. Dana sees a notice such as "Sam Okafor: Move scene 12 to Day 2", and History lists the change under your name with "· remote". You see Dana's changes the same way.
 
 ⌘Z undoes your own latest change, and nothing else. It never undoes Dana's or another guest's. If someone changed the same items afterwards, Backlot says who and refuses. If you have nothing to undo, it says "You have nothing of your own to undo."
 
@@ -74,7 +74,7 @@ You need Can edit and "Can send to crew". If sending is off, the Send, Remind an
 2. In the Distribute panel, tick the recipients. The list shows only the people the call sheet calls. You cannot add anyone else or type an address.
 3. Add an optional note under "Note at the top of the email (optional)". The crew read it as "Note from Sam Okafor."
 4. Choose Send to 28. A confirm names the mail account: "Each person gets the PDF and a one-tap confirmation link, from office@lanternroad.example (Dana Ruiz's account). Dana Ruiz gets a notice that you sent it." Choose Send.
-5. The panel shows "Sending… 12 of 28" and a Stop button. At the end you get a toast such as "Sent to 26, 2 skipped".
+5. The panel shows "Sending… 12 of 28" and a Stop button. At the end you get a notice such as "Sent to 26, 2 skipped".
 
 The email goes out from Dana's mail account, run by Dana's Mac. Phone pages go to Dana's confirm site. Texts are different: Text the crew opens Messages on your own Mac and the texts come from your own number. The confirm says so.
 
@@ -88,7 +88,7 @@ Backlot limits what one guest can send: one send at a time, 12 sends and 10 issu
 
 ### What the host sees
 
-Dana gets a notification and a toast when your send starts, with a Stop button: "Sam Okafor is sending the Day 4 call sheet" with "Issue 2 to 28 people from office@lanternroad.example. Open Backlot to stop it." When it ends: "Sam Okafor sent the Day 4 call sheet", with how many it reached and how many were skipped. If you entered or changed a recipient's address in the last week, the end notice names that person. History lists each delivery under your name.
+Dana gets a notification and a notice in Backlot when your send starts, with a Stop button: "Sam Okafor is sending the Day 4 call sheet" with "Issue 2 to 28 people from office@lanternroad.example. Open Backlot to stop it." When it ends: "Sam Okafor sent the Day 4 call sheet", with how many it reached and how many were skipped. If you entered or changed a recipient's address in the last week, the end notice names that person. History lists each delivery under your name.
 
 Dana can also stop your send. Then you see "Dana Ruiz stopped your send of the Day 4 call sheet after 12 of 28. The other 16 haven't been sent it."
 

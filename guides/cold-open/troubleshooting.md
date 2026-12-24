@@ -1,12 +1,10 @@
 # Troubleshooting
 
-Errors stay in a place you can open and act on, not only in a brief notice that vanishes.
-
 ## Where to look first
 
-1. Tools > Recent Errors…: lists up to 50 recent errors since you opened Cold Open so you can read them after a notice closes (use the panel or status bar for feature-specific retry buttons).
-2. The status bar and the panels' own headers carry per-feature state (model, sync, phone) with their retry paths.
-3. Tools > Command Palette… lists each command and explains why it is unavailable.
+1. **Tools > Recent Errors…** lists the last 50 errors from this session. Open it to read a message after it disappears.
+2. Check the status bar or the top of the panel for the feature you’re using. You can retry failed operations there.
+3. **Tools > Command Palette…** lists each command and explains why it is unavailable.
 
 ## The AI provider is not ready
 
@@ -48,7 +46,7 @@ Format Draft for pasted text needs no microphone, only a ready formatter (your s
 3. With no network at all, the invite only works on this Mac; Cold Open says so when you share.
 4. Make sure Tailscale is running on both Macs if you’re using it. Check that your co-writer [accepted the link to this Mac](co-writing.md#connect-the-macs) in a browser or already has access. Send the Cold Open invite for **In a different location**. Only the link starting with `screenplay://` goes into **Join Co-writing Session…**.
 5. A self-hosted relay: check the relay address in Settings > Co-writing and that the relay is running.
-6. Folder sync: the status reflects only this Mac. Confirm the file actually arrived on the other Mac before you rely on it.
+6. Folder sync: the status covers only this Mac. Confirm the file arrived on the other Mac before you rely on it.
 
 ## The iPhone can't reach the Mac
 
@@ -99,8 +97,8 @@ If the file changes outside Cold Open, autosave pauses. Open Settings > Saving &
 
 ## Cold Open crashed
 
-Recovery is separate from autosave and from Draft History. On the next launch, accept the recovery prompt; recovery is per script. If you chose Keep for later, open File > Recover Unsaved Scripts… to bring the prompt back. File > Draft History… (`⌘⇧H`) holds up to 64 versions (128 MB) per script with up to 20 named versions protected from automatic cleanup.
+Recovery is separate from autosave and from Draft History. Accept the recovery prompt the next time you open Cold Open. You recover each script separately. If you chose Keep for later, open File > Recover Unsaved Scripts… to bring the prompt back. File > Draft History… (`⌘⇧H`) holds up to 64 versions (128 MB) per script with up to 20 named versions protected from automatic cleanup.
 
-## Gatekeeper will not open the app
+## macOS will not open the app
 
 Cold Open ships signed and notarized. "Cold Open is an app downloaded from the Internet" needs one click on Open, once. If macOS shows "damaged" instead, the download is broken. Delete the app and download the `.dmg` again, or reinstall the Homebrew cask.

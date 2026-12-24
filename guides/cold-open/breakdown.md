@@ -12,7 +12,7 @@ Breakdown tags mark cast, props, wardrobe and other production elements in the s
 5. Optionally check Replace other tags inside this selection.
 6. Choose Apply breakdown tag.
 
-**Remove tags from selection** keeps the original text and the element name.
+**Remove tags from selection** leaves the text in place. You can use the same element again.
 
 ## Suggestions
 
@@ -24,7 +24,7 @@ Choose **Suggest for this scene** to request tags from your [AI provider](ai.md)
 
 ## Review
 
-1. View > Show Breakdown Tags underlines every tagged word in the script.
+1. View > Show Breakdown Tags underlines every tagged passage in the script.
 2. Tools > Reports… > Tags by scene (and Tags by tag) lists every tagged element across the script.
 3. View > Show Breakdown Tags again turns the overlay off.
 

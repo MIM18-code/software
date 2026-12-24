@@ -21,7 +21,7 @@ If the iPhone won't accept a fresh code (for example, an older build asking you 
 
 ### The Table Read page in Safari
 
-The Phone panel can also make a link to a page in Safari that reads the table read aloud and controls the Mac's. A web page cannot use the encrypted link. Over Tailscale the page is served over HTTPS: choose Copy Safari link. On home Wi-Fi the page is off unless you open Advanced and check Also make a Safari link (not encrypted) before a one-off pairing. Anyone on that Wi-Fi could then read what the page shows and sends. The iPhone app's link stays encrypted either way.
+The Phone panel can also make a Safari link that plays the table read and controls playback on the Mac. A web page cannot use the encrypted link. If you use Tailscale, choose **Copy Safari link** to open the page over HTTPS. On home Wi-Fi the page is off unless you open Advanced and check Also make a Safari link (not encrypted) before a one-off pairing. Anyone on that Wi-Fi could then read what the page shows and sends. The iPhone app's link stays encrypted either way.
 
 The page keeps working when the script changes on the Mac. Its playback buttons carry on, and a note you send goes through as long as its passage still has the same words. If the words changed, the page keeps your text and asks you to attach it to a passage again.
 

@@ -27,7 +27,7 @@ Each incoming passage goes into its own paragraph. The cursor moves to a fresh l
 
 If you edit or undo an incoming passage before formatting finishes, that result cannot replace your work. Turning Auto-format off cancels pending formatting, clears any held review take, and keeps the incoming text. Incoming passages format cleanly right onto the page without inserting review notes. Missing times of day are inferred from the scene context, and speech with no named speaker uses `UNKNOWN` (keeping any extension such as `(V.O.)`).
 
-Only an unavailable formatter or damage to the words (dropped, added, or reordered text) leaves the incoming passage unchanged. A notice explains why so you can review it with Format Draft. Editing a held passage, switching documents, or turning Auto-format off clears the held result. If the formatter was unavailable or returned an error, no result is kept; select or place the cursor in the passage and run **Format Draft** again once the formatter is ready.
+If the formatter is unavailable or adds, drops or reorders words, Cold Open leaves the passage as you typed it. A notice explains why. Editing a held passage, switching documents or turning Auto-format off clears the result. If the formatter failed or was unavailable, put the cursor in the passage and run **Format Draft** again when it’s ready.
 
 A highlighted selection uses normal paste. Text copied within Cold Open keeps its existing screenplay formatting. Normal typing does not trigger automatic formatting.
 

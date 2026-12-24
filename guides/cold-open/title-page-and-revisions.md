@@ -33,7 +33,7 @@ Locked numbers keep their value even when earlier scenes change length; A-number
 
 ## Revisions
 
-The Production menu is the revision room:
+Use the Production menu for revisions:
 
 1. Choose Production > Revision Mode to start marking changes.
 2. Choose Production > Current Revision… to see and clear the current set. A first set defaults to Blue dated today.
@@ -57,7 +57,7 @@ Two dialogs under Production help when two writers edit the same script at once:
 1. Production > Scene Number Conflicts… reviews scenes that ended up with the same number, and reports when every number is already unique.
 2. Production > Scene Move Conflicts… lets you compare two versions of a scene after simultaneous moves. It also lists typing left behind by the other writer's move. What you type in a scene while someone moves it normally goes along with the scene. If the exact spot is gone (for example, the other writer also deleted the word before it), your words stay where the scene was. You get a notice and can cut and paste them. Cold Open never deletes your words.
 
-Concurrent edits to scene numbers resolve to unique, ordered numbers, and Cold Open tells you which scene moved where.
+When two writers edit scene numbers at once, Cold Open keeps the numbers unique and in order, and tells you which scene moved where.
 
 ## Draft history
 

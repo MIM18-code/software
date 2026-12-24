@@ -25,7 +25,7 @@ When a Final Draft or Fountain file can't hold something in your script, Cold Op
 
 Two cautions before an export:
 
-- Draft History versions stay on this Mac. A Cold Open file keeps its link to them here, but copying any script file to another Mac does not carry those saved versions.
+- Draft History stays on this Mac. A Cold Open file (`.screenplay`) stays linked to those versions here. Copying or exporting the file to another Mac leaves the saved versions behind.
 - If a script note lost the text it was pinned to, Cold Open blocks the FDX export and tells you, rather than silently saving a changed note. Reattach the note and export again.
 
 [Draft History](title-page-and-revisions.md#draft-history) shows which version of a saved Cold Open file (`.screenplay`) each export came from.
@@ -61,7 +61,7 @@ The preview shows up to 150 script elements. Import includes all detected text a
 - Write shows an automatic (CONT'D) in gray after the name wherever it will print. It is not part of your text. Type your own (CONT'D) and only yours prints.
 - Settings > Printing controls scene number placement (left, right, both, none), automatic (CONT'D), (MORE) and (CONT'D) at page breaks, header text, paper (US Letter or A4), title page, revision marks in the margin and revised pages in their revision color.
 
-PDF export keeps every character even when Courier does not include it. Cold Open asks before using your Mac's fonts instead. Cyrillic and Greek print in Courier New, which is lighter than Courier.
+PDF export keeps every character even when the script font lacks it. It tells you which system font it will borrow and asks first. Cyrillic and Greek render in Courier New, which is lighter than Courier.
 
 ## Delivery PDFs and actor sides
 
@@ -80,7 +80,7 @@ Source page positions and scene numbers are preserved, and excluded material is 
 
 Checking **Fit scenes on fewer pages** repaginates the sides into a compact booklet while keeping original scene and page references so the actor can find their place in the shooting script.
 
-PDF rendering uses this Mac's fonts. If you deliver in a script with non-Latin text, review the shaping and any font substitution before sending it out.
+PDF export uses this Mac's fonts. If your script has non-Latin text, check the letter forms and any font substitutions before sending it.
 
 ## Export from Terminal
 

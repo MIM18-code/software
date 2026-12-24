@@ -8,6 +8,7 @@ live in releases.json, so a release only edits that file and runs this.
 Output is plain HTML checked in beside it; GitHub Pages serves it as is.
 """
 import datetime
+import hashlib
 import html
 import json
 import pathlib
@@ -17,6 +18,8 @@ SITE = "https://mindinmotionsoftware.com"
 RELEASES = {k: v for k, v in json.loads((ROOT / "releases.json").read_text()).items()
             if not k.startswith("_")}
 TODAY = datetime.date.today().isoformat()
+# Changes with the stylesheet, so a returning visitor never gets new pages with old styles.
+CSS_VERSION = hashlib.sha256((ROOT / "assets/site.css").read_bytes()).hexdigest()[:8]
 
 # Most important first. Sets the order on the home page, the nav and the footer.
 ORDER = ["cold-open", "backlot", "dumptruck", "writers-block", "lacquer"]
@@ -24,7 +27,6 @@ ORDER = ["cold-open", "backlot", "dumptruck", "writers-block", "lacquer"]
 APPS = {
     "cold-open": {
         "name": "Cold Open",
-        "color": "green", "tape": "var(--green)",
         "icon": "assets/cold-open-512.png",
         "macos": "macOS 14 Sonoma or later", "license": "GPL-3.0",
         "category": "DesignApplication",
@@ -34,13 +36,14 @@ APPS = {
         "tagline": "Write, outline and revise scripts in Final Draft format.",
         "summary": "Write a screenplay, rearrange scenes on cards and hear the cast read it back. Open and save Final Draft files, or work on the same draft with another writer.",
         "shot_alt": "Night Ferry in Cold Open, with scenes on the left and the table read cast on the right.",
-        "lede": "Open a Final Draft file or start with a blank page. Jump through one character’s lines, try a new opening for a scene and keep the ending you like. Cold Open runs on Apple silicon Macs and is free and open source.",
+        "lede": "Open a Final Draft file or start with a blank page. Read one character’s lines in order, move scenes on cards or work on the same draft with a co-writer.",
+        "setup_link": ("cowriting-tailscale", "Watch co-writing setup (48 sec)"),
         "features": [
             ("Writing", "Use Tab and Return to move between scene headings, action and dialogue. Preview margins and line spacing on a page of your script. Save the layout as a template."),
             ("Script files", 'Open and save Final Draft (.fdx) and Fountain files. <a href="../guides/cold-open/exports.html#import-from-another-screenwriting-app">Import an editable copy</a> from Highland, Fade In, Open Screenplay Format or legacy Celtx. Cold Open can also read screenplay PDFs with selectable text.'),
             ("Characters and scenes", "Click a name to jump to the next speech. Review one character’s dialogue in a single list. Move scenes on cards or in the outline, and see where each character appears on the Story Map."),
             ("Revisions", "Review changes by writer and accept or reject edits. Lock pages and scene numbers for production, print revised pages or export a watermarked PDF for an actor."),
-            ("Co-writing", 'On the same Wi-Fi, send a script invite. In different locations, share your Mac through Tailscale first, then send the script invite. <a href="#cowriting-tailscale">Watch the 48-second setup</a> or <a href="../guides/cold-open/co-writing.html#in-another-city-tailscale">read the steps</a>.'),
+            ("Co-writing", 'On the same Wi-Fi, send a script invite. In different locations, share your Mac through Tailscale first, then send the script invite. <a href="../guides/cold-open/co-writing.html#in-another-city-tailscale">Read the steps</a>.'),
             ("iPhone companion", 'Read the live script on your phone and send notes back to your Mac. The <a href="../guides/cold-open/phone.html">pairing guide</a> covers home Wi-Fi and working away from home.'),
             ("Reports and breakdown", "Tag cast, props and wardrobe in the script. Send the draft to Backlot, export a breakdown for Movie Magic Scheduling or save reports as PDFs and spreadsheets."),
             ("Dictation", "Download the speech engine once to dictate offline. Select a passage and choose Format Draft to turn a transcript into scene headings, action and dialogue."),
@@ -63,7 +66,7 @@ APPS = {
         ],
         "install_note": "Open the disk image and drag Cold Open to Applications. Requires an Apple silicon Mac with macOS 14 or later. The dictation engine downloads separately the first time you use it.",
         "brew": "cold-open",
-        "brew_note": "Homebrew asks you to trust a third-party tap once, which is the second line, and links the <code>cold-open</code> export CLI onto your PATH. Update later with <code>brew upgrade --cask cold-open</code>.",
+        "brew_note": "The second line tells Homebrew to trust this tap, which it asks for once. The install also adds a <code>cold-open</code> command for exporting from Terminal. Update later with <code>brew upgrade --cask cold-open</code>.",
         "guide": ("guides/cold-open/index.html", "downloads/ColdOpen-user-guide.zip"),
         "repo": "https://github.com/MIM18-code/cold-open",
         "faq": [
@@ -75,7 +78,6 @@ APPS = {
     },
     "writers-block": {
         "name": "Writers Block",
-        "color": "teal", "tape": "var(--teal)",
         "icon": "assets/writers-block-512.png",
         "macos": "macOS 14 Sonoma or later", "license": "MIT",
         "category": "DesignApplication",
@@ -86,14 +88,14 @@ APPS = {
         "summary": "Click an empty paragraph in Final Draft, press Command-Option-D and talk through the scene. Writers Block types it up as real Final Draft paragraphs, with the heading, action, character names and dialogue each in its own element. It all runs on your Mac.",
         "shot_alt": "Writers Block: the dictated words on the left and the same scene formatted as a screenplay page on the right.",
         "lede": "Writers Block is for screenwriters who would rather talk a scene through than type it. Click an empty paragraph in Final Draft, press Command-Option-D and say where you are, what happens and who says what. Press it again and the formatted scene opens for you to check, then goes in at your cursor as Final Draft paragraphs. Speech recognition and formatting both run on your Mac.",
-        "note": "The formatting model gets most takes right, not every one. Read what it pasted the way you'd read any dictated draft. Every recording and transcript is saved, so a take that goes wrong can be fixed or run again.",
+        "note": "The formatting model gets most takes right, but not all of them. Read what it pasted the way you'd read any dictated draft. Every recording and transcript is saved, so a take that goes wrong can be fixed or run again.",
         "features": [
-            ("Real Final Draft elements", "Scene headings, action, character cues, parentheticals and dialogue arrive as Final Draft's own paragraph types, not as typed text you have to reformat. Turn on automatic insertion in Settings to skip the check and paste straight at your cursor."),
-            ("Your words, kept", "The model decides which of your sentences is action and which is dialogue. It isn't asked to rewrite them. When a take drops or changes words, Writers Block tells you which words to check."),
-            ("Corrections as you talk", "“Scratch that”, “no wait” and corrections partway through a sentence are handled. Say “interior of Maya's bedroom” and you get INT. MAYA'S BEDROOM, with no time of day made up."),
+            ("Real Final Draft elements", "Scene headings, action, character cues, parentheticals and dialogue go in as Final Draft's own paragraph types, so you don't have to reformat typed text. Turn on automatic insertion in Settings to skip the check and paste straight at your cursor."),
+            ("It keeps your words", "The model decides which of your sentences is action and which is dialogue. It isn't asked to rewrite them. When a take drops or changes words, Writers Block tells you which words to check."),
+            ("Corrections as you talk", "Writers Block handles “scratch that”, “no wait” and corrections partway through a sentence. Say “interior of Maya's bedroom” and you get INT. MAYA'S BEDROOM. It doesn't make up a time of day."),
             ("Record, open or paste", "Dictate from Final Draft, or use the Writers Block workspace to record a take, open an audio file, or paste text from another dictation app."),
             ("Any writing app", "From the workspace you can copy the scene, send it to any open writing app, or export Fountain, FDX or plain text."),
-            ("Where it runs", "Parakeet transcribes your recording and a writing model running in Ollama formats it, both on your Mac. On first launch, Writers Block walks you through installing Ollama and downloading the two models, about 6 GB in all."),
+            ("Where it runs", "One model transcribes your recording and another, running in Ollama, formats it, both on your Mac. On first launch, Writers Block helps you install Ollama and download the two models, about 6 GB in all."),
         ],
         "clips": [
             ("format", "Formatting a pasted transcript with the local model"),
@@ -107,7 +109,6 @@ APPS = {
     },
     "backlot": {
         "name": "Backlot",
-        "color": "blue", "tape": "var(--blue)",
         "icon": "assets/backlot-mark.svg",
         "macos": "macOS 13 Ventura or later", "license": "GPL-3.0",
         "category": "BusinessApplication",
@@ -115,9 +116,9 @@ APPS = {
         "description": "Backlot is a free, open-source production office for Mac: breakdowns, stripboards, budgets, cost tracking, day out of days, call sheets and daily reports.",
         "what": "Free film budgeting, breakdown and scheduling for Mac",
         "tagline": "Budgets, breakdowns, schedules and call sheets for a film shoot.",
-        "summary": "Import a Final Draft, Fountain or Cold Open script, tag the breakdown and schedule it on a stripboard. Backlot also keeps the budget and what you've spent, the day out of days, call sheets and daily reports, and prints them as standard production forms.",
+        "summary": "Import a Final Draft, Fountain or Cold Open script, tag the breakdown and schedule it on a stripboard. Backlot also handles the budget and costs, the day out of days, call sheets and daily reports, and prints them as standard production forms.",
         "shot_alt": "Backlot's stripboard: colored scene strips for interior and exterior scenes, split by black end-of-day bars across three shoot days.",
-        "lede": "Backlot is a free, open-source production office for Mac, for the producer, AD or UPM running an independent shoot. Import the script, tag the breakdown and schedule it on a stripboard. The same project holds the budget and what you've spent against it, the day out of days, call sheets and daily reports, and prints them all as PDFs. Each project is a folder on your Mac, with undo history and automatic backups.",
+        "lede": "Backlot is free, open-source production software for Mac, made for the producer, AD or UPM running an independent shoot. Import the script, tag the breakdown and schedule it on a stripboard. The same project holds the budget and costs, the day out of days, call sheets and daily reports, and prints them all as PDFs. Each project is a folder on your Mac, with undo history and automatic backups.",
         "features": [
             ("Script breakdown", "Import a Final Draft or Fountain script, or send one over from Cold Open. Tag cast, props, vehicles, stunts and the other standard categories. When a revised draft comes in, Backlot shows what changed before it touches anything and marks changed scenes in revision colors."),
             ("Stripboard and calendar", "Drag scenes into shoot days on a board colored the way paper stripboards are. Sort board drafts an order by location, set and time of day for you to review. Backlot flags days over your page target, and the calendar gives each day its date."),
@@ -126,7 +127,7 @@ APPS = {
             ("Call sheets and day reports", "Draft a call sheet from the day's strips, issue it as a locked PDF, and send it by email, text or a phone page. Recipients confirm, and you can remind anyone who hasn't. After wrap, day reports log pages shot, times, incidents and photos."),
             ("Reports", "Budget topsheet and detail, cost report, one-line and shooting schedules, DOOD, cast, crew and location lists, shot list, weekly cash flow and more, all as PDFs. Export production book writes every report into one dated folder."),
             ("Sending a project", "Send a copy packs the whole project into one .backlot file for Mail, Messages or AirDrop. When it comes back, Backlot saves your copy first, then offers to replace it."),
-            ("AI, if you turn it on", 'Suggested breakdown elements and scene synopses. They run on a local Ollama model, your own Anthropic, OpenAI or Google key, or your ChatGPT plan. Importing, scheduling, budgeting and PDFs work without AI. Sign in with ChatGPT and Backlot\'s assists use your ChatGPT plan. Backlot itself is free. <a href="https://help.openai.com/en/articles/20001542">Learn more</a>'),
+            ("AI, if you turn it on", 'Backlot can suggest breakdown elements and write scene synopses for you. It uses a local Ollama model, your own Anthropic, OpenAI or Google key, or your ChatGPT plan. Importing, scheduling, budgeting and PDFs work without AI. Sign in with ChatGPT and Backlot\'s assists use your ChatGPT plan. Backlot itself is free. <a href="https://help.openai.com/en/articles/20001542">Learn more</a>'),
         ],
         "clips": [
             ("import", "Importing a tagged script"),
@@ -140,12 +141,12 @@ APPS = {
             ("dood", "Day out of days for cast and elements."),
         ],
         "extras": ("Two things need setting up first.", [
-            "Gorilla workbook and Movie Magic budget and schedule XML export need an integration you configure yourself. Until then those formats are turned off. PDF and CSV export work without it.",
+            "Gorilla workbooks and Movie Magic budget and schedule XML need an integration you set up yourself. Until then those exports stay off. PDF and CSV export work without it.",
             "Email goes through your own Resend account or Google Workspace.",
         ]),
         "install_note": "Open the disk image and drag Backlot to Applications. Needs an Apple Silicon Mac with macOS 13 Ventura or later. Script import and PDF output are built in, so there is nothing else to install. Backlot doesn't update itself: install a newer version the same way, or with Homebrew.",
         "brew": "backlot",
-        "brew_note": "Homebrew asks you to trust a third-party tap once, which is the second line. Update later with <code>brew upgrade --cask backlot</code>.",
+        "brew_note": "The second line tells Homebrew to trust this tap, which it asks for once. Update later with <code>brew upgrade --cask backlot</code>.",
         "guide": ("guides/backlot/index.html", "downloads/Backlot-user-guide.zip"),
         "faq": [
             ("Is Backlot free?", "Yes. It is free and open source under GPL-3.0, and it needs no account."),
@@ -155,7 +156,6 @@ APPS = {
     },
     "dumptruck": {
         "name": "Dumptruck",
-        "color": "yellow", "tape": "var(--yellow)",
         "icon": "assets/dumptruck-512.png",
         "macos": "macOS 14 Sonoma or later", "license": "Apache-2.0",
         "category": "MultimediaApplication",
@@ -175,7 +175,7 @@ APPS = {
             ("Folders and clips", "Choose a folder or drag in individual clips. A verified folder reads FOLDER VERIFIED · KEEP CARD. To copy the whole card, open the source menu and choose Use All of followed by the card name."),
             ("Presets and folders", "Save your destination drives and transfer settings as a preset for the next shoot day. A folder template such as {Project}/Raws lays out every drive the same way."),
             ("Reports and history", "Search Job History, export a CSV or build a wrap report for the day. View checksums opens the saved list without reading the footage again."),
-            ("Check a drive later", "Use Verify Old Copies before handing a drive to post. It reads the files again and flags missing or changed copies. Keep the folder idle while the check runs."),
+            ("Check a drive later", "Use Verify Old Copies before handing a drive to post. It reads the files again and flags missing or changed copies. Leave the folder alone while it runs."),
             ("Camera formats", "The optional camera helpers read R3D, BRAW and ARRIRAW metadata. The bundled ARRIRAW helper can render ALEXA Mini previews using the camera’s Rec.709 look. You can copy and verify files without enabling the helpers."),
         ],
         "clips": [
@@ -184,7 +184,7 @@ APPS = {
         ],
         "install_note": "Open the disk image and drag Dumptruck to Applications. If you have 0.6.8 or earlier, finish your transfers and quit the old version before replacing it. Requires an Apple Silicon Mac with macOS 14 Sonoma or later.",
         "brew": "dumptruck",
-        "brew_note": "Same notarized build as the download. Update later with <code>brew upgrade --cask dumptruck</code>.",
+        "brew_note": "The same notarized app as the download. Update later with <code>brew upgrade --cask dumptruck</code>.",
         "clone": "https://github.com/MIM18-code/dumptruck.git",
         "repo": "https://github.com/MIM18-code/dumptruck",
         "faq": [
@@ -192,12 +192,11 @@ APPS = {
             ("How does it check a copy?", "With the Standard preset, Dumptruck hashes each new file as it reads the card. It reads each new copy back from the destination and compares the checksums. A second read of the source is optional."),
             ("When does a card show SAFE TO CLEAR?", "The job must cover the whole card, have at least two independent verified backups and pass all required checks. Two folders or partitions on one disk count as one drive. If you added footage after an earlier offload, recheck the earlier copies too."),
             ("What does it write besides the copies?", "Dumptruck saves a JSON receipt and writes checksum manifests in Full mode. You can add an HTML report with thumbnails and metadata. PDF reports require Chrome or Chromium."),
-            ("Does it send anything over the internet?", "You can turn off the daily GitHub update check in Settings. The request includes the app version and no job details. Optional webhooks send the job label, results and counts to an address you choose. They are off by default."),
+            ("Does it send anything over the internet?", "The daily GitHub update check includes the app version and no job details, and you can turn it off in Settings. Webhooks are optional and off by default. They send the job label, results and counts to an address you choose."),
         ],
     },
     "lacquer": {
         "name": "Lacquer",
-        "color": "red", "tape": "var(--red)",
         "icon": "assets/lacquer-512.png",
         "macos": "macOS 13 Ventura or later", "license": "GPL-3.0",
         "category": "MultimediaApplication",
@@ -208,15 +207,15 @@ APPS = {
         "summary": "Lacquer takes the ProRes, DNxHR, H.264 or HEVC master you exported and makes a Blu-ray from it, with an on-screen menu, chapters and subtitles if you want them. It writes a BDMV folder to burn, a disc image for a duplicator, or an M2TS for Toast.",
         "shot_alt": "Lacquer's window: disc, video, audio and chapter settings on the left, and a queue of films on the right with one encoding and one waiting for a fix.",
         "lede": "Lacquer is for filmmakers who need a Blu-ray of the finished film for a festival, a buyer or a duplicator. Give it the ProRes, DNxHR, H.264 or HEVC master you exported and it makes the disc, with an on-screen menu if you want one. It writes a BDMV folder to burn, a disc image you can upload to a duplicator, or an M2TS for Toast. It sets the bitrate to fill the disc and warns you before it starts if anything is off.",
-        "note": "Menus are checked with libbluray, the library VLC uses to play Blu-ray menus, but players differ. Burn one disc and try it on your own player before sending a run to a duplicator.",
+        "note": "Menus are checked with the library VLC uses to play Blu-ray menus, but players differ. Burn one disc and try it on your own player before sending a run to a duplicator.",
         "features": [
-            ("Menus", "Pick a frame from the film or your poster, choose one of three styles, and name your scenes. The preview shows the menu as a TV will draw it, and you can drive it with the arrow keys. On the disc, Play, scene buttons, subtitles on and off, and Top Menu all work from the remote."),
-            ("Frame rates", "Blu-ray has no 1080p at 25 or 29.97, so Lacquer carries those masters as 1080i without dropping a frame, and tells you when a format you picked would."),
+            ("Menus", "Pick a frame from the film or your poster, choose one of three styles, and name your scenes. The preview shows how the menu will look on a TV, and you can work it with the arrow keys. On the disc, Play, scene buttons, subtitles on and off, and Top Menu all work from the remote."),
+            ("Frame rates", "Blu-ray has no 1080p at 25 or 29.97, so Lacquer carries those masters as 1080i without dropping a frame. If a format you pick would drop frames, it tells you."),
             ("Audio", "A 5.1 track is used as is. Six separate mono tracks from Resolve or Premiere are combined into 5.1, in either common channel order. Audio is AC-3, which every Blu-ray player decodes."),
-            ("Disc size", "Pick BD-25 or BD-50 and Lacquer sets the video bitrate from the running time. A film that can't fit is caught before encoding, not after."),
+            ("Disc size", "Pick BD-25 or BD-50 and Lacquer sets the video bitrate from the running time. If the film won't fit, it says so before it starts encoding."),
             ("Subtitles and chapters", "Add an .srt and viewers can turn the subtitles on and off. Chapter stops go every 5 or 10 minutes or wherever you list them, and each one lands on its exact frame."),
             ("HDR and older footage", "HDR masters are tonemapped to standard Rec.709, SD footage gets its color converted, and interlaced sources are deinterlaced before scaling."),
-            ("Queue and job log", "Queue several films and leave them running: the Mac stays awake, you get a notification when they're done, and the queue is still there if you quit and come back. Stop asks before it deletes a half-made disc. Each job writes a log next to its output with every command it ran, so a problem disc can be traced. A headless mode runs the same encodes from Terminal."),
+            ("Queue and job log", "Queue several films and leave them running. The Mac stays awake, you get a notification when they're done, and the queue is still there if you quit and come back. Stop asks before it deletes a half-made disc. Each job writes a log next to its output with every command it ran, so you can trace a problem disc. You can also run the same encodes from Terminal."),
         ],
         "clips": [
             ("disc", "Adding a menu and starting the encode"),
@@ -242,7 +241,7 @@ def head(*, title, description, path, root, image, extra_ld=None):
     ld = [{
         "@context": "https://schema.org", "@type": "Organization",
         "name": "MindInMotion", "url": SITE + "/",
-        "logo": SITE + "/assets/dumptruck-512.png",
+        "logo": SITE + "/assets/mindinmotion-logo.png",
     }]
     if extra_ld:
         ld.append(extra_ld)
@@ -263,8 +262,9 @@ def head(*, title, description, path, root, image, extra_ld=None):
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}/{image}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='3' width='28' height='6' fill='%234CC97A'/%3E%3Crect x='2' y='10' width='28' height='6' fill='%236FA0FF'/%3E%3Crect x='2' y='17' width='28' height='6' fill='%23F7BF34'/%3E%3Crect x='2' y='24' width='28' height='6' fill='%23F4705C'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="{root}assets/site.css">
+<link rel="icon" type="image/png" href="{root}assets/mindinmotion-logo.png">
+<link rel="preload" href="{root}assets/fonts/libre-franklin-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{root}assets/site.css?v={CSS_VERSION}">
 {blocks}
 </head>
 """
@@ -276,8 +276,10 @@ def masthead(root, current=None):
         for slug in ORDER)
     home = "./" if root == "" else root
     return f"""<header class="masthead">
-  <a class="wordmark" href="{home}">MindInMotion Software</a>
-  <nav aria-label="Apps">{links}</nav>
+  <div class="wrap">
+    <a class="wordmark" href="{home}"><img src="{root}assets/mindinmotion-logo.png" alt="" width="30" height="30">MindInMotion Software</a>
+    <nav aria-label="Apps">{links}</nav>
+  </div>
 </header>"""
 
 
@@ -287,7 +289,7 @@ def shot(slug, root, *, lazy, wide=False, link=None):
     pic = app.get("shot", slug)
     w, h = Image.open(ROOT / f"assets/shots/{pic}-1600.webp").size
     loading = ' loading="lazy" decoding="async"' if lazy else ' fetchpriority="high"'
-    sizes = "(max-width: 1100px) 94vw, 1044px" if wide else "(max-width: 900px) 94vw, 620px"
+    sizes = "(max-width: 1280px) 94vw, 1200px" if wide else "(max-width: 1000px) 94vw, 784px"
     img = (f'<img src="{root}assets/shots/{pic}-1600.webp" '
            f'srcset="{root}assets/shots/{pic}-800.webp 800w, {root}assets/shots/{pic}-1600.webp {w}w" '
            f'sizes="{sizes}" width="{w}" height="{h}" alt="{esc(app["shot_alt"])}"{loading}>')
@@ -301,9 +303,11 @@ def footer(root):
     return f"""<footer>
   <div class="wrap">
     <div>
-      <p>Copyright MindInMotion LLC. Cold Open, Backlot and Lacquer are GPL-3.0, Dumptruck is Apache-2.0 and Writers Block is MIT. No warranty. Third-party components keep their own licenses, listed in each release.</p>
+      <p class="foot-h"><img src="{root}assets/mindinmotion-logo.png" alt="" width="24" height="24">MindInMotion</p>
+      <p>MindInMotion is a film and video production company in Baltimore. See our work at <a href="https://mindinmotion.tv/">mindinmotion.tv</a>.</p>
+      <p class="fine">Copyright MindInMotion LLC. Cold Open, Backlot and Lacquer are open source under GPL-3.0, and Dumptruck under Apache-2.0. Writers Block is free to use under the MIT license; its source code is not published. No warranty. Third-party components keep their own licenses, listed in each release.</p>
     </div>
-    <nav aria-label="All apps">{links}<a href="https://github.com/MIM18-code">GitHub</a></nav>
+    <nav aria-label="All apps"><p class="foot-h">Apps</p>{links}<a href="https://github.com/MIM18-code">GitHub</a></nav>
   </div>
 </footer>
 <script src="{root}assets/site.js" defer></script>
@@ -325,20 +329,20 @@ def build_index():
         path="/", root="", image="assets/og/index.png",
         extra_ld={"@context": "https://schema.org", "@type": "WebSite",
                   "name": "MindInMotion Software", "url": SITE + "/"})]
-    parts.append('<body>\n<div class="wrap">\n' + masthead("") + """
+    parts.append('<body>\n' + masthead("") + """
+<main class="wrap">
 <section class="intro">
-  <h1>Free Mac apps for making a film</h1>
-  <p>MindInMotion, an independent film company, makes five free apps for Apple Silicon Macs. Write the screenplay or dictate it into Final Draft, break it down, budget and schedule the shoot, back up the camera cards, and put the finished film on a Blu-ray. Four of the five are open source.</p>
+  <h1>Free Mac apps for filmmakers</h1>
+  <p>Made by <a href="https://mindinmotion.tv/">MindInMotion</a>, a film and video production company in Baltimore. Four of the five are open source, and all of them need an Apple Silicon Mac.</p>
 </section>
-<main>
 """)
     first = True
     for slug in ORDER:
         app, rel = APPS[slug], RELEASES[slug]
-        parts.append(f"""<section class="app" id="{slug}" aria-labelledby="{slug}-title" style="--tape: {app["tape"]}">
+        parts.append(f"""<section class="app" id="{slug}" aria-labelledby="{slug}-title">
   <div class="app-text">
     <div class="app-head">
-      <img src="{app["icon"]}" alt="" width="56" height="56">
+      <img src="{app["icon"]}" alt="" width="52" height="52">
       <h2 id="{slug}-title"><a href="{slug}/">{esc(app["name"])}</a></h2>
     </div>
     <p class="tagline">{esc(app["tagline"])}</p>
@@ -347,13 +351,13 @@ def build_index():
       {download_button(slug)}
       <a class="more" href="{slug}/">More about {esc(app["name"])}</a>
     </div>
-    <p class="fineprint">Version <span data-app="{slug}" data-field="version">{rel["version"]}</span>. {esc(app["macos"])}, Apple Silicon. {app["license"]}.</p>
+    <p class="fineprint">Version <span data-app="{slug}" data-field="version">{rel["version"]}</span>. {esc(app["macos"])}. {app["license"]}.</p>
   </div>
   {shot(slug, "", lazy=not first, link=f"{slug}/")}
 </section>
 """)
         first = False
-    parts.append("</main>\n</div>\n" + footer(""))
+    parts.append("</main>\n" + footer(""))
     (ROOT / "index.html").write_text("".join(parts))
 
 
@@ -383,7 +387,7 @@ def clips_section(slug, root):
     if "guide" in app:
         guide = app["guide"][0].rsplit("/", 1)[0] + "/videos/index.html"
         hint = f'\n      <p class="hint"><a href="{root}{guide}">Full-length versions are in the user guide.</a></p>'
-    return f"""<section aria-labelledby="clips-title">
+    return f"""<section{" class=\"media\"" if len(figures) > 1 else ""} aria-labelledby="clips-title">
       <h2 id="clips-title">See it work</h2>{hint}
       <div class="clips{" one" if len(figures) == 1 else ""}">
         {chr(10).join("        " + f for f in figures).strip()}
@@ -405,7 +409,7 @@ def gallery_section(slug, root):
             f'alt="{esc(app["name"])} screenshot" loading="lazy" decoding="async"></a>'
             f"<figcaption>{esc(caption)}</figcaption></figure>")
     title = "More screenshots" if len(figures) > 1 else "Another screenshot"
-    return f"""<section aria-labelledby="gallery-title">
+    return f"""<section{" class=\"media\"" if len(figures) > 1 else ""} aria-labelledby="gallery-title">
       <h2 id="gallery-title">{title}</h2>
       <div class="gallery{" one" if len(figures) == 1 else ""}">
         {chr(10).join("        " + f for f in figures).strip()}
@@ -418,6 +422,7 @@ def install_section(slug, root):
     app, rel = APPS[slug], RELEASES[slug]
     out = [f"""<section id="install" aria-labelledby="install-title">
       <h2 id="install-title">Install</h2>
+      <div>
       <p>{esc(app["install_note"])}</p>
       <p class="actions">{download_button(slug)}</p>
 """]
@@ -471,6 +476,7 @@ brew install --cask {tap}</pre>
         </ul>
         <p class="hash" data-app="{slug}" data-field="sha" data-file="{rel["dmg_file"]}">DMG SHA-256: {rel["sha256"]}</p>
       </details>
+      </div>
     </section>
 """)
     return "".join(out)
@@ -497,29 +503,36 @@ def build_app(slug):
     note = f'<p class="note">{esc(app["note"])}</p>\n    ' if "note" in app else ""
     size_note = f' {esc(app["size_note"])}' if "size_note" in app else ""
     guide_link = f'<a class="more" href="{root}{app["guide"][0]}">User guide</a>' if "guide" in app else ""
+    if "setup_link" in app:
+        target, label = app["setup_link"]
+        guide_link += f'\n        <a class="more" href="#{esc(target)}">{esc(label)}</a>'
     extras = ""
     if "extras" in app:
         intro, items = app["extras"]
         extras = ('<section aria-labelledby="extras-title">\n      <h2 id="extras-title">Optional extras</h2>\n'
-                  f"      <p>{esc(intro)}</p>\n      <ul>" + "".join(f"<li>{esc(i)}</li>" for i in items) + "</ul>\n    </section>\n    ")
+                  f"      <div>\n      <p>{esc(intro)}</p>\n      <ul>" + "".join(f"<li>{esc(i)}</li>" for i in items) + "</ul>\n      </div>\n    </section>\n    ")
     faq = "".join(f"      <h3>{esc(q)}</h3>\n      <p>{esc(a)}</p>\n" for q, a in app["faq"])
     others = "".join(
-        f'<li style="--tape: {APPS[o]["tape"]}"><a href="{root}{o}/"><b>{esc(APPS[o]["name"])}</b><span>{esc(APPS[o]["tagline"])}</span></a></li>'
+        f'<li><a href="{root}{o}/"><img src="{root}{APPS[o]["icon"]}" alt="" width="44" height="44" loading="lazy"><b>{esc(APPS[o]["name"])}</b><span>{esc(APPS[o]["tagline"])}</span></a></li>'
         for o in ORDER if o != slug)
     page = head(title=app["title"], description=app["description"], path=f"/{slug}/", root=root,
                 image=f"assets/og/{slug}.png", extra_ld=ld)
-    page += f"""<body style="--tape: {app["tape"]}">
+    page += f"""<body>
+{masthead(root, slug)}
 <div class="wrap">
-  {masthead(root, slug)}
   <header class="app-top">
-    <img class="app-icon" src="{root}{app["icon"]}" alt="" width="72" height="72">
-    <h1><span class="name">{esc(app["name"])}</span> <span class="what">{esc(app["what"])}</span></h1>
-    <p class="lede">{esc(app["lede"])}</p>
-    <div class="actions">
-      {download_button(slug)}
-      {guide_link}
+    <div>
+      <img class="app-icon" src="{root}{app["icon"]}" alt="" width="72" height="72">
+      <h1><span class="name">{esc(app["name"])}</span> <span class="what">{esc(app["what"])}</span></h1>
     </div>
-    <p class="fineprint">Version <span data-app="{slug}" data-field="version">{rel["version"]}</span>. {esc(app["macos"])}, Apple Silicon. Free, {app["license"]}.{size_note} <a href="#install">Other ways to install</a></p>
+    <div>
+      <p class="lede">{esc(app["lede"])}</p>
+      <div class="actions">
+        {download_button(slug)}
+        {guide_link}
+      </div>
+      <p class="fineprint">Version <span data-app="{slug}" data-field="version">{rel["version"]}</span>. {esc(app["macos"])}, Apple Silicon. Free, {app["license"]}.{size_note} <a href="#install">Other ways to install</a></p>
+    </div>
   </header>
   {shot(slug, root, lazy=False, wide=True)}
   <main class="page">
@@ -530,7 +543,9 @@ def build_app(slug):
     </section>
     {clips_section(slug, root)}{gallery_section(slug, root)}{extras}<section class="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Questions</h2>
-{faq}    </section>
+      <div>
+{faq}      </div>
+    </section>
     {install_section(slug, root)}  </main>
   <nav class="others" aria-label="The other apps">
     <h2>The other apps</h2>
@@ -555,7 +570,7 @@ def build_meta():
                 description="That page isn't here. The five MindInMotion apps are listed on the home page.",
                 path="/404.html", root="/", image="assets/og/index.png")
     page = page.replace("<title>", '<meta name="robots" content="noindex">\n<title>', 1)
-    page += ('<body>\n<div class="wrap">\n' + masthead("/") + """
+    page += ('<body>\n' + masthead("/") + '<div class="wrap">' + """
 <section class="intro">
   <h1>That page isn't here</h1>
   <p>It may have moved when each app got a page of its own. <a href="/">The five apps are listed on the home page.</a></p>
@@ -567,38 +582,39 @@ def build_meta():
 
 
 def build_og():
-    """Share images: the app's strip color, its name, and its screenshot."""
+    """Share images: the name, one line about it, and the app's window, on black like the site."""
     from PIL import Image, ImageDraw, ImageFont
-    colors = {"green": "#4CC97A", "teal": "#2CC0B2", "blue": "#6FA0FF", "yellow": "#F7BF34", "red": "#F4705C"}
-    bold = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
-    regular = "/System/Library/Fonts/Supplemental/Arial.ttf"
+    ink, soft, line = "#ffffff", "#c8c8c8", "#3a3a3a"
+
+    def face(size, weight):
+        font = ImageFont.truetype(str(ROOT / "assets/fonts/libre-franklin-latin.woff2"), size)
+        font.set_variation_by_axes([weight])
+        return font
+
+    def window(slug, width):
+        shot = APPS[slug].get("shot", slug)
+        s = Image.open(ROOT / f"assets/shots/{shot}-1600.webp").convert("RGB")
+        s = s.resize((width, round(s.height * width / s.width)), Image.LANCZOS)
+        frame = Image.new("RGB", (s.width + 2, s.height + 2), line)
+        frame.paste(s, (1, 1))
+        return frame
+
     out = ROOT / "assets/og"
     out.mkdir(exist_ok=True)
     for slug in ORDER:
         app = APPS[slug]
-        im = Image.new("RGB", (1200, 630), colors[app["color"]])
+        im = Image.new("RGB", (1200, 630), "black")
         d = ImageDraw.Draw(im)
-        d.text((60, 54), app["name"], font=ImageFont.truetype(bold, 86), fill="black")
-        d.text((62, 160), app["what"], font=ImageFont.truetype(regular, 32), fill="black")
-        s = Image.open(ROOT / f"assets/shots/{app.get('shot', slug)}-1600.webp").convert("RGB")
-        s = s.resize((1080, round(s.height * 1080 / s.width)), Image.LANCZOS)
-        frame = Image.new("RGB", (s.width + 6, s.height + 6), "black")
-        frame.paste(s, (3, 3))
-        im.paste(frame, (60, 236))
+        d.text((60, 44), app["name"], font=face(80, 700), fill=ink)
+        d.text((62, 150), app["what"], font=face(34, 430), fill=soft)
+        im.paste(window(slug, 1080), (60, 226))
         im.save(out / f"{slug}.png", optimize=True)
     im = Image.new("RGB", (1200, 630), "black")
     d = ImageDraw.Draw(im)
-    band = 630 // 6
-    d.text((60, 22), "Free Mac apps for making a film", font=ImageFont.truetype(bold, 62), fill="white")
-    for i, slug in enumerate(ORDER):
-        app = APPS[slug]
-        top = band * (i + 1)
-        d.rectangle([0, top, 1200, top + band], fill=colors[app["color"]])
-        d.text((60, top + 22), app["name"], font=ImageFont.truetype(bold, 54), fill="black")
-        size = 26  # shrink a long tagline until it fits beside the name
-        while d.textlength(app["tagline"], font=ImageFont.truetype(regular, size)) > 650 and size > 16:
-            size -= 1
-        d.text((490, top + 52), app["tagline"], font=ImageFont.truetype(regular, size), fill="black", anchor="lm")
+    d.text((60, 44), "Free Mac apps for filmmakers", font=face(72, 700), fill=ink)
+    d.text((62, 144), ", ".join(APPS[s]["name"] for s in ORDER), font=face(32, 430), fill=soft)
+    im.paste(window("backlot", 800), (460, 290))
+    im.paste(window("cold-open", 800), (60, 226))
     im.save(out / "index.png", optimize=True)
 
 

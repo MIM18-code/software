@@ -2,7 +2,7 @@
 
 ![A sample production budget](images/budget.png)
 
-The Budget view (`⌘4`) plans spending. The Costs view (`⌘5`) records what actually went out. Both live in this guide page.
+The Budget view (`⌘4`) plans spending. The Costs view (`⌘5`) records what actually went out.
 
 ## Build the budget
 
@@ -16,7 +16,7 @@ Keyboard basics in the budget grid: `⌘Enter` adds a line below the current lin
 
 ## Alternatives
 
-An alternative is a full second plan. Making one copies lines and rates, never money spent: every alternative shows the same actuals, so switching alternatives changes the plan and can never change what was spent. Compare a five-day and a six-day shoot by flipping between alternatives. The active alternative is marked; Budget administration and alternatives shows the list and switches it.
+An alternative is a full second plan. Making one copies lines and rates, never money spent. Every alternative shows the same actuals, so switching changes only the plan. Flip between alternatives to compare a five-day and a six-day shoot. The active alternative is marked; Budget administration and alternatives shows the list and switches it.
 
 If a project saved in an older version had separate actuals per alternative, Backlot keeps the active budget's actual when the alternatives disagreed, and the line's notes record what the others had.
 
@@ -32,7 +32,7 @@ Each line, account and section reports four figures: committed, spent, forecast 
 ## Purchase orders, invoices, petty cash
 
 1. Raise a purchase order (New PO) to reserve a number before committing. It starts as a draft. Approve it, then Receive it when the goods or service arrive. An approved or received PO counts as committed.
-2. When the vendor's bill for that PO arrives, either choose Pay on the PO, which moves the amount from committed to spent, or enter the bill with New invoice and choose the PO under Bills PO. A linked invoice counts as spent and takes its amount off the PO's commitment, so the charge counts once. An invoice with no PO chosen counts beside the PO, so the charge would count twice.
+2. When the vendor's bill for that PO arrives, either choose Pay on the PO, which moves the amount from committed to spent, or enter the bill with New invoice and choose the PO under Bills PO. A linked invoice counts as spent and takes its amount off the PO's commitment, so the charge counts once. An invoice with no PO chosen is added on top of the PO, so the charge counts twice.
 3. For a charge that had no PO, use New invoice and leave Bills PO at No PO. Backlot adds an invoice as received, which counts as spent at once; choose Pay when you pay it.
 4. Void a PO, invoice or credit to keep it in the journal and remove its effect on the totals.
 5. For petty cash, issue an envelope to a contact and reconcile it later.

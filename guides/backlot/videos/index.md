@@ -9,8 +9,8 @@ These walkthroughs use fictional Night Ferry material from the running app, in l
 | [Build a shooting schedule](../stripboard.md) | [MP4](building-a-schedule.mp4) | [SRT](building-a-schedule.srt) | [Audio](building-a-schedule.narration-draft.m4a), [text](building-a-schedule.narration-draft.txt) |
 | [Draft and preview a call sheet](../call-sheets.md) | [MP4](call-sheets.mp4) | [SRT](call-sheets.srt) | [Audio](call-sheets.narration-draft.m4a), [text](call-sheets.narration-draft.txt) |
 
-The beta 8 first-launch walkthrough starts with empty app data and no configured script or budget engines. It creates a project, imports a screenplay with the included reader and explains that AI is optional. The native folder and file choices were supplied by the recording harness. The other production examples use a preconfigured fictional demonstration project.
+The beta 8 first-launch walkthrough starts from a fresh install with no optional tools set up. It creates a project, imports a screenplay with the built-in reader and explains that AI is optional. The folder and file dialogs were filled in automatically. The other videos use a fictional sample project.
 
-The import example uses a scripted native file choice and confirms a real tagged-FDX import. It shows absent-scene choices during reconciliation; review those choices before confirming your own import. The call-sheet example covers drafting and preview. It sends nothing to recipients.
+The import video fills in the file dialog automatically and runs a real tagged-FDX import. It shows the choices for scenes missing from the new draft; review those before confirming your own import. The call-sheet video covers drafting and preview. It sends nothing to recipients.
 
 Captured on November 2, 2026; the first-launch walkthrough was refreshed for beta 8. The downloadable [Fountain](../sample/Night-Ferry.fountain) and [tagged FDX](../sample/Night-Ferry-tagged.fdx) samples contain six scenes. Backlot screenshots use a separate demonstration project with additional fictional scenes.
