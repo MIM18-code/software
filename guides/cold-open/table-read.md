@@ -19,7 +19,7 @@ Quick Read also needs a download. It is not an already-installed fallback. Neura
 
 Choose Set up voice packs… or Manage voice packs… to install a pack. You can cancel, resume and verify its download. If a pack is installed but not loaded, choose Load voice engine. Play becomes available when the engine is ready. Nothing downloads without your request.
 
-The generated-speech cache can be cleared in Settings > Local features; clearing it never removes the model weights.
+You can clear the generated-speech cache in Settings > Local features. That never removes downloaded voice packs.
 
 ## Run a read
 

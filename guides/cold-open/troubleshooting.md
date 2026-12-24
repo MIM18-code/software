@@ -1,11 +1,11 @@
 # Troubleshooting
 
-Cold Open leaves state readable on purpose: errors stay in a place you can open and act on, not in a toast that vanishes.
+Errors stay where you can open and act on them after the popup closes.
 
-## First addresses
+## Where to look first
 
-1. Tools > Operation Error History…: lists up to 50 errors from this session so you can read them after a toast closes (use the panel or status bar for feature-specific retry buttons).
-2. The status bar and the panels' own headers carry per-feature state (model, sync, phone) with their retry paths.
+1. Tools > Operation Error History…: lists up to 50 errors from this session so you can read them after a popup closes (use the panel or status bar for each feature's retry buttons).
+2. The status bar and panel headers show each feature's status (model, sync, phone) and how to retry.
 3. Tools > Command Palette… lists any command with the reason it is currently unavailable.
 
 ## The AI provider is not ready
@@ -39,7 +39,7 @@ Format Draft for pasted text needs no microphone, only a ready formatter (your s
 1. Cold Open > Settings… > Local features: Refresh voice packs.
 2. In the packs dialog, cancel and resume the download; a resumed pack continues rather than restarting.
 3. Neural packs need macOS 15. On macOS 14, use installed Apple Premium or Enhanced voices (System Settings > Accessibility > Spoken Content > System Voice > Manage Voices). Quick Read uses a neural pack and also needs macOS 15.
-4. Clearing the speech cache never removes weights; if disk space is tight, clear the cache, not the packs.
+4. Clearing the speech cache never removes voice packs; if disk space is tight, clear the cache, not the packs.
 
 ## Co-writing will not connect
 
@@ -48,7 +48,7 @@ Format Draft for pasted text needs no microphone, only a ready formatter (your s
 3. With no network at all, the invite only works on this Mac; Cold Open says so when you share.
 4. Tailscale: both Macs signed in, MagicDNS on, and the same tailnet.
 5. A self-hosted relay: check the relay address in Settings > Co-writing and that the relay is running.
-6. Folder sync: the shown status is local truth. Confirm the file actually arrived on the other Mac before you trust it.
+6. Folder sync: the status covers only this Mac. Confirm the file arrived on the other Mac before you rely on it.
 
 ## The iPhone can't reach the Mac
 
@@ -62,7 +62,7 @@ Format Draft for pasted text needs no microphone, only a ready formatter (your s
 1. "Open this project in Backlot first, then try again." A handoff talks to the running Backlot project. Open that exact project in Backlot, then choose Reconnect in the handoff dialog (or pick the open project from the list).
 2. "That file is not valid JSON" or "This is not a Backlot project file." Select the folder Backlot created for your project (or its `project.json` file), not a script file or unrelated JSON. Cold Open keeps your previous linked project if you pick an invalid file.
 3. "The Backlot project file can't be found." The project folder moved or was renamed. Choose Change project… in the Production changes panel (or Settings > AI > Production data) to point at the new location.
-4. "This Backlot is newer than Cold Open knows." Update Cold Open so it matches the newer Backlot project contract.
+4. "This Backlot is newer than Cold Open knows." Update Cold Open to match the newer Backlot project format.
 5. Update Backlot… is disabled. Resolve every unmatched scene in the preview list (match it to an existing scene or choose Create a new scene) and choose Update preview so Cold Open gets a fresh preview before updating Backlot.
 6. Duplicate scene numbers block preview. Open Production > Scene Number Conflicts… to resolve duplicate scene numbers before sending a draft to Backlot.
 
@@ -87,8 +87,8 @@ If the file changes outside Cold Open, autosave pauses. Open Settings > Autosave
 
 ## Cold Open crashed
 
-Recovery is separate from autosave and from history. On the next launch, accept the recovery prompt; the recovered snapshot is per document and explicit. If you chose Keep for later, open File > Recover Unsaved Scripts… to bring the prompt back. File > Draft History / Named Snapshot… (`⌘⇧H`) holds up to 64 versions (128 MB) per document with up to 20 named snapshots protected from pruning.
+Recovery is separate from autosave and from history. On the next launch, accept the recovery prompt. Each document is recovered separately. If you chose Keep for later, open File > Recover Unsaved Scripts… to bring the prompt back. File > Draft History / Named Snapshot… (`⌘⇧H`) holds up to 64 versions (128 MB) per document with up to 20 named snapshots kept from automatic cleanup.
 
-## Gatekeeper will not open the app
+## macOS will not open the app
 
 Cold Open ships signed and notarized. "Cold Open is an app downloaded from the Internet" needs one click on Open, once. If macOS shows "damaged" instead, the download is broken: delete the app and download the `.dmg` again, or reinstall the Homebrew cask.

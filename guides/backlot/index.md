@@ -32,8 +32,8 @@ The [video walkthroughs](videos/index.md) have captions, downloadable SRT files 
 
 ## Screenshots
 
-The images folder holds screenshots of the running app (light mode, 1440x900), captured on 2026-11-02. The Home, Breakdown, Stripboard, Calendar, Budget, Costs, DOOD, People, Call sheets, Day reports, Reports and History views are pictured.
+The screenshots show the app in light mode and were captured on 2026-11-02.
 
 ## This guide and the app
 
-This guide covers Backlot 0.7.0-beta.12, including its bundled script reader, desktop PDF output and guided AI setup. It lives in the repository under `docs/guide/`. Problems go on the repository's issue tracker.
+This guide covers Backlot 0.7.0-beta.12, including script import, PDF output and guided AI setup. Report problems on the [public Backlot issue tracker](https://github.com/MIM18-code/homebrew-backlot/issues).

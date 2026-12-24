@@ -43,17 +43,17 @@
   </header>
   <figure class="shot"><img src="../assets/shots/lacquer-1600.webp" srcset="../assets/shots/lacquer-800.webp 800w, ../assets/shots/lacquer-1600.webp 1600w" sizes="(max-width: 1280px) 94vw, 1200px" width="1600" height="1112" alt="Lacquer&#x27;s window: disc, video, audio and chapter settings on the left, and a queue of films on the right with one encoding and one waiting for a fix." fetchpriority="high"></figure>
   <main class="page">
-    <p class="note">Menus are checked with libbluray, the library VLC uses to play Blu-ray menus, but players differ. Burn one disc and try it on your own player before sending a run to a duplicator.</p>
+    <p class="note">Menus are checked with the library VLC uses to play Blu-ray menus, but players differ. Burn one disc and try it on your own player before sending a run to a duplicator.</p>
     <section aria-labelledby="features-title">
       <h2 id="features-title">What it does</h2>
       <dl class="features">
-        <div><dt>Menus</dt><dd>Pick a frame from the film or your poster, choose one of three styles, and name your scenes. The preview shows the menu as a TV will draw it, and you can drive it with the arrow keys. On the disc, Play, scene buttons, subtitles on and off, and Top Menu all work from the remote.</dd></div>
-        <div><dt>Frame rates</dt><dd>Blu-ray has no 1080p at 25 or 29.97, so Lacquer carries those masters as 1080i without dropping a frame, and tells you when a format you picked would.</dd></div>
+        <div><dt>Menus</dt><dd>Pick a frame from the film or your poster, choose one of three styles, and name your scenes. The preview shows how the menu will look on a TV, and you can work it with the arrow keys. On the disc, Play, scene buttons, subtitles on and off, and Top Menu all work from the remote.</dd></div>
+        <div><dt>Frame rates</dt><dd>Blu-ray has no 1080p at 25 or 29.97, so Lacquer carries those masters as 1080i without dropping a frame. If a format you pick would drop frames, it tells you.</dd></div>
         <div><dt>Audio</dt><dd>A 5.1 track is used as is. Six separate mono tracks from Resolve or Premiere are combined into 5.1, in either common channel order. Audio is AC-3, which every Blu-ray player decodes.</dd></div>
-        <div><dt>Disc size</dt><dd>Pick BD-25 or BD-50 and Lacquer sets the video bitrate from the running time. A film that can't fit is caught before encoding, not after.</dd></div>
+        <div><dt>Disc size</dt><dd>Pick BD-25 or BD-50 and Lacquer sets the video bitrate from the running time. If the film won't fit, it says so before it starts encoding.</dd></div>
         <div><dt>Subtitles and chapters</dt><dd>Add an .srt and viewers can turn the subtitles on and off. Chapter stops go every 5 or 10 minutes or wherever you list them, and each one lands on its exact frame.</dd></div>
         <div><dt>HDR and older footage</dt><dd>HDR masters are tonemapped to standard Rec.709, SD footage gets its color converted, and interlaced sources are deinterlaced before scaling.</dd></div>
-        <div><dt>Queue and job log</dt><dd>Queue several films and leave them running: the Mac stays awake, you get a notification when they're done, and the queue is still there if you quit and come back. Stop asks before it deletes a half-made disc. Each job writes a log next to its output with every command it ran, so a problem disc can be traced. A headless mode runs the same encodes from Terminal.</dd></div>
+        <div><dt>Queue and job log</dt><dd>Queue several films and leave them running. The Mac stays awake, you get a notification when they're done, and the queue is still there if you quit and come back. Stop asks before it deletes a half-made disc. Each job writes a log next to its output with every command it ran, so you can trace a problem disc. You can also run the same encodes from Terminal.</dd></div>
       </dl>
     </section>
     <section aria-labelledby="clips-title">

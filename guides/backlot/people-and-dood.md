@@ -15,7 +15,7 @@ People (`⌘7`) holds contacts, cast, crew and locations. The DOOD (`⌘6`) is t
 
 ## DOOD
 
-The DOOD reads the board's days, the calendar's dates and the People data: set both first ([stripboard](stripboard.md), [calendar](calendar.md)). It reports each cast member's work days, travel days and holds. On a SAG-AFTRA agreement, a performer kept on an overnight location is held, and paid, for every day away from home. Other holds between work days appear only while union status is unknown or when a performer's engagement allows holds: non-union projects and the SAG-AFTRA low budget agreements waive them.
+The DOOD uses the [stripboard](stripboard.md) days, the [calendar](calendar.md) dates and the People data, so set those up first. It reports each cast member's work days, travel days and holds. On a SAG-AFTRA agreement, a performer kept on an overnight location is held, and paid, for every day away from home. Other holds between work days appear only while union status is unknown or when a performer's engagement allows holds: non-union projects and the SAG-AFTRA low budget agreements waive them.
 
 The DOOD prints in standard form from [Reports](reports-and-exports.md).
 

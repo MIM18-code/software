@@ -27,7 +27,7 @@ Each incoming passage goes into its own paragraph. The cursor moves to a fresh l
 
 If you edit or undo an incoming passage before formatting finishes, that result cannot replace your work. Turning Auto-format off cancels pending formatting, clears any held review take, and keeps the incoming text. Incoming passages format cleanly right onto the page without inserting review notes. Missing times of day are inferred from the scene context, and speech with no named speaker uses `UNKNOWN` (keeping any extension such as `(V.O.)`).
 
-Only an unavailable formatter or damage to the words (dropped, added, or reordered text) leaves the incoming passage unchanged. The notice explains why in plain terms for pasted or dictated text ("original words", "the scene"). Editing a held passage, switching documents, or turning Auto-format off clears the held result. If the formatter was unavailable or returned an error, no result is cached; select or place the cursor in the passage and run **Format Draft** again once the formatter is ready.
+Only an unavailable formatter or altered words (dropped, added, or reordered text) leaves the incoming passage unchanged, and a notice explains why. Editing a held passage, switching documents, or turning Auto-format off clears the held result. If the formatter was unavailable or returned an error, no result is kept; select or place the cursor in the passage and run **Format Draft** again once the formatter is ready.
 
 A highlighted selection uses normal paste. Text copied within Cold Open keeps its existing screenplay formatting. Normal typing does not trigger automatic formatting.
 
@@ -44,7 +44,7 @@ The model on your Mac runs through Ollama. No microphone is needed. To set it up
 
 1. Try Format Draft. If the default formatter is missing, its setup opens. You can also open Tools > Manage Local Formatting Models….
 2. Choose Set up formatting on this Mac… and confirm Download model. Cold Open can install and start the local runtime for you; allow about 4 GB for the runtime and model.
-3. Wait for the formatter download to finish. The model is qwen3.5:4b. Cold Open displays its size as 3.10 GB, using binary units; the [Ollama registry](https://ollama.com/library/qwen3.5:4b) uses decimal sizes. This is a one-time download outside Cold Open's release.
+3. Wait for the formatter download to finish. The model is qwen3.5:4b, shown as 3.10 GB in Cold Open. [Ollama's site](https://ollama.com/library/qwen3.5:4b) counts gigabytes differently. It downloads once, separate from the app.
 4. Choose Pin and use this version for Format Draft. A newer download never replaces the pinned version without your say.
 
 The same model setting lives under Settings > Dictation (Model server: Ollama, or an OpenAI-compatible server such as LM Studio on the local machine only).

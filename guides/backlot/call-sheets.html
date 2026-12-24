@@ -16,9 +16,9 @@
 <p>Choose <strong>Make sides</strong> for your day to save a PDF. If the attached pages differ from the last import, choose <strong>Cancel</strong> to review them or <strong>Make sides anyway</strong> to print the attached draft. If someone edits those pages again before you confirm, check the latest pages and try again. To include sides when emailing the issued sheet, select <strong>Attach sides</strong> under Distribute.</p>
 <h2 id="distribute">Distribute</h2>
 <p>Issue a call sheet, then send it by email, as a text message, or as a phone-friendly published page. Recipients confirm receipt from their copy, and you can remind anyone who has not confirmed.</p>
-<p>Confirmation links need the deployed confirm pages and a shared secret (see <a href="setup-and-ai.html#email-and-confirmation-links">Setup and AI providers</a>); without them, save the issued PDF and attach it manually in your own mail app. Backlot&#39;s distribution panel has no attachment-only email mode.</p>
+<p>Confirmation links need a confirmation site you have set up and its shared secret (see <a href="setup-and-ai.html#email-and-confirmation-links">Setup and AI providers</a>); without them, save the issued PDF and attach it yourself in your mail app. Backlot cannot email the PDF without those links.</p>
 <h2 id="what-the-phone-page-uploads">What the phone page uploads</h2>
-<p>When the confirmation site is set up, every email or text you send uploads one phone page per recipient to that site. The office&#39;s own Netlify confirm site stores it in its <code>sheets</code> store. Each page holds the same details as that person&#39;s call sheet:</p>
+<p>When the confirmation site is set up, every email or text you send uploads one phone page per recipient to that site, which is your office&#39;s own Netlify site. The pages are kept there in a store named <code>sheets</code>. Each page holds the same details as that person&#39;s call sheet:</p>
 <ul>
 <li>the production name, shoot day, date and general call</li>
 <li>the recipient&#39;s name and their own call, pickup, makeup and on-set times, and any personal note</li>
@@ -28,7 +28,7 @@
 </ul>
 <p>Only someone with that person&#39;s link can open the page. The link carries a long random code, and the page is never listed or indexed by search engines. Anyone the recipient forwards the link to can open it too.</p>
 <p>When they tap &quot;Got it&quot;, the site also records the issue, the time and the phone&#39;s browser name for that link.</p>
-<p>While Backlot is open, it checks now and then for shoot days more than 30 days past and removes the pages and confirmation records of the issues this Mac sent for them, saving any confirmations first; a day already more than 90 days past is left to the confirm site. Publishing a page starts the confirm site&#39;s periodic cleanup, which removes pages last published more than 60 days ago. When you send a correction, each earlier page shows only a notice that the sheet was replaced, without the earlier sheet&#39;s names, times or phone numbers.</p>
+<p>While Backlot is open, it checks now and then for shoot days more than 30 days past. For the sheets this Mac sent, it saves any confirmations, then removes the pages and confirmation records. A day already more than 90 days past is left to the confirm site. Publishing a page also starts the confirm site&#39;s own cleanup, which removes pages last published more than 60 days ago. When you send a correction, each earlier page shows only a notice that the sheet was replaced, without the earlier sheet&#39;s names, times or phone numbers.</p>
 <h2 id="corrections">Corrections</h2>
 <p>To change an issued sheet, issue a correction. Backlot marks the change inside the corrected sheet; the original stays as issued. Then choose Distribute for the new issue and send it to the recipients. Issuing alone does not notify them.</p>
 <h2 id="delivery-history">Delivery history</h2>

@@ -32,7 +32,7 @@ The [video walkthroughs](videos/index.md) have captions, downloadable SRT files 
 
 ## Screenshots
 
-The images folder holds screenshots of the running app (light mode, a sample script, 1440x900). Captured from the running app on 2026-11-02.
+The screenshots show the app in light mode with a sample script and were captured on 2026-11-02.
 
 ## Tell us
 

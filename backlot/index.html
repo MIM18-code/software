@@ -33,7 +33,7 @@
       <h1><span class="name">Backlot</span> <span class="what">Free film budgeting, breakdown and scheduling for Mac</span></h1>
     </div>
     <div>
-      <p class="lede">Backlot is a free, open-source production office for Mac, for the producer, AD or UPM running an independent shoot. Import the script, tag the breakdown and schedule it on a stripboard. The same project holds the budget and what you&#x27;ve spent against it, the day out of days, call sheets and daily reports, and prints them all as PDFs. Each project is a folder on your Mac, with undo history and automatic backups.</p>
+      <p class="lede">Backlot is free, open-source production software for Mac, made for the producer, AD or UPM running an independent shoot. Import the script, tag the breakdown and schedule it on a stripboard. The same project holds the budget and costs, the day out of days, call sheets and daily reports, and prints them all as PDFs. Each project is a folder on your Mac, with undo history and automatic backups.</p>
       <div class="actions">
         <a class="button" data-app="backlot" data-href="dmg" href="https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.7.0-beta.12/Backlot-0.7.0-beta.12.dmg">Download <small><span data-app="backlot" data-field="size">129 MB</span></small></a>
         <a class="more" href="../guides/backlot/index.html">User guide</a>
@@ -53,7 +53,7 @@
         <div><dt>Call sheets and day reports</dt><dd>Draft a call sheet from the day's strips, issue it as a locked PDF, and send it by email, text or a phone page. Recipients confirm, and you can remind anyone who hasn't. After wrap, day reports log pages shot, times, incidents and photos.</dd></div>
         <div><dt>Reports</dt><dd>Budget topsheet and detail, cost report, one-line and shooting schedules, DOOD, cast, crew and location lists, shot list, weekly cash flow and more, all as PDFs. Export production book writes every report into one dated folder.</dd></div>
         <div><dt>Sending a project</dt><dd>Send a copy packs the whole project into one .backlot file for Mail, Messages or AirDrop. When it comes back, Backlot saves your copy first, then offers to replace it.</dd></div>
-        <div><dt>AI, if you turn it on</dt><dd>Suggested breakdown elements and scene synopses. They run on a local Ollama model, your own Anthropic, OpenAI or Google key, or your ChatGPT plan. Importing, scheduling, budgeting and PDFs work without AI. Sign in with ChatGPT and Backlot's assists use your ChatGPT plan. Backlot itself is free. <a href="https://help.openai.com/en/articles/20001542">Learn more</a></dd></div>
+        <div><dt>AI, if you turn it on</dt><dd>Backlot can suggest breakdown elements and write scene synopses for you. It uses a local Ollama model, your own Anthropic, OpenAI or Google key, or your ChatGPT plan. Importing, scheduling, budgeting and PDFs work without AI. Sign in with ChatGPT and Backlot's assists use your ChatGPT plan. Backlot itself is free. <a href="https://help.openai.com/en/articles/20001542">Learn more</a></dd></div>
       </dl>
     </section>
     <section class="media" aria-labelledby="clips-title">
@@ -78,7 +78,7 @@
       <h2 id="extras-title">Optional extras</h2>
       <div>
       <p>Two things need setting up first.</p>
-      <ul><li>Gorilla workbook and Movie Magic budget and schedule XML export need an integration you configure yourself. Until then those formats are turned off. PDF and CSV export work without it.</li><li>Email goes through your own Resend account or Google Workspace.</li></ul>
+      <ul><li>Gorilla workbooks and Movie Magic budget and schedule XML need an integration you set up yourself. Until then those exports stay off. PDF and CSV export work without it.</li><li>Email goes through your own Resend account or Google Workspace.</li></ul>
       </div>
     </section>
     <section class="faq" aria-labelledby="faq-title">
@@ -107,7 +107,7 @@ brew trust MIM18-code/backlot
 brew install --cask backlot</pre>
           <button class="copy" type="button" data-copy="brew-backlot">Copy</button>
         </div>
-        <p class="small">Homebrew asks you to trust a third-party tap once, which is the second line. Update later with <code>brew upgrade --cask backlot</code>.</p>
+        <p class="small">The second line tells Homebrew to trust this tap, which it asks for once. Update later with <code>brew upgrade --cask backlot</code>.</p>
         <ul class="links">
           <li><a data-app="backlot" data-href="source" href="https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.7.0-beta.12/Backlot-0.7.0-beta.12-source.tar.gz">Source code</a><span class="aside">GPL-3.0, 2.5 MB</span></li>
           <li><a data-app="backlot" data-href="sums" href="https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.7.0-beta.12/SHA256SUMS">SHA-256 checksums</a><span class="aside">App release files</span></li>

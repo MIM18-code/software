@@ -12,9 +12,9 @@ These recordings use fictional Night Ferry material in the running app, in light
 | [Table-read setup and controls](../table-read.md) | [MP4](table-read.mp4) | [SRT](table-read.srt) | [Audio](table-read.narration-draft.m4a), [text](table-read.narration-draft.txt) |
 | [Format a transcript and set up dictation](../dictation.md) | [MP4](format-draft-dictation.mp4) | [SRT](format-draft-dictation.srt) | [Audio](format-draft-dictation.narration-draft.m4a), [text](format-draft-dictation.narration-draft.txt) |
 
-AI, Tailscale and table-read recordings demonstrate setup and controls. They stop before account sign-in, model or voice downloads, a second Mac connecting, or voice playback. The transcript walkthrough shows a real local formatting preview in the Dictate panel and inserts the result; microphone dictation was not tested. The Movie Magic example writes a real export using a scripted native save dialog. The tagging and handoff example applies a real Prop tag and imports the reviewed draft into an isolated Backlot project. Its native project chooser and confirmation are supplied by the recording harness.
+AI, Tailscale and table-read videos show setup and controls. They stop before account sign-in, model or voice downloads, a second Mac connecting, or voice playback. The transcript video shows a real local formatting preview in the Dictate panel and inserts the result; it does not show microphone dictation. The Movie Magic video writes a real export, with the save dialog filled in automatically. The tagging and handoff video applies a real Prop tag and imports the reviewed draft into a separate Backlot project, with the project chooser and confirmation filled in automatically.
 
-The AI setup and co-writing examples use synthetic runtime and network status to show first-use controls without installing tools or exposing account information. They do not prove a download or remote connection.
+The AI setup and co-writing videos use simulated AI and network status to show first-use controls without installing tools or exposing account details. They do not show a real download or remote connection.
 
 The editor overview was captured on beta 7. The AI setup and co-writing clips show the flow now included in beta 9. The remaining recordings were captured on beta 8. Some button labels vary; the guide identifies earlier controls where relevant.
 

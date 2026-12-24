@@ -2,7 +2,7 @@
 
 You can create projects, add scenes by hand, arrange a schedule and edit budgets without AI or extra downloads. Start with [the empty practice project](getting-started.md) if you have just installed Backlot.
 
-Extra setup belongs to the feature you choose to use. A warning about one missing tool does not mean all of Backlot is unavailable.
+You only set up the optional features you use. A warning about one missing tool does not stop the rest of Backlot from working.
 
 ## What each task needs
 
@@ -10,12 +10,12 @@ Extra setup belongs to the feature you choose to use. A warning about one missin
 | --- | --- | --- |
 | Manual scenes, scheduling, budgets, contacts and draft forms | Backlot | Yes |
 | AI suggestions | A working local model, a ChatGPT connection with plan usage, or a supported API key | No |
-| Script import, tagged FDX export and actor sides | Backlot, with its included screenplay engine | No extra setup |
-| Saving PDFs and issuing call sheets | Backlot, with its included desktop PDF renderer | No extra setup |
+| Script import, tagged FDX export and actor sides | Built into Backlot | No extra setup |
+| Saving PDFs and issuing call sheets | Built into Backlot | No extra setup |
 | Gorilla and Movie Magic interchange files | Separate budget-export tools not included in the current installer | No |
 | In-app call-sheet email and receipt confirmations | An email service and a configured confirmation site | No |
 
-Backlot includes script reading, tag writing, sides and desktop PDF output. Gorilla/Movie Magic budget and schedule interchange tools remain separate integrations, with their buttons disabled when absent. AI setup does not install those integrations.
+Backlot includes script import, tagged FDX export, sides and PDF output. Gorilla and Movie Magic budget and schedule exports need separate tools, and their buttons stay disabled without them. AI setup does not install those tools.
 
 ## Choose whether you want AI
 
@@ -71,7 +71,7 @@ A Claude Pro or Max subscription is not a provider option. Your own Anthropic AP
 
 ## Email and confirmation links
 
-In-app call-sheet email needs an email service and a configured confirmation site. That is a separate production-delivery setup, not a first-launch requirement.
+In-app call-sheet email needs an email service and a configured confirmation site. You do not need either one to start using Backlot.
 
 To send a sheet without that setup, save the issued PDF and attach it in your usual mail app. Backlot's distribution panel has no attachment-only email mode. See [Call sheets](call-sheets.md).
 

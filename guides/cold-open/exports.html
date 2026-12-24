@@ -35,7 +35,7 @@
 <p>Save (<code>⌘S</code>) updates the open file in its current format. Choose Save As… to keep an original Final Draft or Fountain file untouched and continue in a Cold Open copy.</p>
 <p>Two cautions before an export:</p>
 <ul>
-<li>Draft history snapshots stay on this Mac. A <code>.screenplay</code> master preserves their identifier; neither native nor exchange files carry the snapshots to another Mac.</li>
+<li>Draft history snapshots stay on this Mac. A <code>.screenplay</code> file stays linked to them here, but no saved or exported file carries the snapshots to another Mac.</li>
 <li>If a script note lost the text it was pinned to, Cold Open blocks the FDX export and tells you, rather than silently saving a changed note. Reattach the note and export again.</li>
 </ul>
 <p>File &gt; Show in Finder reveals the saved screenplay you have open. To find an export, use the folder you chose in its save dialog.</p>
@@ -54,7 +54,7 @@
 <li>File &gt; Print… (<code>⌘P</code>) prints. Print Preview has a check box to print only the revised pages, and it applies to that printout only.</li>
 <li>Settings &gt; Printing controls scene number placement (left, right, both, none), automatic (CONT&#39;D), (MORE) and (CONT&#39;D) at page breaks, header text, paper (US Letter or A4), title page, revision marks in the margin and revised pages in their revision color.</li>
 </ul>
-<p>PDF export keeps every character even when the layout font has no glyph for it; the fallback borrows a system font, discloses the substitution and lets you consent first. Cyrillic and Greek render in Courier New, which is lighter than Courier.</p>
+<p>PDF export keeps every character even when the script font lacks it. It tells you which system font it will borrow and asks first. Cyrillic and Greek render in Courier New, which is lighter than Courier.</p>
 <h2 id="delivery-pdfs-and-actor-sides">Delivery PDFs and actor sides</h2>
 <p><img src="images/cmd-delivery.open.png" alt="Delivery preview"></p>
 <p>File &gt; Actor Sides PDF… opens the scene picker. File &gt; Delivery PDF with Watermarks… starts with the full screenplay without a title page. Both use the working draft named in the preview.</p>
@@ -67,7 +67,7 @@
 </ol>
 <p>Source page positions and scene numbers are preserved, and excluded material is omitted rather than covered up. For a full draft with its title page and production revision controls, use the normal Export PDF….</p>
 <p>The compact actor booklet, when you choose it, repaginates and carries original scene and page references so the actor can find their page in the shooting script.</p>
-<p>PDF rendering uses this Mac&#39;s fonts. If you deliver in a script with non-Latin text, review the shaping and any font substitution before sending it out.</p>
+<p>PDF export uses this Mac&#39;s fonts. If your script has non-Latin text, check the letter forms and any font substitutions before sending it.</p>
 <h2 id="export-from-terminal">Export from Terminal</h2>
 <p>From Cold Open 0.1.0 beta 22, <code>cold-open export</code> converts a script to PDF, FDX or Fountain without opening a window. Use it in a script, a batch job or a coding agent. It runs beside an open copy of Cold Open and doesn&#39;t touch its settings or recent files.</p>
 <p>Homebrew installs the <code>cold-open</code> command with the app. If you installed from the DMG, link it once:</p>

@@ -11,7 +11,7 @@ Short recipes for common jobs in Backlot.
 
 ## Export a breakdown to Movie Magic
 
-These advanced budget/schedule formats require a separately configured integration. Backlot disables them when it is unavailable. PDF and CSV output are included.
+These budget and schedule formats need a separate export tool and stay disabled without it. PDF and CSV output are included.
 
 1. Tag the script in Cold Open and export the `.fdx` (or use Review Draft in Backlot…), or import it here.
 2. Reports view: pick the stripboard or one-line schedule export.
@@ -58,7 +58,7 @@ These advanced budget/schedule formats require a separately configured integrati
 
 ## Stop a guest's send, or end their access
 
-1. A send in progress shows a Stop button on the toast, and in the Sharing panel.
+1. A send in progress shows a Stop button on the notice and in the Sharing panel.
 2. To end someone's access, choose Revoke… on their row in the Sharing panel. A send they have running stops after the current email.
 3. To pause everyone, turn off Sharing. The people you invited keep their access for when you turn it on again.
 

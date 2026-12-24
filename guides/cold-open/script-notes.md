@@ -15,7 +15,7 @@ Script notes are pinned to a passage in the script. They follow the text as you 
 2. Choose Tools > New Script Note… (or open the Script Notes panel via Tools > Script Notes or View > Show Script Notes and choose New at selection…).
 3. Type the note text, set an Author name and a color, and save.
 
-Notes whose text moved away from their anchor become orphans; you can reattach them explicitly. Cold Open retains any uncommon Final Draft range data it does not understand instead of guessing a new range. Notes round-trip through Final Draft 13.
+If its text moves away, a note detaches and you can reattach it. Cold Open keeps any uncommon Final Draft note positions it cannot read instead of guessing. Notes survive a round trip through Final Draft 13.
 
 ## Notes, bookmarks, alternatives, cuts and beats
 
@@ -55,4 +55,4 @@ When notes arrive while you're away, from the iPhone or a co-writer, the status 
 
 ## Editing character dialogue as a block
 
-Tools > Edit Character Dialogue… (the Dialogue Desk) shows one character's speeches all in context: the parenthetical before, the following beat after. Edit the real source paragraphs there; the field edits apply back to the script with the normal undo and revision handling, and Apply to script is per speech.
+Tools > Edit Character Dialogue… (the Dialogue Desk) shows one character's speeches in context, with the parenthetical before and the beat after. You edit the script's actual lines there. Apply to script updates one speech at a time, with normal undo and revision marks.

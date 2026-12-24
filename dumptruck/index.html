@@ -53,7 +53,7 @@
         <div><dt>Folders and clips</dt><dd>Choose a folder or drag in individual clips. A verified folder reads FOLDER VERIFIED · KEEP CARD. To copy the whole card, open the source menu and choose Use All of followed by the card name.</dd></div>
         <div><dt>Presets and folders</dt><dd>Save your destination drives and transfer settings as a preset for the next shoot day. A folder template such as {Project}/Raws lays out every drive the same way.</dd></div>
         <div><dt>Reports and history</dt><dd>Search Job History, export a CSV or build a wrap report for the day. View checksums opens the saved list without reading the footage again.</dd></div>
-        <div><dt>Check a drive later</dt><dd>Use Verify Old Copies before handing a drive to post. It reads the files again and flags missing or changed copies. Keep the folder idle while the check runs.</dd></div>
+        <div><dt>Check a drive later</dt><dd>Use Verify Old Copies before handing a drive to post. It reads the files again and flags missing or changed copies. Leave the folder alone while it runs.</dd></div>
         <div><dt>Camera formats</dt><dd>The optional camera helpers read R3D, BRAW and ARRIRAW metadata. The bundled ARRIRAW helper can render ALEXA Mini previews using the camera’s Rec.709 look. You can copy and verify files without enabling the helpers.</dd></div>
       </dl>
     </section>
@@ -75,7 +75,7 @@
       <h3>What does it write besides the copies?</h3>
       <p>Dumptruck saves a JSON receipt and writes checksum manifests in Full mode. You can add an HTML report with thumbnails and metadata. PDF reports require Chrome or Chromium.</p>
       <h3>Does it send anything over the internet?</h3>
-      <p>You can turn off the daily GitHub update check in Settings. The request includes the app version and no job details. Optional webhooks send the job label, results and counts to an address you choose. They are off by default.</p>
+      <p>The daily GitHub update check includes the app version and no job details, and you can turn it off in Settings. Webhooks are optional and off by default. They send the job label, results and counts to an address you choose.</p>
       </div>
     </section>
     <section id="install" aria-labelledby="install-title">
@@ -92,7 +92,7 @@ brew trust MIM18-code/dumptruck
 brew install --cask dumptruck</pre>
           <button class="copy" type="button" data-copy="brew-dumptruck">Copy</button>
         </div>
-        <p class="small">Same notarized build as the download. Update later with <code>brew upgrade --cask dumptruck</code>.</p>
+        <p class="small">The same notarized app as the download. Update later with <code>brew upgrade --cask dumptruck</code>.</p>
         <h3>Build from source</h3>
         <div class="code">
           <pre id="src-dumptruck">git clone https://github.com/MIM18-code/dumptruck.git</pre>
