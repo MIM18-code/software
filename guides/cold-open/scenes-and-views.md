@@ -1,25 +1,49 @@
 # Scenes, the navigator, and views
 
-The left sidebar is the scene navigator. The Plan workspaces give you five more ways to see the same script.
+The left sidebar lists your scenes and your characters. Five more views let you work on the same script.
 
 ## The scene navigator
 
-![Cards view with the navigator](images/view-cards.png)
+View > Left Sidebar > Scenes toggles it; View > Toggle Left Sidebar (`⌘⌥S`) hides and shows the whole sidebar.
 
-View > Show Scenes toggles it; View > Toggle Left Sidebar (`⌘⌥S`) hides and shows the whole sidebar.
+The list shows every scene with its number, its length in page eighths, and totals ("6 scenes · 2 1/8 pp"). Selecting a scene jumps the editor to it.
 
-The list shows every scene with its number, its length in page eighths, and totals ("6 scenes, 2 1/8 pages"). Selecting a scene jumps the editor to it.
-
-- Reorder with the `↑` and `↓` buttons, or drag. From the keyboard, focus a scene and press `⌥↑` or `⌥↓`.
+- Reorder by dragging, or open **⋯** at the bottom of the list and choose **Move Scene Earlier** or **Move Scene Later**. From the keyboard, focus a scene and press `⌥↑` or `⌥↓`.
 - View > Previous Scene (`⌘⌥Up`) and Next Scene (`⌘⌥Down`) walk scene to scene.
 - Edit > Select Current Scene (`⌘⇧A`) selects the whole current scene.
 - Script > Go to Scene… (`⌘⇧J`) opens the same list as a picker.
 - View > Go to Page… (`⌘⌥G`) jumps to a page; locked page numbers such as 12A work.
-- View > Back to Previous Location (`⌘⌥Left`) and Forward to Next Location (`⌘⌥Right`) retrace your cursor's path during the session, skipping deleted positions.
+- View > Back to Previous Location (`⌘⌥Left`) and Forward to Next Location (`⌘⌥Right`) retrace your cursor's path while the script is open, skipping deleted positions.
+
+## The Characters panel
+
+![The Characters panel beside the script](images/panel-characters.png)
+
+Choose **Characters** at the top of the left sidebar, or View > Left Sidebar > Characters. Each row shows a character's name, number of speeches and number of scenes, counted as in [Reports](reports.md). Sort by speeches, by entrance (who appears first in the script) or by name. Characters who are introduced in action but never speak come last.
+
+- Click a character to go to their next speech after the cursor. Shift-click goes to the previous one. After the last speech it starts again from the first. While the cursor is in one of their speeches, the row shows which one, such as "12 of 92".
+- From the keyboard, `↑` and `↓` move between characters, Return goes to the next speech and Shift+Return to the previous one.
+- Script > Next Speech by This Character (`⌘⌥⇧Down`) and Previous Speech by This Character (`⌘⌥⇧Up`) do the same from the page. They use the character chosen in the panel. With the panel closed or nobody chosen, they use whoever speaks at the cursor.
+- Select the box beside a name, or press Space, to tint that character's lines on the page. You can highlight several characters at once. **Clear highlights** removes them all. Highlights last until you close the script. They are not saved, printed or exported.
+- Right-click a character, or use the **⋯** button, for **Rename…**, **Other names…**, **Scenes…**, **Edit dialogue…** and **Export sides…**.
+
+### One character, two names
+
+Action may introduce DANA REYES while the cues say DANA. When two names look like one person, the panel asks. **Same person** counts them together in the panel, the planning views, Reports and Table Read. **Different people** ends the question. Cold Open never joins names by itself.
+
+To join any two names, choose **Other names…**, pick the other name and click **Same person**. A name that only stands in the action can be typed. **Separate** takes a name back out. The script's text never changes, and Undo works on both.
+
+### Characters without a line
+
+**Scenes…** lists every scene for one character. Scenes where they speak are checked and fixed. "Named in action" means the action mentions them but nobody has said whether they are there: check the scene to confirm it, or click it twice to rule it out. "No lines" marks the scenes you confirmed.
+
+**Add to scene 12** and **Remove from scene 12** in the same menu do this for the scene at the cursor, shown by its number. When the action names the character, the choices are **Confirm in scene 12** and **Not in scene 12**. For someone the panel does not list yet, such as a dog or a crowd, type the name in the filter and choose **Add … to scene 12**.
+
+Confirmed scenes count on the cards, in the outline, on the Story Map, in Reports and in editable sides.
 
 ## Rewrite a scene on a blank page
 
-On the Mac, click in a scene and choose **Rewrite scene…** at the bottom of the scene navigator. You can also choose **Script > Rewrite Scene in New Window…**.
+On the Mac, click in a scene, open **⋯** at the bottom of the Scenes panel and choose **Rewrite Scene in New Window**. You can also choose **Script > Rewrite Scene in New Window**.
 
 The new window opens on an empty Action line under the scene heading. The number, page layout and character suggestions come from your script. You can edit the heading and use Return, Tab and the usual element shortcuts. Keep the rewrite to one scene. The original stays in place while you write.
 
@@ -30,19 +54,19 @@ Choose **Review rewrite…** when you're ready.
 
 If you end on an action paragraph or complete speech that appears exactly once in the original, Cold Open suggests keeping the lines that follow. You can change the choice before applying. For example, if you like the last exchange, choose the first speaker in that exchange under **Keep the original from**. You don't have to retype it.
 
-The cursor lands at the end of your new text. One Undo (`⌘Z`) in the script restores the original. For a saved `.screenplay` with automatic [Draft History](title-page-and-revisions.md#draft-history) on, Cold Open also keeps the previous draft there.
+The cursor lands at the end of your new text. One Undo (`⌘Z`) in the script restores the original. For a saved Cold Open file (`.screenplay`) with automatic [Draft History](title-page-and-revisions.md#draft-history) on, Cold Open also keeps the previous draft there.
 
-The scene keeps its number, synopsis and standalone notes. Tags and inline notes on words you replace go with those words. Notes pinned to deleted text may need to be [reattached](script-notes.md#script-notes).
+The scene keeps its number, synopsis and standalone notes. Tags and inline notes on words you replace go with those words. Notes pinned to deleted text may need to be [reattached](script-notes.md#when-a-passage-is-deleted).
 
 **Save Rewrite** (`⌘S`) saves a separate file. Close the rewrite without applying to leave the original alone. You can keep editing other scenes while the rewrite is open. If someone edits the same scene or you close the original script, Cold Open keeps the rewrite open so you can copy or save it separately.
 
 ## Scene operations
 
-Script > Duplicate / Move / Split / Merge Scene… opens a preview before it touches anything:
+Script > Duplicate, Move, Split or Merge Scene… opens the Edit Scene dialog with a preview before it touches anything:
 
-1. Choose the source scene.
-2. Choose the operation: duplicate after this scene, move before another scene, split at the cursor, or merge into the preceding scene.
-3. For duplicate, choose whether attached notes, replies and alternatives come along to the new scene.
+1. Choose the scene.
+2. Choose the action: duplicate after this scene, move before another scene, split at the cursor, or merge into the previous scene.
+3. For duplicate, choose whether attached notes, replies and alternate lines come along to the new scene.
 4. Choose the action button (Duplicate scene, Move scene, Split scene, or Merge scenes). Each operation is one Undo.
 
 Numbered or page-locked drafts are refused. Split needs the cursor placed in the script first.
@@ -51,21 +75,24 @@ To start a new scene right from the script page, highlight text inside a scene a
 
 ## The views
 
-The switcher in the middle of the title bar reads Brainstorm, Write and Plan. Write is the script page and is where Cold Open opens. Plan is a menu of the planning views. Brainstorm opens a page for loose ideas; see [Brainstorm](script-notes.md#brainstorm).
+The switcher in the middle of the title bar lists Brainstorm, Write, Cards, Outline, Story Map and Beats (in a narrower window, the four planning views group into a Plan menu). Write is the script page and is where Cold Open opens. Brainstorm opens a page for loose ideas; see [Brainstorm](script-notes.md#brainstorm).
 
 | View | Shortcut | What it shows |
 | --- | --- | --- |
-| Script | `⌃⌘1` | The page. |
-| Cards | `⌃⌘2` | One card per scene with cast, page position, opening-action preview when a scene has no synopsis, and optional AI summaries, in small, medium or large. |
-| Outline | `⌃⌘3` | Scene headings and lengths, collapsible sections. |
-| Story Map | `⌃⌘4` | Timeline of scenes by page length with target structure points. |
-| Beats | `⌃⌘5` | Ideas parked before you promote them into scenes. |
-| Canvas | `⌃⌘6` | The beat canvas: arrange beats freely or link them to scenes. |
+| Write | `⌃⌘1` | The page. |
+| Cards | `⌃⌘2` | One card per scene with cast, page position, a preview of the scene's opening when it has no synopsis, and optional AI summaries, in small, medium or large. |
+| Outline | `⌃⌘3` | One line per scene: heading, synopsis or opening words, who is in it and its length, under collapsible sections. |
+| Story Map | `⌃⌘4` | Timeline of scenes by page length, with target structure points and a chart of where each character appears. |
+| Beats | `⌃⌘5` | Ideas that are not scenes yet, as cards on a board or as a list. `⌃⌘6` opens the board. |
 | Brainstorm | `⌃⌘7` | A new note ready to type or dictate, with your open notes under it. |
+
+![Cards view](images/view-cards.png)
+
+Cards and Outline open on the scene your cursor is in, marked with a thin line at its edge. If the cursor is still in that scene the next time you open them, they stay where you left them.
 
 In Cards and Outline, drag a scene to move it, or focus its card or heading and press `⌥` with an arrow key.
 
-In Cards, scenes without a synopsis show their opening action in grey until you type a synopsis. When an AI provider is ready in Settings > AI, each card offers **Summarize** (or **⋯ > Rewrite summary** once a synopsis exists), and the toolbar offers **Summarize all cards** to fill cards without a synopsis while keeping any synopsis you already wrote. Every summary is one Undo step.
+In Cards and Outline, scenes without a synopsis show their opening in gray until you type one: the action, or the first lines of dialogue when a scene has no action. To color a scene, point at it or move the keyboard focus to it and use the circle beside its heading. When an AI provider is ready in Settings > AI, each card offers **Summarize** (or **⋯ > Rewrite synopsis** once a synopsis exists), and the bar above the cards offers **Summarize all cards** to fill cards without a synopsis while keeping any synopsis you already wrote. Every synopsis is one Undo step.
 
 ## Story Map and structure points
 
@@ -73,10 +100,20 @@ In Cards, scenes without a synopsis show their opening action in grey until you 
 
 A structure point marks where a beat should land, for example "end of act one". Add one with Add point, or start from a preset (Three-act, Beat sheet). Pin a structure point to a scene to see how many pages early or late it lands relative to your target.
 
-Fountain files cannot store structure points. Cold Open says so in the view; use Save As to keep them in a `.screenplay` file.
+### Characters by scene
+
+Under the scenes, each character has a row with a mark for every scene they are in. A tall mark means they speak there; a thin one means they are in the scene without a line. Rows start with whoever speaks most, and **Show all** adds the rest.
+
+Pages counts the pages of the scenes they are in. Gap is the longest run of pages between two scenes where they speak. Point at a mark to see the scene and the number of speeches, and click it to go there. From the keyboard, Tab to the chart, move between marks with the arrow keys and press Return.
+
+### What a file leaves out
+
+Final Draft files cannot store sections, structure points, beats, joined names, or synopses that do not sit right under a scene heading. They keep characters without a line as Final Draft's non-speaking characters, but not that you ruled someone out of a scene. Fountain files cannot store structure points, beats, joined names or silent appearances. When your script holds any of these, the planning views show one line saying so. Use Save as… to keep them in a Cold Open file (`.screenplay`), or close the line for as long as the script is open. Saving still warns you.
 
 ## Beats
 
-Beats live in the Beats view and the Canvas. Tools > New Beat… adds an idea without touching the screenplay. Adding a beat never inserts a hidden scene; you move text into a scene yourself when you are ready.
+Double-click the board or choose **New beat**, then type a title. Adding a beat never inserts a hidden scene; you move text into a scene yourself when you are ready.
 
-On the canvas, drag cards anywhere, link them to existing scenes, or use the accessible list. Zoom sits at 50 to 125 percent. Moving a card never moves screenplay text.
+Switch between **Board** and **List** at the top. Cold Open remembers your choice. On the board, drag a card anywhere, or focus the dots at its top left and press an arrow key; `⇧` moves it farther. Give a beat a lane, such as a storyline, and link it to a scene. Zoom sits at 50 to 125 percent. Moving a card never moves screenplay text, and removing one takes a single Undo to bring back.
+
+When a beat is linked to a scene that has no synopsis, **Use as synopsis** writes the beat's text there. The beat stays. A beat made from a Brainstorm note has a small note button that goes back to it.

@@ -4,33 +4,33 @@ Backlot is MindInMotion's separate scheduling and production app for breakdowns,
 
 ## Find and link your Backlot project
 
-Open your production in Backlot. In Cold Open, open the script you want to send. Choose **File > Review Draft in Backlot…** or open **Production changes**. When Backlot already has a project open on this Mac, click **Connect to “\<Project\>”** directly (or choose **Choose Backlot folder…** to pick a folder on disk).
+Open your production in Backlot. In Cold Open, open the script you want to send. Choose **File > Review Draft in Backlot…** or open **Production Changes**. When Backlot already has a project open on this Mac, click **Connect to “\<Project\>”** directly (or choose **Choose Backlot project…** / **Choose folder…** to pick a folder on disk).
 
-Cold Open remembers the production for this script on this Mac. **Save As** carries the link with you. Open **Production changes** to check the title, change projects or unlink. A new script needs its own selection. Access for the AI assistant is a separate choice in **Settings > AI > Production data**.
+Cold Open remembers the production for this script on this Mac. **Save As…** carries the link with you. Open **Production Changes** to check the title, change projects or unlink. A new script needs its own selection. Giving **Ask** access to Backlot is a separate choice in **Settings > AI**.
 
 ## Send the script
 
 1. Choose **File > Review Draft in Backlot…**. Check the project title. If the production was closed, open it in Backlot and choose **Reconnect** (or click the open project button).
-2. Review the cast choice and revision label. By default Backlot adds new names and keeps existing cast.
-3. Choose **Preview changes**. Cold Open includes the scene lengths and start pages from the printed layout. If you edit the script while reviewing, click **Refresh preview** to pull in your latest edits without closing the window.
+2. Review **Cast updates** and **Revision label**. By default Backlot adds new names and keeps existing cast.
+3. Choose **Preview changes**. Cold Open includes the scene lengths and start pages from the printed layout. If you edit the script while reviewing, click **Update preview** to pull in your latest edits without closing the window.
 4. Check the highlighted shooting days and call sheets. Match any uncertain scenes. A missing scene stays active by default. For each missing scheduled scene, choose **Keep active** or **Mark omitted**. Choose **Update preview** if prompted.
 5. Choose **Update Backlot…** and confirm. You can undo the import in Backlot. With a compatible Backlot open on this Mac, use the button to open an affected day or the shooting schedule.
 
-Preview saves a read-only Final Draft snapshot inside the selected Backlot project folder without changing the production project. Earlier snapshots stay on disk so Backlot can keep its import history. Cold Open does not change your schedule, send call sheets, or run AI breakdown automatically. If Backlot's own synopsis automation is turned on, it may run after the import.
+Preview saves a read-only Final Draft copy inside the selected Backlot project folder without changing the production project. Earlier copies stay on disk so Backlot can keep its import history. Cold Open does not change your schedule, send call sheets, or run AI breakdown automatically. If Backlot's own synopsis automation is turned on, it may run after the import.
 
 Matched scenes keep their identities from the last reviewed import, so a renamed heading stays on the same scene and missing scenes stay active unless you deliberately omit them.
 
 ## Watch production changes
 
-View > Show Production changes opens a panel that compares this draft with the last Backlot handoff:
+View > Right Sidebar > Production Changes opens a panel that compares this draft with the last draft sent to Backlot:
 
-![Production changes panel](images/panel-backlot.productionChanges.png)
+![Production Changes panel](images/panel-backlot.productionChanges.png)
 
 - Every scene that has not been sent yet shows as Added.
-- Choose **Review in Backlot…** to open the handoff dialog, click **Connect to “\<Project\>”** if Backlot is already open, or use **Choose Backlot project…** to pick a project folder without going to Settings.
+- Choose **Review Draft in Backlot…** to open the review dialog, click **Connect to “\<Project\>”** if Backlot is already open, or use **Choose Backlot project…** to pick a project folder without going to Settings.
 - When Backlot is open on this Mac (or sharing live in a co-writing session), Cold Open reads live schedule and issued call-sheet status directly from Backlot and marks affected scenes with **Needs Backlot review**.
 - During a handoff preview, Cold Open sends the outgoing change summary and Backlot checks those changed scenes against its own schedule board, returning a list of affected shooting days that calls out scheduled scenes and any scenes (including split parts) on a day with an issued call sheet.
-- When Backlot is closed, Cold Open reads `project.json` if it uses a format Cold Open knows, or keeps the last flags seen in this session with a timestamp until you reopen the project in Backlot.
+- When Backlot is closed, Cold Open reads `project.json` if it uses a format Cold Open knows, or keeps the last flags seen while Cold Open stays open, with a timestamp, until you reopen the project in Backlot.
 
 ## Watch for changes as you write
 
@@ -42,9 +42,9 @@ A change to a line of action or dialogue can affect production even when the sce
 
 Backlot imports `.fdx` files (with tags), Fountain, and the same handoff you produced above. The [Backlot user guide](https://mindinmotionsoftware.com/guides/backlot/index.html) covers that side.
 
-## Save the master
+## Keep one Cold Open file
 
-Keep exporting from the same `.screenplay` file. It is the one format that holds revision colors, tags, locked numbers, script notes, project material and structure points together in one place.
+Keep exporting from the same Cold Open file (`.screenplay`). It is the one format that holds revision colors, tags, locked numbers, notes, cuts, alternate lines, beats and structure points together in one place.
 
 ## Video walkthrough
 

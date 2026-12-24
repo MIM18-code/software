@@ -1,6 +1,6 @@
 # Title page, revisions, and locked scene numbers
 
-Use Edit > Track Changes… to review wording with a co-writer. Use the Production menu to mark a revision set or lock scene numbers for a shoot.
+Use Edit > Track Changes to review wording with a co-writer. Use the Production menu to mark a revision set or lock scene numbers for a shoot.
 
 ![Revisions dialog with a new revision set](images/cmd-revisions.newSet.png)
 
@@ -15,15 +15,15 @@ The title sits centered a third of the way down the page, the contact block prin
 
 ## Track changes
 
-1. Choose **Edit > Track Changes…**. Check your name. This is also the name other writers see when you co-write.
-2. Turn on **Track changes** for the script. New insertions, replacements, deletions and paragraph breaks appear in the panel. A run of typing usually counts as one change. Each writer has a color.
+1. Choose **Edit > Track Changes**. Check your name. This is also the name other writers see when you co-write.
+2. Turn on **Track changes** for the script. New insertions, replacements, deletions and paragraph breaks appear in the panel. A run of typing usually counts as one change. A moved scene or section also counts as one change, and rejecting the move puts it back with any edits made inside it since. Each writer has a color.
 3. Use **Previous** and **Next** to move through the script, or click marked words with the panel open. **Go to change** takes you to the passage. The panel shows the deleted wording so it stays off the printed page.
-4. **Accept** keeps the new wording. **Reject** restores the earlier wording, including its formatting. **Accept All…** and **Reject All…** ask before applying the whole batch. Press `⌘Z` to undo a decision.
+4. **Accept** keeps the new wording. **Reject** restores the earlier wording, including its formatting. **Accept all…** and **Reject all…** ask before applying the whole batch. Press `⌘Z` to undo a decision.
 5. Turn off **Show changes on page** to read a clean page while continuing to track. Turn off **Track changes** to stop recording edits. Pending changes stay available from the status bar.
 
 If another edit overlaps a proposal, review the newer one first. Cold Open disables Reject where it can no longer identify the passage. If two writers replaced overlapping parts of a sentence while disconnected, you may need to edit the sentence by hand. Accept clears that mark and keeps the current text.
 
-Choose **File > Save As…** and keep a `.screenplay` master to reopen or share the review. FDX, Fountain and PDF exports carry the current script wording. Track Changes records text edits. If [Revision Mode](#revisions) is also on, it marks edits for production, including wording restored with Reject.
+Choose **File > Save As…** and keep a Cold Open file (`.screenplay`) to reopen or share the review. FDX, Fountain and PDF exports carry the current script wording. Track Changes records text edits. If [Revision Mode](#revisions) is also on, it marks edits for production, including wording restored with Reject.
 
 ## Number scenes
 
@@ -39,28 +39,39 @@ Use the Production menu for revisions:
 2. Choose Production > Current Revision… to see and clear the current set. A first set defaults to Blue dated today.
 3. Choose Production > New Revision Set… to open a new color. Colors follow the standard order: White, Blue, Pink, Yellow, Green, Goldenrod, Buff, Salmon, Cherry, Second Blue, Second Pink, Second Yellow, Second Green, Second Goldenrod, Second Buff, Second Salmon, Second Cherry.
 4. A mark character (an asterisk by default) can label the set. Set its Name, Date and Mark before Create revision set.
-5. Changed text is marked with the set's mark; revised pages can print in their revision color (Settings > Printing).
+5. Each revised line gets the set's mark in the right margin, on the same lines in Write, Print Preview and the PDF. In Write, new marks appear when you pause typing. Revised pages can print in their revision color (Settings > Printing).
 6. Choose Production > Clear Revision Marks… when the marking pass ends. Show Revision Marks toggles display.
 
 ## Locks and omissions
 
 Also in the Production menu:
 
-- Lock Pages and Unlock Pages freeze page breaks so a locked page never reflows; locked numbers such as 12A are how the script stays stable across rewrites.
+- Lock Pages and Unlock Pages freeze page breaks so a locked page never reflows. Locked numbers such as 12A keep the script stable across rewrites.
 - Lock Scene Numbers protects the published numbers.
-- Omit Scene greys a scene out with zero pages and keeps its text; Restore Omitted Scene brings it back.
+- Omit Scene grays out a scene with zero pages and keeps its text. Restore Omitted Scene brings it back.
 
 ## Co-writing conflicts
 
 Two dialogs under Production help when two writers edit the same script at once:
 
-1. Production > Scene Number Conflicts… reviews scenes that ended up with the same number; it reports when every number is already unique.
-2. Production > Scene Move Conflicts… collects typing left behind by the other writer's move, so you can cut and paste it into the right place yourself. Cold Open never deletes your words.
+1. Production > Scene Number Conflicts… reviews scenes that ended up with the same number, and reports when every number is already unique.
+2. Production > Scene Move Conflicts… lets you compare two versions of a scene after simultaneous moves. It also lists typing left behind by the other writer's move. What you type in a scene while someone moves it normally goes along with the scene. If the exact spot is gone (for example, the other writer also deleted the word before it), your words stay where the scene was. You get a notice and can cut and paste them. Cold Open never deletes your words.
 
 When two writers edit scene numbers at once, Cold Open keeps the numbers unique and in order, and tells you which scene moved where.
 
 ## Draft history
 
-File > Draft History / Named Snapshot… (`⌘⇧H`) opens the local history: up to 64 versions and 128 MB per document, with up to 20 named snapshots protected from pruning. History is stored privately on the Mac, separate from both the screenplay file and crash recovery. Name the current draft there to keep a version before a big move.
+File > Draft History… (`⌘⇧H`) lists the versions of this script kept on your Mac. Cold Open keeps one a minute while a saved Cold Open file is changing, unless you turn that off in Settings > Saving & History. To keep a version under a name, type the name at the top and choose Save version.
 
-A `.screenplay` file stays linked to its draft history across restarts. Other formats do not.
+Choose a version to see what has changed since then: the scenes that differ, then each changed line with added and removed words marked. Choose a line to go to it in the script. Full text shows the whole version.
+
+- **Compare with current** opens the version beside the current draft in Compare Drafts, in two columns.
+- **Open as new draft** opens the version as an unsaved script in its own window, with its notes, beats, tags and locks. The script you have open stays as it is.
+- **Restore…** puts the whole version, or one scene of it, back into the open script. Your current draft is kept in the history first, and Undo reverses the restore.
+- **Remove…**, in the menu at the end of a version's row, deletes that version.
+
+When you export a PDF, Final Draft, Fountain or Movie Magic file, a watermarked PDF or sides, the version it came from is kept and lists the file name, so you can find the draft someone else is reading. This follows the same setting as automatic versions, and works for saved Cold Open files (`.screenplay`).
+
+Draft History holds up to 64 versions and 128 MB for each script. When it is full, the oldest automatic versions go first, and the last 10 exported versions after those. Up to 20 named versions are never cleared to make room. The history is separate from the screenplay file and from crash recovery.
+
+A Cold Open file keeps its link to Draft History across restarts. Final Draft and Fountain files cannot hold one.

@@ -1,29 +1,49 @@
 # Co-writing
 
-Cold Open shares the live script with other writers. Everyone edits the same draft; presence and conflict notices keep changes separate instead of overwriting each other.
+Co-writers edit the same draft. Each writer has a separate cursor. You can also send a read-only invite.
 
 ![Co-writing panel](images/panel-collab.png)
 
 ## Share
 
-1. Open the `.screenplay` file you want to share. Co-writing only works in this format.
-2. Choose File > Share for Co-writing….
-3. Cold Open opens the session. Under Where is your co-writer?, choose On the same Wi-Fi or local network, or In a different location (over the internet).
-4. Once the selected route connects, copy the Editing invite privately to your co-writer. They open the link in Cold Open, check the invitation and choose Join. If their messaging app shows plain text, they can paste the link into File > Join Co-writing Session….
+Open the script and choose **File > Share for Co-writing**. Choose [the same network](#on-the-same-network) if you’re both on the same Wi-Fi. Otherwise, follow the [Tailscale steps](#in-another-city-tailscale) below. If your team runs its own server, see [your own relay](#in-another-city-your-own-relay).
 
-Connection diagnostics in the panel show your local address separately from a live connection, so you can see when you have no network.
+Keep your Mac awake and the script open while you write together. **Waiting for a co-writer** means nobody else has joined yet. Once they join, you’ll see both names in the Co-writing panel.
 
 ## On the same network
 
-Connect both Macs to the same trusted Wi-Fi or local network. Choose that route under Where is your co-writer?. If no network is found, the local option says On this Mac only; connect to the network before sending a local invite.
+Choose **On the same Wi-Fi or local network**. If you see **On this Mac only**, connect to the same trusted network as your co-writer first. Send the [script invite](#open-the-script) privately. You can skip Tailscale.
 
 ## In another city: Tailscale
 
-Choose In a different location (over the internet). Cold Open connects your Macs directly so your script never sits on a third-party cloud server; for different locations, both Macs use Tailscale (a free, private connection app). Install Tailscale on both Macs, sign in, and turn it on. If the co-writer cannot see your Mac, open your Tailscale Machines page, choose Share next to this Mac, and send them the link. After they accept it, return to Cold Open and choose Check connection again if shown. Copy the Editing invite when it appears. Keep the host Mac awake with the script open. Tailscale offers a free Personal plan for non-commercial use; check its [current plans](https://tailscale.com/pricing) for your production. Accounts belong to Tailscale.
+The first time you write together, you usually send two links. The Tailscale link lets your co-writer’s computer reach your Mac. The Cold Open invite opens the script.
+
+<video controls playsinline preload="none" width="1280" style="max-width:100%;height:auto" poster="videos/cowriting-tailscale.webp" aria-label="How two writers connect over Tailscale in 48 seconds" src="videos/cowriting-tailscale.mp4"></video>
+
+[Download the video](videos/cowriting-tailscale.mp4) · [Captions](videos/cowriting-tailscale.srt)
+
+Both writers [install Tailscale](https://tailscale.com/download/mac), sign in with **separate accounts** and turn it on. Signing in alone doesn’t invite anyone to the script. In Cold Open, choose **In a different location (over the internet)**. If you see **Check Tailscale on this Mac**, click it.
+
+### Connect the Macs
+
+If your co-writer can already reach this Mac through Tailscale, [skip to the script invite](#open-the-script).
+
+1. **You** open [Tailscale Machines](https://console.tailscale.com/admin/machines) in your browser. Find the Mac with the same address Cold Open shows in the Co-writing panel.
+2. Click the three dots next to that Mac and choose **Share**. On the **Copy invite link** tab, leave **Reusable link** off. Click **Copy share link** and send it privately to your co-writer.
+3. **Your co-writer** opens that link in a browser, signs in with their own account and accepts. You can check for their name in the Mac’s **Share** window.
+
+Only share your Mac with someone you trust. Tailscale can also let them reach other services running on this Mac. If either of you uses a work account and can’t share or accept, ask your Tailscale administrator. See [Tailscale’s sharing instructions](https://tailscale.com/docs/features/sharing).
+
+### Open the script
+
+1. **You** click **Copy** next to **Editing invite** in Cold Open. Send that link privately. For someone who only needs to follow along, send the **Read-only invite** instead.
+2. **Your co-writer** opens the link in Cold Open and clicks **Join**. If their messaging app shows plain text, they choose **File > Join Co-writing Session…**, paste the entire link starting with `screenplay://` and click **Join**.
+
+**Stop sharing** ends the script session. To remove Tailscale access too, open [Machines](https://console.tailscale.com/admin/machines), choose **Share** for this Mac, click the three dots next to your co-writer and choose **Revoke invite**.
 
 ## In another city: your own relay
 
-Settings > Co-writing has a Self-hosted relay box. Leave it empty to share over the local network. Otherwise run the relay from a clone of this repository after installing its dependencies with `npm install`. It requires the Node version listed in the repository's `package.json`. From the repository root:
+Settings > Co-writing has a **Your team's relay address (optional)** box. Leave it blank to share over Wi-Fi or Tailscale. Otherwise run the relay from a clone of this repository after installing its dependencies with `npm install`. It requires the Node version listed in the repository's `package.json`. From the repository root:
 
 ```bash
 node packages/relay/src/cli.ts --port 4455 --host 0.0.0.0
@@ -37,19 +57,15 @@ Settings > Co-writing: "Your name, as other writers see it". Set it before you s
 
 ## Folder sync through iCloud or Dropbox
 
-The Co-writing panel offers Sync Through Folder: save a `.screenplay` file in a synced folder and other Macs pick it up. The panel notes two limits:
+Choose **File > Sync Through Folder** to share a Cold Open file through a synced folder. You can also turn on **Sync through folder** in the Co-writing panel.
 
-1. The shown status confirms local activity, not upload to iCloud/Dropbox or receipt on another Mac.
+1. The status shows only what happened on this Mac. It does not confirm that iCloud or Dropbox uploaded the file or that another Mac received it.
 2. Keep a saved local copy and check the receiving draft before relying on the sync.
 
 ## Invites and leaving
 
-Use the copy buttons in the Co-writing panel (or Copy Co-writing Invite and Copy Read-only Invite in the Command Palette) to re-copy invites; read-only is what you hand Backlot or an iPhone reader. Stop Sharing ends a session hosted on your Mac. On a team relay, Leave Session disconnects your Mac. Other writers can keep working and the existing invites can still be used. To return to that session, join with an invite you copied earlier; sharing again starts a new session.
+Use the copy buttons in the Co-writing panel (or Copy Editing Invite and Copy Read-only Invite in the Command Palette) to re-copy invites. Read-only is what you hand Backlot or a reader who only needs to follow along. Stop sharing ends a session hosted on your Mac. On a team relay, Leave session disconnects your Mac. Other writers can keep working and the existing invites can still be used. To return to that session, join with an invite you copied earlier. Sharing again starts a new session.
 
 ## Let Backlot follow the script
 
-Backlot can follow this same draft as it is written: hand it the read-only invite from [Invites and leaving](#invites-and-leaving) above. Backlot then shows up in the session as a read-only participant, and the Production changes panel can mark which scenes it has scheduled. The reviewed handoff is in the [Backlot pages](backlot.md).
-
-## Video walkthrough
-
-[Tailscale co-writing setup](videos/cowriting-tailscale.mp4) · [Captions](videos/cowriting-tailscale.srt). See [video notes and draft narration](videos/index.md).
+Backlot can follow this same draft as it is written. Hand it the read-only invite from [Invites and leaving](#invites-and-leaving) above. Backlot then shows up in the session as a read-only participant, and the Production Changes panel can mark which scenes it has scheduled. The reviewed update is in the [Backlot pages](backlot.md).

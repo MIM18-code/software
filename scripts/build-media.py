@@ -24,7 +24,10 @@ VIDEO = ROOT / "assets/video"
 
 # (app, output name, source image)
 STILLS = [
-    ("cold-open", "templates", "guides/cold-open/images/cmd-template.new.png"),
+    ("cold-open", "", "guides/cold-open/images/panel-tableRead.png"),
+    ("cold-open", "characters", "guides/cold-open/images/panel-characters.png"),
+    ("cold-open", "cards", "guides/cold-open/images/view-cards.png"),
+    ("cold-open", "story-map", "guides/cold-open/images/view-storyMap.png"),
     ("cold-open", "breakdown", "guides/cold-open/images/panel-breakdown.png"),
     ("cold-open", "revisions", "guides/cold-open/images/cmd-revisions.newSet.png"),
     ("cold-open", "dictation", "guides/cold-open/images/panel-dictation.png"),
@@ -48,9 +51,10 @@ CLIPS = [
 
 def still(app, name, source):
     im = Image.open(ROOT / source).convert("RGB")
-    for width in (1440, 720):
-        out = im if im.width == width else im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
-        out.save(SHOTS / f"{app}-{name}-{width}.webp", quality=82, method=6)
+    stem = f"{app}-{name}" if name else app
+    for width in ((1440, 720) if name else (1600, 800)):
+        out = im if im.width <= width else im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
+        out.save(SHOTS / f"{stem}-{width}.webp", quality=82, method=6)
 
 
 def clip(app, name, source, poster_at):

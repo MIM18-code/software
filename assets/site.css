@@ -138,6 +138,7 @@ body > main { padding-bottom: var(--sec); }
 .clips, .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 32px; }
 .clips.one, .gallery.one { grid-template-columns: minmax(0, 1fr); }
 .clips figure, .gallery figure { margin: 0; }
+.clips .walkthrough { grid-column: 1 / -1; }
 figcaption { margin-top: 12px; font-size: var(--t-s); line-height: 1.5; color: var(--ink-3); }
 
 .faq h3 { margin: 32px 0 6px; font-size: var(--t-body); letter-spacing: 0; line-height: 1.4; }
