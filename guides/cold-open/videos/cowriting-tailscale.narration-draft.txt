@@ -1,15 +1,23 @@
-Co-writing on different networks.
+Co-writing over Tailscale.
 
-Open the Co-writing panel for the sample draft.
+Send two links. Tailscale connects the Macs. Cold Open opens the script.
 
-Choose Share for Co-writing to start a local session.
+Both writers install Tailscale, sign in with separate accounts and turn it on.
 
-Choose where the co-writer is located.
+In Cold Open, choose File > Share for Co-writing, then In a different location.
 
-For another network, choose On a different network.
+Open Tailscale Machines and match your Mac’s address. If you already shared it, skip to the Cold Open invite.
 
-The panel explains how to connect both Macs with Tailscale.
+Click the three dots next to this Mac and choose Share.
 
-Check Tailscale again after connecting; an invite appears when ready.
+On the Copy invite link tab, click Copy share link.
 
-Stop Sharing when the session is no longer needed.
+Send the Tailscale link privately. Your co-writer opens it in a browser and accepts.
+
+Back in Cold Open, copy the Editing invite and send it privately.
+
+Your co-writer chooses File > Join Co-writing Session… in Cold Open.
+
+Paste the link that starts with screenplay:// and click Join.
+
+When both names appear in Co-writing, you’re in the same script.

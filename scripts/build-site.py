@@ -34,41 +34,46 @@ APPS = {
         "description": "Cold Open is a free, open-source screenwriting app for Mac. It opens and saves Final Draft files, with outlining, revisions, co-writing, dictation and table reads.",
         "what": "Free screenwriting for Mac, with Final Draft files",
         "tagline": "Write, outline and revise scripts in Final Draft format.",
-        "summary": "Cold Open types and paginates like Final Draft, and it opens and saves .fdx files. Outline on scene cards, run colored revisions, tag a breakdown, co-write live, dictate offline and hear the script read aloud.",
-        "shot_alt": "Cold Open with a script open: the scene list on the left, the screenplay page in the middle, and the table-read panel on the right.",
-        "lede": "Cold Open is a free, open-source screenwriting app for Mac. It types and paginates like Final Draft, and it opens and saves .fdx files without losing the Final Draft data it doesn't edit. It also has scene cards, an outline, colored revisions, breakdown tags, live co-writing, offline dictation and table reads. The AI features are optional.",
+        "summary": "Write a screenplay, rearrange scenes on cards and hear the cast read it back. Open and save Final Draft files, or work on the same draft with another writer.",
+        "shot_alt": "Night Ferry in Cold Open, with scenes on the left and the table read cast on the right.",
+        "lede": "Open a Final Draft file or start with a blank page. Read one character’s lines in order, move scenes on cards or work on the same draft with a co-writer.",
+        "setup_link": ("cowriting-tailscale", "Watch co-writing setup (48 sec)"),
         "features": [
-            ("Writing and Final Draft files", "Tab and Return move through scene headings, action, characters and dialogue. Templates cover features, one-hour drama, half-hour single-camera, multi-camera and stage plays. Cold Open opens and saves .fdx files, and it reads and writes Fountain."),
-            ("Outlining", "Switch from the page to scene cards, an outline, or a Story Map laid out on structure points you place. Drag scenes in the navigator to reorder them, or split, merge, move and duplicate scenes with a preview first."),
-            ("Revisions and production drafts", "Lock pages and scene numbers, add A-numbers, and run colored revision sets with marks in the margin. Print only the revised pages, make watermarked delivery PDFs, and pull actor sides."),
-            ("Reports and breakdown", "Nine script reports export to PDF and CSV. Tag cast, props, wardrobe and eleven other categories. The tags survive a round trip through Final Draft, export to Movie Magic Scheduling, and go to Backlot with the script. Production changes also flag scenes Backlot has already scheduled or issued."),
-            ("Co-writing", "Co-writers edit the same draft together on one network, or remotely over Tailscale or a relay you run. You see who is in the script, and conflicting changes are flagged instead of overwritten."),
-            ("Dictation", "Speech-to-text is built in and works offline from the first take. Format Draft and Auto-format (for Wispr Flow or pasted text) turn plain text into screenplay elements. They use your AI provider if you've set one up, or a local Ollama model (about 4 GB, one-time download). A missing time of day in a scene heading is worked out from context, unnamed speakers are marked UNKNOWN, and held takes open in Format Draft without running the model again."),
-            ("Table read", "Cold Open reads the script aloud and casts voices from what the script says about each character. Use Apple's voices or download local voice packs on macOS 15. Rehearse at 0.75x to 1.5x, or export the read as a WAV."),
-            ("AI, if you turn it on", 'Cold Open can suggest proofreading fixes and breakdown tags, and answer questions about the whole script. Sentence completion stays off until you switch it on. These run on a local Ollama model, your own Anthropic, OpenAI or Google key, or your ChatGPT plan, and they never change your script until you accept. If you pick a cloud provider, Format Draft and dictation use it too unless you choose "Only a model on this Mac" in Settings > Dictation. Sign in with ChatGPT and Cold Open\'s AI features use your ChatGPT plan. Cold Open itself is free. <a href="https://help.openai.com/en/articles/20001542">Learn more</a>'),
+            ("Writing", "Use Tab and Return to move between scene headings, action and dialogue. Preview margins and line spacing on a page of your script. Save the layout as a template."),
+            ("Script files", 'Open and save Final Draft (.fdx) and Fountain files. <a href="../guides/cold-open/exports.html#import-from-another-screenwriting-app">Import an editable copy</a> from Highland, Fade In, Open Screenplay Format or legacy Celtx. Cold Open can also read screenplay PDFs with selectable text.'),
+            ("Characters and scenes", "Click a name to jump to the next speech. Review one character’s dialogue in a single list. Move scenes on cards or in the outline, and see where each character appears on the Story Map."),
+            ("Revisions", "Review changes by writer and accept or reject edits. Lock pages and scene numbers for production, print revised pages or export a watermarked PDF for an actor."),
+            ("Co-writing", 'On the same Wi-Fi, send a script invite. In different locations, share your Mac through Tailscale first, then send the script invite. <a href="../guides/cold-open/co-writing.html#in-another-city-tailscale">Read the steps</a>.'),
+            ("iPhone companion", 'Read the live script on your phone and send notes back to your Mac. The <a href="../guides/cold-open/phone.html">pairing guide</a> covers home Wi-Fi and working away from home.'),
+            ("Reports and breakdown", "Tag cast, props and wardrobe in the script. Send the draft to Backlot, export a breakdown for Movie Magic Scheduling or save reports as PDFs and spreadsheets."),
+            ("Dictation", "Download the speech engine once to dictate offline. Select a passage and choose Format Draft to turn a transcript into scene headings, action and dialogue."),
+            ("Table read", "Assign a voice to each character, adjust the pace and export a WAV. Use the voices on your Mac or download voice packs on macOS 15 or later."),
         ],
         "clips": [
+            ("guides/cold-open/videos/cowriting-tailscale", "Co-writing from different locations with Tailscale (48 seconds)"),
             ("editor", "The editor, scene list and outline"),
             ("dictation", "Formatting a dictated transcript"),
             ("breakdown", "Tagging a prop and sending the draft to Backlot"),
             ("movie-magic", "Exporting for Movie Magic Scheduling"),
         ],
         "gallery": [
-            ("templates", "New from Template, with the five formats."),
-            ("breakdown", "The Breakdown panel tagging the cast in scene 1."),
-            ("revisions", "Starting a blue revision set."),
-            ("dictation", "The Dictate panel."),
+            ("characters", "Find a character’s scenes and speeches."),
+            ("cards", "Reorder scenes on cards."),
+            ("story-map", "Follow a character across the Story Map."),
+            ("breakdown", "Tag the cast in a scene."),
+            ("revisions", "Start a blue revision set."),
+            ("dictation", "Set up offline dictation."),
         ],
-        "install_note": "Open the disk image and drag Cold Open to Applications. Needs an Apple Silicon Mac with macOS 14 Sonoma or later; local table-read voices need macOS 15. The speech model for dictation is included. The local Format Draft model, local AI and voice packs download only when you ask for them.",
+        "install_note": "Open the disk image and drag Cold Open to Applications. Requires an Apple silicon Mac with macOS 14 or later. The dictation engine downloads separately the first time you use it.",
         "brew": "cold-open",
         "brew_note": "The second line tells Homebrew to trust this tap, which it asks for once. The install also adds a <code>cold-open</code> command for exporting from Terminal. Update later with <code>brew upgrade --cask cold-open</code>.",
         "guide": ("guides/cold-open/index.html", "downloads/ColdOpen-user-guide.zip"),
         "repo": "https://github.com/MIM18-code/cold-open",
         "faq": [
-            ("Is Cold Open free?", "Yes. It is free and open source under GPL-3.0, and it needs no account. The AI features are optional and run on a local model, your own API key or your ChatGPT plan."),
-            ("Can it open my Final Draft scripts?", "Yes. It opens and saves .fdx files and keeps the Final Draft data it doesn't edit, so a script can go back to Final Draft afterwards. Revision colors, script notes and breakdown tags come through. It reads and writes Fountain as well."),
-            ("Does my script leave my Mac?", 'Only when you use a feature that sends it. Writing, exports, speech-to-text, and local voices run on your Mac. Format Draft and dictation formatting run on your Mac unless you have a cloud AI provider set up in Settings > AI, and you can lock formatting to "Only a model on this Mac" in Settings > Dictation. Co-writing shares the script with the writers you invite, and a cloud AI provider sees what you ask it about.'),
-            ("Why is the download so large?", "Most of it is the speech model that lets dictation work offline. Most of the rest is Electron, the framework the app is built on."),
+            ("Is Cold Open free?", "Yes. Cold Open is open source under GPL-3.0. You can start writing without an account."),
+            ("Can I send a script back to Final Draft?", "Yes. Open the .fdx file, edit it and save it as .fdx. Cold Open keeps revision colors, script notes, breakdown tags and alternate dialogue."),
+            ("Do co-writers share a Tailscale account?", "Use separate accounts. The writer with the script sends a Tailscale link to share their Mac. The other writer accepts it in a browser. Then they open the Cold Open invite and click Join. If both Macs can already reach each other, the script invite is enough."),
+            ("Does my script leave my Mac?", "Co-writing shares the draft with the people you invite. Dictation transcribes speech on your Mac. Format Draft sends selected text to the provider you choose in Settings. Choose Only a model on this Mac to keep formatting local."),
         ],
     },
     "writers-block": {
@@ -367,11 +372,16 @@ def clips_section(slug, root):
         return ""
     figures = []
     for name, title, *caption in app["clips"]:
-        w, h = media_size(f"assets/video/{slug}-{name}.webp")
+        # Guide walkthroughs already have on-screen instructions timed for normal playback.
+        walkthrough = name.startswith("guides/")
+        video = name if walkthrough else f"assets/video/{slug}-{name}"
+        w, h = media_size(f"{video}.webp")
+        figure = f'<figure class="walkthrough" id="{pathlib.Path(name).name}">' if walkthrough else "<figure>"
+        track = f'<track kind="captions" src="{root}{video}.vtt" srclang="en" label="English">' if walkthrough else ""
         figures.append(
-            f'<figure><video controls muted playsinline preload="none" width="{w}" height="{h}" '
-            f'poster="{root}assets/video/{slug}-{name}.webp" aria-label="{esc(title)}">'
-            f'<source src="{root}assets/video/{slug}-{name}.mp4" type="video/mp4"></video>'
+            f'{figure}<video controls muted playsinline preload="none" width="{w}" height="{h}" '
+            f'poster="{root}{video}.webp" aria-label="{esc(title)}">'
+            f'<source src="{root}{video}.mp4" type="video/mp4">{track}</video>'
             f"<figcaption>{esc(caption[0] if caption else title)}</figcaption></figure>")
     hint = ""
     if "guide" in app:
@@ -493,6 +503,9 @@ def build_app(slug):
     note = f'<p class="note">{esc(app["note"])}</p>\n    ' if "note" in app else ""
     size_note = f' {esc(app["size_note"])}' if "size_note" in app else ""
     guide_link = f'<a class="more" href="{root}{app["guide"][0]}">User guide</a>' if "guide" in app else ""
+    if "setup_link" in app:
+        target, label = app["setup_link"]
+        guide_link += f'\n        <a class="more" href="#{esc(target)}">{esc(label)}</a>'
     extras = ""
     if "extras" in app:
         intro, items = app["extras"]

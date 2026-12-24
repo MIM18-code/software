@@ -1,29 +1,45 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:09.000
-Open the Co-writing panel for the sample draft.
+00:00:00.000 --> 00:00:04.000
+Send two links. Tailscale connects the Macs. Cold Open opens the script.
 
 2
-00:00:10.212 --> 00:00:19.212
-Choose Share for Co-writing to start a local session.
+00:00:04.000 --> 00:00:09.000
+Both writers install Tailscale, sign in with separate accounts and turn it on.
 
 3
-00:00:20.447 --> 00:00:29.447
-Choose where the co-writer is located.
+00:00:09.000 --> 00:00:14.000
+In Cold Open, choose File > Share for Co-writing, then In a different location.
 
 4
-00:00:30.754 --> 00:00:39.754
-For another network, choose On a different network.
+00:00:14.000 --> 00:00:19.000
+Open Tailscale Machines and match your Mac’s address. If you already shared it, skip to the Cold Open invite.
 
 5
-00:00:41.009 --> 00:00:50.009
-The panel explains how to connect both Macs with Tailscale.
+00:00:19.000 --> 00:00:22.000
+Click the three dots next to this Mac and choose Share.
 
 6
-00:00:51.315 --> 00:01:00.315
-Check Tailscale again after connecting; an invite appears when ready.
+00:00:22.000 --> 00:00:26.000
+On the Copy invite link tab, click Copy share link.
 
 7
-00:01:01.542 --> 00:01:10.542
-Stop Sharing when the session is no longer needed.
+00:00:26.000 --> 00:00:31.000
+Send the Tailscale link privately. Your co-writer opens it in a browser and accepts.
+
+8
+00:00:31.000 --> 00:00:36.000
+Back in Cold Open, copy the Editing invite and send it privately.
+
+9
+00:00:36.000 --> 00:00:40.000
+Your co-writer chooses File > Join Co-writing Session… in Cold Open.
+
+10
+00:00:40.000 --> 00:00:44.000
+Paste the link that starts with screenplay:// and click Join.
+
+11
+00:00:44.000 --> 00:00:48.000
+When both names appear in Co-writing, you’re in the same script.
