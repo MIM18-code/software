@@ -341,7 +341,7 @@ def build_index():
 <main>
 <section class="intro wrap">
   <h1>Free Mac apps for making a film</h1>
-  <p>MindInMotion, an independent film company, makes five free apps for Apple Silicon Macs. Write the screenplay or dictate it into Final Draft, break it down, budget and schedule the shoot, back up the camera cards, and put the finished film on a Blu-ray. Four of the five are open source.</p>
+  <p>MindInMotion, an independent film company, makes five free apps for Apple Silicon Macs. Four of the five are open source.</p>
   <ol class="strips" aria-label="The five apps">{strips}</ol>
 </section>
 """)
