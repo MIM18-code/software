@@ -45,7 +45,7 @@ The Cast section lists the speaking characters. **What to read aloud** controls 
 A `.fountain` or `.fdx` file does not store the table read. The panel offers:
 
 1. Save table-read file next to this script: a read file that keeps voices, locks and pronunciations beside the script.
-2. Export bundle… / Import bundle…: moves the whole setup to another Mac; with Include a rendered WAV it carries the audio too.
+2. Export bundle… / Import bundle…: moves the whole setup to another Mac. Turn on Include a rendered WAV to add the audio. Importing a bundle with audio asks whether to save the recording.
 3. Export cast… / Import cast…: only the voice assignments.
 4. Export audio…: writes a WAV file. Exports use normal speed, the chosen pause between lines and the captured draft; playback speed, looping and role rehearsal do not affect the file.
 

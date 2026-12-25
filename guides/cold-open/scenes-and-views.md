@@ -108,7 +108,7 @@ Pages counts the pages of the scenes they are in. Gap is the longest run of page
 
 ### What a file leaves out
 
-Final Draft files cannot store sections, structure points, beats, joined names, or synopses that do not sit right under a scene heading. They keep characters without a line as Final Draft's non-speaking characters, but not that you ruled someone out of a scene. Fountain files cannot store structure points, beats, joined names or silent appearances. When your script holds any of these, the planning views show one line saying so. Use Save as… to keep them in a Cold Open file (`.screenplay`), or close the line for as long as the script is open. Saving still warns you.
+Final Draft files cannot store sections, structure points, beats, or synopses that do not sit right under a scene heading. They keep characters without a line as Final Draft's non-speaking characters. Joined names and who you ruled out of a scene are kept too, for Cold Open and Backlot; Final Draft doesn't show them. Fountain files cannot store structure points, beats, joined names or silent appearances. When your script holds any of these, the planning views show one line saying so. Use Save as… to keep them in a Cold Open file (`.screenplay`), or close the line for as long as the script is open. Saving still warns you.
 
 ## Beats
 
