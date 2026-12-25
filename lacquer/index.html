@@ -17,7 +17,7 @@
 <link rel="preload" href="../assets/fonts/libre-franklin-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css?v=69563281">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "MindInMotion", "url": "https://mindinmotionsoftware.com/", "logo": "https://mindinmotionsoftware.com/assets/mindinmotion-logo.png"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Lacquer", "description": "Lacquer is a free, open-source Blu-ray authoring app for Mac. Turn a ProRes or H.264 master into a Blu-ray disc, ISO or BDMV folder with menus.", "url": "https://mindinmotionsoftware.com/lacquer/", "applicationCategory": "MultimediaApplication", "operatingSystem": "macOS 13 Ventura or later (Apple Silicon)", "softwareVersion": "0.3.0 beta", "downloadUrl": "https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/Lacquer-0.3.0-arm64.dmg", "license": "https://spdx.org/licenses/GPL-3.0-only.html", "image": "https://mindinmotionsoftware.com/assets/lacquer-512.png", "screenshot": "https://mindinmotionsoftware.com/assets/shots/lacquer-1600.webp", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "MindInMotion", "url": "https://mindinmotionsoftware.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Lacquer", "description": "Lacquer is a free, open-source Blu-ray authoring app for Mac. Turn a ProRes or H.264 master into a Blu-ray disc, ISO or BDMV folder with menus.", "url": "https://mindinmotionsoftware.com/lacquer/", "applicationCategory": "MultimediaApplication", "operatingSystem": "macOS 13 Ventura or later (Apple Silicon)", "softwareVersion": "0.5.0 beta", "downloadUrl": "https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/Lacquer-0.5.0-arm64.dmg", "license": "https://spdx.org/licenses/GPL-3.0-only.html", "image": "https://mindinmotionsoftware.com/assets/lacquer-512.png", "screenshot": "https://mindinmotionsoftware.com/assets/shots/lacquer-1600.webp", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "MindInMotion", "url": "https://mindinmotionsoftware.com/"}}</script>
 </head>
 <body>
 <header class="masthead">
@@ -33,48 +33,54 @@
       <h1><span class="name">Lacquer</span> <span class="what">Free Blu-ray authoring for Mac, with menus</span></h1>
     </div>
     <div>
-      <p class="lede">Lacquer is for filmmakers who need a Blu-ray of the finished film for a festival, a buyer or a duplicator. Give it the ProRes, DNxHR, H.264 or HEVC master you exported and it makes the disc, with an on-screen menu if you want one. It writes a BDMV folder to burn, a disc image you can upload to a duplicator, or an M2TS for Toast. It sets the bitrate to fill the disc and warns you before it starts if anything is off.</p>
+      <p class="lede">Lacquer is for filmmakers who need a Blu-ray of the finished film for a festival, a buyer or a duplicator. Give it the ProRes, DNxHR, H.264 or HEVC master you exported and it makes the disc, with a menu and extras if you want them. It sets the bitrate to fill the disc and warns you before it starts if anything is off.</p>
       <div class="actions">
-        <a class="button" data-app="lacquer" data-href="dmg" href="https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/Lacquer-0.3.0-arm64.dmg">Download <small><span data-app="lacquer" data-field="size">27 MB</span></small></a>
+        <a class="button" data-app="lacquer" data-href="dmg" href="https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/Lacquer-0.5.0-arm64.dmg">Download <small><span data-app="lacquer" data-field="size">28 MB</span></small></a>
         
       </div>
-      <p class="fineprint">Version <span data-app="lacquer" data-field="version">0.3.0 beta</span>. macOS 13 Ventura or later, Apple Silicon. Free, GPL-3.0. <a href="#install">Other ways to install</a></p>
+      <p class="fineprint">Version <span data-app="lacquer" data-field="version">0.5.0 beta</span>. macOS 13 Ventura or later, Apple Silicon. Free, GPL-3.0. <a href="#install">Other ways to install</a></p>
     </div>
   </header>
-  <figure class="shot"><img src="../assets/shots/lacquer-1600.webp" srcset="../assets/shots/lacquer-800.webp 800w, ../assets/shots/lacquer-1600.webp 1600w" sizes="(max-width: 1280px) 94vw, 1200px" width="1600" height="1112" alt="Lacquer&#x27;s window: disc, video, audio and chapter settings on the left, and a queue of films on the right with one encoding and one waiting for a fix." fetchpriority="high"></figure>
+  <figure class="shot"><img src="../assets/shots/lacquer-1600.webp" srcset="../assets/shots/lacquer-800.webp 800w, ../assets/shots/lacquer-1600.webp 1600w" sizes="(max-width: 1280px) 94vw, 1200px" width="1600" height="1025" alt="Lacquer&#x27;s Menu tab: films listed on the left, a menu preview over a film still in the middle, and six menu styles with color choices on the right." fetchpriority="high"></figure>
   <main class="page">
-    <p class="note">Menus are checked with the library VLC uses to play Blu-ray menus, but players differ. Burn one disc and try it on your own player before sending a run to a duplicator.</p>
+    <p class="note">Menus are checked with the library VLC uses to play Blu-ray menus, but players differ. Try one disc on your own player before sending a run to a duplicator.</p>
     <section aria-labelledby="features-title">
       <h2 id="features-title">What it does</h2>
       <dl class="features">
-        <div><dt>Menus</dt><dd>Pick a frame from the film or your poster, choose one of three styles, and name your scenes. The preview shows how the menu will look on a TV, and you can work it with the arrow keys. On the disc, Play, scene buttons, subtitles on and off, and Top Menu all work from the remote.</dd></div>
+        <div><dt>Menus</dt><dd>Choose one of six styles and drag the title and buttons where you want them. Backgrounds can move, and menus can have music. Try It puts a remote next to the preview, so you can walk through the menu before you encode. Save a design and use it on every disc in the list.</dd></div>
+        <div><dt>Chapters</dt><dd>Mark chapters while the film plays, name them, and choose the frame each one shows on the menu. You can also import a list from Resolve, Premiere or a CSV file.</dd></div>
+        <div><dt>Extras</dt><dd>Put trailers, deleted scenes and interviews on the same disc and play them from the menu.</dd></div>
+        <div><dt>Burning (alpha)</dt><dd>Burn to BD-R or BD-RE from Lacquer, one copy or several. Lacquer reads each disc back and compares it with the image.</dd></div>
         <div><dt>Frame rates</dt><dd>Blu-ray has no 1080p at 25 or 29.97, so Lacquer carries those masters as 1080i without dropping a frame. If a format you pick would drop frames, it tells you.</dd></div>
-        <div><dt>Audio</dt><dd>A 5.1 track is used as is. Six separate mono tracks from Resolve or Premiere are combined into 5.1, in either common channel order. Audio is AC-3, which every Blu-ray player decodes.</dd></div>
-        <div><dt>Disc size</dt><dd>Pick BD-25 or BD-50 and Lacquer sets the video bitrate from the running time. If the film won't fit, it says so before it starts encoding.</dd></div>
-        <div><dt>Subtitles and chapters</dt><dd>Add an .srt and viewers can turn the subtitles on and off. Chapter stops go every 5 or 10 minutes or wherever you list them, and each one lands on its exact frame.</dd></div>
-        <div><dt>HDR and older footage</dt><dd>HDR masters are tonemapped to standard Rec.709, SD footage gets its color converted, and interlaced sources are deinterlaced before scaling.</dd></div>
-        <div><dt>Queue and job log</dt><dd>Queue several films and leave them running. The Mac stays awake, you get a notification when they're done, and the queue is still there if you quit and come back. Stop asks before it deletes a half-made disc. Each job writes a log next to its output with every command it ran, so you can trace a problem disc. You can also run the same encodes from Terminal.</dd></div>
+        <div><dt>Audio</dt><dd>Lacquer uses a 5.1 track as is. It combines six separate mono tracks from Resolve or Premiere into 5.1, in either common channel order. Audio is AC-3, which every Blu-ray player decodes.</dd></div>
+        <div><dt>Disc size</dt><dd>Pick BD-25 or BD-50 and Lacquer sets the video bitrate from the running time. A bar shows what takes up the room. If the film won't fit, it says so before it starts encoding.</dd></div>
+        <div><dt>Subtitles</dt><dd>Add an .srt and viewers can turn the subtitles on and off.</dd></div>
+        <div><dt>HDR and older footage</dt><dd>Lacquer tonemaps HDR masters to standard Rec.709, converts color on SD footage, and deinterlaces interlaced sources before scaling.</dd></div>
+        <div><dt>Queue and job log</dt><dd>Queue several films and leave them running. The Mac stays awake, and you get a notification when they're done. The queue is still there if you quit and come back. Each job writes a log with every command it ran, so you can trace a problem disc. You can also run the same encodes from Terminal.</dd></div>
       </dl>
     </section>
     <section aria-labelledby="clips-title">
       <h2 id="clips-title">See it work</h2>
       <div class="clips one">
-        <figure><video controls muted playsinline preload="none" width="1280" height="800" poster="../assets/video/lacquer-disc.webp" aria-label="Adding a menu and starting the encode"><source src="../assets/video/lacquer-disc.mp4" type="video/mp4"></video><figcaption>Adding a menu and starting the encode</figcaption></figure>
+        <figure><video controls muted playsinline preload="none" width="1280" height="800" poster="../assets/video/lacquer-disc.webp" aria-label="Adding a menu and starting the encode, in version 0.3"><source src="../assets/video/lacquer-disc.mp4" type="video/mp4"></video><figcaption>Adding a menu and starting the encode, in version 0.3</figcaption></figure>
       </div>
     </section>
-<section aria-labelledby="gallery-title">
-      <h2 id="gallery-title">Another screenshot</h2>
-      <div class="gallery one">
-        <figure><a href="../assets/shots/lacquer-menu-1440.webp"><img src="../assets/shots/lacquer-menu-720.webp" width="720" height="464" alt="Lacquer screenshot" loading="lazy" decoding="async"></a><figcaption>The menu designer with the Full Frame style, previewed the way a TV shows it.</figcaption></figure>
+<section class="media" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">More screenshots</h2>
+      <div class="gallery">
+        <figure><a href="../assets/shots/lacquer-disc-1440.webp"><img src="../assets/shots/lacquer-disc-720.webp" width="720" height="461" alt="Lacquer screenshot" loading="lazy" decoding="async"></a><figcaption>The Disc tab shows how full the disc is and what takes up the room.</figcaption></figure>
+        <figure><a href="../assets/shots/lacquer-chapters-1440.webp"><img src="../assets/shots/lacquer-chapters-720.webp" width="720" height="461" alt="Lacquer screenshot" loading="lazy" decoding="async"></a><figcaption>Marking chapters while the film plays.</figcaption></figure>
+        <figure><a href="../assets/shots/lacquer-extras-1440.webp"><img src="../assets/shots/lacquer-extras-720.webp" width="720" height="461" alt="Lacquer screenshot" loading="lazy" decoding="async"></a><figcaption>Extras on the same disc as the film.</figcaption></figure>
+        <figure><a href="../assets/shots/lacquer-burn-1440.webp"><img src="../assets/shots/lacquer-burn-720.webp" width="720" height="461" alt="Lacquer screenshot" loading="lazy" decoding="async"></a><figcaption>Burn a Disc (alpha).</figcaption></figure>
       </div>
     </section>
 <section class="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Questions</h2>
       <div>
       <h3>What can I give it?</h3>
-      <p>A ProRes, DNxHR, H.264 or HEVC master. A 5.1 track is used as is, and six mono tracks are combined into 5.1.</p>
+      <p>A ProRes, DNxHR, H.264 or HEVC master. Lacquer uses a 5.1 track as is and combines six mono tracks into 5.1.</p>
       <h3>What does it make?</h3>
-      <p>A BDMV folder you can burn, a disc image you can upload to a duplicator, or an M2TS for Toast.</p>
+      <p>A BDMV folder, a disc image you can upload to a duplicator, or an M2TS for Toast. It can also burn a BD-R or BD-RE (alpha).</p>
       <h3>Do I need to install FFmpeg?</h3>
       <p>No. FFmpeg and tsMuxeR are built in.</p>
       </div>
@@ -83,15 +89,15 @@
       <h2 id="install-title">Install</h2>
       <div>
       <p>Open the disk image and drag Lacquer to Applications. Needs an Apple Silicon Mac with macOS 13 Ventura or later. FFmpeg and tsMuxeR are built in, so there&#x27;s nothing else to install.</p>
-      <p class="actions"><a class="button" data-app="lacquer" data-href="dmg" href="https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/Lacquer-0.3.0-arm64.dmg">Download <small><span data-app="lacquer" data-field="size">27 MB</span></small></a></p>
+      <p class="actions"><a class="button" data-app="lacquer" data-href="dmg" href="https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/Lacquer-0.5.0-arm64.dmg">Download <small><span data-app="lacquer" data-field="size">28 MB</span></small></a></p>
       <details class="tech">
         <summary>Source code and checksums</summary>
         <ul class="links">
-          <li><a data-app="lacquer" data-href="source" href="https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/Lacquer-0.3.0-source.tar.gz">Source code</a><span class="aside">GPL-3.0, 19 MB</span></li>
-          <li><a data-app="lacquer" data-href="sums" href="https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/SHA256SUMS">SHA-256 checksums</a><span class="aside">App release files</span></li>
-          <li><a data-app="lacquer" data-href="release" href="https://github.com/MIM18-code/lacquer/releases/tag/v0.3.0-beta">Release notes</a><span class="aside">On GitHub</span></li>
+          <li><a data-app="lacquer" data-href="source" href="https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/Lacquer-0.5.0-source.tar.gz">Source code</a><span class="aside">GPL-3.0, 25 MB</span></li>
+          <li><a data-app="lacquer" data-href="sums" href="https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/SHA256SUMS">SHA-256 checksums</a><span class="aside">App release files</span></li>
+          <li><a data-app="lacquer" data-href="release" href="https://github.com/MIM18-code/lacquer/releases/tag/v0.5.0-beta">Release notes</a><span class="aside">On GitHub</span></li>
         </ul>
-        <p class="hash" data-app="lacquer" data-field="sha" data-file="Lacquer-0.3.0-arm64.dmg">DMG SHA-256: 2c17d6513041c910a72966b0065d509b0e2ea6d99ee1caf65431e68ba66911ea</p>
+        <p class="hash" data-app="lacquer" data-field="sha" data-file="Lacquer-0.5.0-arm64.dmg">DMG SHA-256: 9becac0d935e49c57c8b3bf6d7a512a25c058a4613f89c7d164a7744439f07bb</p>
       </details>
       </div>
     </section>

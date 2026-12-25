@@ -31,15 +31,15 @@
     "release": "https://github.com/MIM18-code/dumptruck/releases/tag/v0.8.1-beta"
   },
   "lacquer": {
-    "version": "0.3.0 beta",
-    "size": "27 MB",
-    "dmg": "https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/Lacquer-0.3.0-arm64.dmg",
-    "dmg_file": "Lacquer-0.3.0-arm64.dmg",
-    "sha256": "2c17d6513041c910a72966b0065d509b0e2ea6d99ee1caf65431e68ba66911ea",
-    "release": "https://github.com/MIM18-code/lacquer/releases/tag/v0.3.0-beta",
-    "source": "https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/Lacquer-0.3.0-source.tar.gz",
-    "source_note": "19 MB",
-    "sums": "https://github.com/MIM18-code/lacquer/releases/download/v0.3.0-beta/SHA256SUMS"
+    "version": "0.5.0 beta",
+    "size": "28 MB",
+    "dmg": "https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/Lacquer-0.5.0-arm64.dmg",
+    "dmg_file": "Lacquer-0.5.0-arm64.dmg",
+    "sha256": "9becac0d935e49c57c8b3bf6d7a512a25c058a4613f89c7d164a7744439f07bb",
+    "release": "https://github.com/MIM18-code/lacquer/releases/tag/v0.5.0-beta",
+    "source": "https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/Lacquer-0.5.0-source.tar.gz",
+    "source_note": "25 MB",
+    "sums": "https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/SHA256SUMS"
   },
   "writers-block": {
     "version": "0.3.2 beta",
