@@ -61,9 +61,9 @@ Under Production answers in Settings > AI, point Backlot project at a Backlot pr
 
 Ask then answers production questions with that project's data. Neither app changes anything in the other's files for this.
 
-## AI users' first-use consent
+## Where your script goes
 
-The first time you use casting help, sentence completion, card summaries, or breakdown suggestions with a cloud provider (or Ollama on another machine), Cold Open asks once before sending anything. The Ask panel names the active provider in its header and the model under each answer.
+AI features send script text to the provider you choose in **Settings > AI**. Setting up a provider counts as permission, so Cold Open doesn't ask again for each feature. If you run Ollama on this Mac, your text stays there. Cold Open doesn't send script notes for casting help, sentence completion, card summaries, or breakdown suggestions. The Ask panel shows the active provider in its header and the model under each answer.
 
 ## Video walkthrough
 

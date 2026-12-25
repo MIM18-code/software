@@ -91,7 +91,7 @@ Tools > Find Rhymes for Word (or the Rhymes right panel) searches an offline rhy
 
 ## Renaming characters
 
-Script > Rename Character… lists every character with its speech count and the names that appear in action lines. Choose one, type the new name, and every cue and capitalized or title-case mention changes. Characters who only appear in action lines are also listed so you can rename them too. A character's [other names](scenes-and-views.md) and silent appearances follow the rename.
+Script > Rename Character… lists every character with its speech count and the names that appear in action lines. Choose one, type the new name, and every cue and capitalized or title-case mention changes. Characters who only appear in action lines are also listed so you can rename them too. A mention that has the new name already stays as it is: when DANA becomes Dana Reyes, a Dana Reyes in the script does not change. When she becomes Rose Reyes, a Dana Reyes becomes Rose Reyes too. A longer name that has its own cues is someone else: COP #2 stays COP #2 when COP becomes Ray. A character's [other names](scenes-and-views.md) and silent appearances follow the rename. Omitted scenes keep the old name, so rename it again if you restore one.
 
 ## Document tabs and focus
 

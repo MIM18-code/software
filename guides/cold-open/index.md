@@ -2,7 +2,7 @@
 
 Cold Open is a free, open-source screenwriting app for Apple silicon Macs (macOS 14+). It writes screenplays with Final Draft's elements and pagination, works with Final Draft and Fountain files, and shares one live script with co-writers, an iPhone and the Backlot production app.
 
-New in beta 44, Final Draft files keep [joined names](scenes-and-views.md#the-characters-panel), Table Read voices follow a character through a rename, and [co-writing](co-writing.md) keeps your text in place when several people work at once. Every co-writer should update before you share a script. Writing with someone in another city? [Watch both writers connect](co-writing.md#in-another-city-tailscale) in 48 seconds.
+In beta 45, [dictation](dictation.md) and Format Draft keep a character's full speech together, keep action out of scene headings, and don't repeat a character name already waiting for dialogue. If you co-write, every writer should be on beta 44 or later before you share a script. Writing with someone in another city? [Watch both writers connect](co-writing.md#in-another-city-tailscale) in 48 seconds.
 
 ## Pages
 
@@ -28,11 +28,11 @@ New in beta 44, Final Draft files keep [joined names](scenes-and-views.md#the-ch
 
 ## Videos
 
-The [video walkthroughs](videos/index.md) have captions and downloadable SRT files. Use the [Fountain](sample/Night-Ferry.fountain) or [tagged FDX](sample/Night-Ferry-tagged.fdx) sample to follow along.
+The [video walkthroughs](videos/index.md) have captions, downloadable SRT files and separate draft narration. Use the [Fountain](sample/Night-Ferry.fountain) or [tagged FDX](sample/Night-Ferry-tagged.fdx) sample to follow along.
 
 ## Screenshots
 
-The screenshots use a sample script. Some show an earlier version of Cold Open.
+The screenshots show the app in light mode with a sample script and were captured on 2026-11-02.
 
 ## Tell us
 
