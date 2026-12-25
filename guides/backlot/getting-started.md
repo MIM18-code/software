@@ -22,7 +22,7 @@ The app does not update itself. To update without Terminal, repeat these steps w
 
 Projects is the starting screen. On a new installation, Recent says "Nothing opened yet". Create a project or open one to start. To see what a working production looks like first, choose **Open the sample**. It is a made-up short film, and the copy is yours to change.
 
-Version 0.8.0 beta 2 includes script import and PDF output. You do not need Python, Chrome or an AI download for the steps below.
+Version 0.8.0 beta 3 includes script import and PDF output. You do not need Python, Chrome or an AI download for the steps below.
 
 ## Make an empty practice project
 

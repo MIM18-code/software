@@ -1,6 +1,6 @@
 # Backlot user guide
 
-Backlot is a Mac application for film production: script breakdown, scheduling, day out of days, budgets, cost tracking, call sheets and daily reports, all in standard printed forms. Version 0.8.0 beta 2, for Apple silicon Macs running macOS 13 or later. Backlot stores each project as a folder on the local disk, with a change journal, undo and backups.
+Backlot is a Mac application for film production: script breakdown, scheduling, day out of days, budgets, cost tracking, call sheets and daily reports, all in standard printed forms. Version 0.8.0 beta 3, for Apple silicon Macs running macOS 13 or later. Backlot stores each project as a folder on the local disk, with a change journal, undo and backups.
 
 ## Start here
 
@@ -36,4 +36,4 @@ The screenshots show the app in light mode and were captured on 2026-11-02.
 
 ## This guide and the app
 
-This guide covers Backlot 0.8.0-beta.2, including script import, PDF output and guided AI setup. Report problems on the [public Backlot issue tracker](https://github.com/MIM18-code/homebrew-backlot/issues).
+This guide covers Backlot 0.8.0-beta.3, including script import, PDF output and guided AI setup. Report problems on the [public Backlot issue tracker](https://github.com/MIM18-code/homebrew-backlot/issues).
