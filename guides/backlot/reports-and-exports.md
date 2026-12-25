@@ -6,9 +6,17 @@ The Reports view previews and saves production reports in standard printed layou
 
 ## The reports
 
-Budget topsheet and detail, cost report, budget comparison, stripboard, one-line schedule, shooting schedule, element list, day out of days, cast list, crew list, location list, shot list, production calendar, cash flow by week, deal memos, editor log, purchase orders, and petty cash reconciliation.
+Budget topsheet and detail, cost report, budget comparison, stripboard, one-line schedule, shooting schedule, breakdown sheets, element list, department list, day out of days, cast list, crew list, location list, shot list, production calendar, cash flow by week, deal memos, editor log, purchase orders, and petty cash reconciliation.
 
-Select a report to preview its printed layout before saving anything. The preview is what prints.
+Select a report to preview its printed layout before saving anything. The preview is what prints. Type in **Search reports** to find one by name or by what it holds.
+
+### Breakdown sheets
+
+One page per scene: set, page count, cast, and everything tagged in the breakdown, boxed by category. Under **Print**, choose the whole script, one shoot day or one scene. **Strip colors** tints the heading of each sheet to match its strip on the board.
+
+### Department list
+
+What each department needs ready, and when. Choose one department, such as Props or Vehicles, or print every department starting on its own page. **By shoot day** follows the board and shows when each item works next, or marks its last day. **By scene** follows the script. Unscheduled scenes appear at the end.
 
 ## Export production book
 
@@ -18,13 +26,16 @@ Export production book writes every report into one dated folder. Keep it for yo
 
 | Export | Format |
 | --- | --- |
-| Gorilla budgets and stripboards | Gorilla-compatible |
-| Budget and schedule | Movie Magic XML |
-| Written file and payroll | Transactions CSV, payroll timecard CSV |
+| Gorilla budget, stripboard and day out of days | Excel workbooks (.xlsx) |
+| Budget and schedule | XML |
+| Breakdown for Movie Magic Scheduling | Scheduling export (.sex) |
+| Written file and payroll | Transactions CSV, payroll timecard CSV (hours from each day report's [crew in and out](day-reports.md#crew-in-and-out)) |
 
 Use these exports when a line producer or accountant works in other software.
 
-The Gorilla and Movie Magic exports need a separate budget tool that does not come with Backlot. In a standard install their buttons are disabled; see [Gorilla or Movie Magic export is disabled](troubleshooting.md#gorilla-or-movie-magic-export-is-disabled). The transactions and payroll timecard CSVs need nothing extra.
+**Movie Magic does not open the XML files.** Movie Magic Budgeting can save a budget as XML but cannot open one, and Movie Magic Scheduling opens its own files and imports scripts. Use the XML when another program or person asks for the figures in that format. Backlot can also read its own schedule XML back in. To get a breakdown into Movie Magic Scheduling, use the [scheduling export](how-do-i.md#get-a-breakdown-into-movie-magic-scheduling).
+
+The Gorilla and XML exports need a separate budget tool that does not come with Backlot. In a standard install their buttons are disabled; see [Gorilla or XML export is disabled](troubleshooting.md#gorilla-or-xml-export-is-disabled). The scheduling export and the transactions and payroll timecard CSVs need nothing extra.
 
 ## Script imports and the Cold Open handoff
 

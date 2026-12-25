@@ -31,6 +31,7 @@ STILLS = [
     ("cold-open", "breakdown", "guides/cold-open/images/panel-breakdown.png"),
     ("cold-open", "revisions", "guides/cold-open/images/cmd-revisions.newSet.png"),
     ("cold-open", "dictation", "guides/cold-open/images/panel-dictation.png"),
+    ("backlot", "", "guides/backlot/images/stripboard.png"),
     ("backlot", "budget", "guides/backlot/images/budget.png"),
     ("backlot", "breakdown", "guides/backlot/images/breakdown-stripboard.png"),
     ("backlot", "call-sheets", "guides/backlot/images/call-sheets.png"),
@@ -43,9 +44,9 @@ CLIPS = [
     ("cold-open", "dictation", "guides/cold-open/videos/format-draft-dictation.mp4", 40),
     ("cold-open", "breakdown", "guides/cold-open/videos/breakdown-to-backlot.mp4", 30),
     ("cold-open", "movie-magic", "guides/cold-open/videos/movie-magic-export.mp4", 30),
-    ("backlot", "import", "guides/backlot/videos/import-tagged-script.mp4", 40),
+    ("backlot", "import", "guides/backlot/videos/import-tagged-script.mp4", 30),
     ("backlot", "schedule", "guides/backlot/videos/building-a-schedule.mp4", 24),
-    ("backlot", "call-sheets", "guides/backlot/videos/call-sheets.mp4", 40),
+    ("backlot", "call-sheets", "guides/backlot/videos/call-sheets.mp4", 32),
 ]
 
 

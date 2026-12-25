@@ -1,15 +1,7 @@
-Import a tagged screenplay.
-
-Open the Night Ferry sample project.
-
-Open Breakdown to view scenes and elements.
-
-Choose Import FDX and select the tagged screenplay.
-
-Review how incoming scenes and existing scenes match.
-
-Review cast changes and absent scenes before continuing.
-
-Confirm the import to apply the reviewed changes.
-
-Review the imported scene and tags in Breakdown.
+A new project, open on Breakdown.
+Choose Import script and pick a tagged Final Draft file.
+The review lists the new scenes, the cast and the tags.
+Nothing changes until you confirm.
+The tags are on each scene’s breakdown sheet, by category.
+The same words are marked in the script beside it.
+To add something the script missed, type a letter for the category and a name.

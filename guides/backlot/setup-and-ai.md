@@ -12,10 +12,10 @@ You only set up the optional features you use. A warning about one missing tool 
 | AI suggestions | A working local model, a ChatGPT connection with plan usage, or a supported API key | No |
 | Script import, tagged FDX export and actor sides | Built into Backlot | No extra setup |
 | Saving PDFs and issuing call sheets | Built into Backlot | No extra setup |
-| Gorilla and Movie Magic interchange files | Separate budget-export tools not included in the current installer | No |
+| Gorilla workbooks, budget XML and schedule XML | Separate budget-export tools not included in the current installer | No |
 | In-app call-sheet email and receipt confirmations | An email service and a configured confirmation site | No |
 
-Backlot includes script import, tagged FDX export, sides and PDF output. Gorilla and Movie Magic budget and schedule exports need separate tools, and their buttons stay disabled without them. AI setup does not install those tools.
+Backlot includes script import, tagged FDX export, sides and PDF output. Gorilla workbooks and the budget and schedule XML files need separate tools, and their buttons stay disabled without them. AI setup does not install those tools.
 
 ## Choose whether you want AI
 
@@ -44,7 +44,7 @@ Older beta 7 installations have earlier provider settings and no Set up AI… bu
 3. If already signed in, click Use ChatGPT. Choose an available model when prompted. Backlot can reuse an existing model choice if it is still available.
 4. Wait for ChatGPT is ready, then click Done.
 
-If the browser sign-in is cancelled, return to the sheet and try Continue with ChatGPT again. If it still says it is waiting, click Cancel sign-in first. If the account offers no models, click Try again; if the list remains empty, close the sheet and continue without AI or choose another provider. Project editing does not depend on completing this sign-in.
+If the browser sign-in is canceled, return to the sheet and try Continue with ChatGPT again. If it still says it is waiting, click Cancel sign-in first. If the account offers no models, click Try again; if the list remains empty, close the sheet and continue without AI or choose another provider. Project editing does not depend on completing this sign-in.
 
 ### Run AI on this Mac
 

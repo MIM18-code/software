@@ -1,17 +1,9 @@
-Your first Backlot project: step-by-step screens.
-
-Step-by-step screens: start on Projects and choose New project.
-
-Choose a folder, enter a title, and keep or change the project file path.
-
-Leave optional technical fields blank to create an empty project.
-
-In Breakdown, add a scene manually if you want to start without a script.
-
-Or choose Import FDX and select a Final Draft or Fountain screenplay.
-
-The bundled reader imports scenes. This screen shows the imported sample.
-
-Select an imported scene and use Read scene to check its screenplay text.
-
-AI is optional. Beta 8 needs no external script reader or Chrome for import.
+Backlot opens on Projects. Choose New project to start.
+Enter a title.
+Choose the folder that will hold the project.
+Create opens an empty Stripboard.
+Choose Import script and pick a Final Draft or Fountain file.
+Check the scenes, lengths and cast before anything is added.
+Confirm import adds them to the project.
+In Breakdown, each scene has its script beside it.
+Importing a script and making PDFs need no other app. AI is optional.

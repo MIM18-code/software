@@ -4,21 +4,46 @@
 <p><img src="images/stripboard.png" alt="Scenes and day breaks on the stripboard"></p>
 <p>The stripboard is the shooting order: scenes as strips, arranged into days. (<code>⌘2</code>)</p>
 <h2 id="reading-the-board">Reading the board</h2>
-<p>Strips show their scene number, INT or EXT, set, time of day, cast, location and page eighths. Backlot colors strips by interior or exterior and day or night, using standard paper stripboard colors: INT day, EXT day, INT night, EXT night.</p>
-<p>Page lengths are in eighths. A day break ends the day above it and shows that day&#39;s totals in pages and cast. Unscheduled scenes wait in the left column until you drag them onto the board.</p>
+<p>Strips show their scene number, INT or EXT, set, time of day, cast, location and page eighths. Backlot colors strips by interior or exterior and day or night, using standard paper stripboard colors: INT day, EXT day, INT night, EXT night, with purple for dusk and dawn. The Board menu says what each color means.</p>
+<p>To change those colors, choose Strip colors in the Board menu and pick from the strip stock list. The colors are saved with the project, and the printed stripboard and cut strips use them too. Any set given its own color in the scene inspector keeps that color.</p>
+<p>Page lengths are in eighths. A day break ends the day above it and shows that day&#39;s date, scenes, call times, cast and pages. When more cast are called than fit on the row, it ends with a count such as +3. Point at the count, or open the strip, to see everyone.</p>
+<p>Comfortable shows each strip with its synopsis on a second line. Compact puts everything on one line, so two or three shoot days fit on the screen. Backlot remembers your choice on this Mac.</p>
+<h2 id="find-a-day">Find a day</h2>
+<p>Type a day number or a date in the Day field above the board and press Enter. <code>3/20</code>, <code>Mar 20</code> and <code>2027-03-20</code> all work. If nothing shoots on that date, Backlot takes you to the next shoot day and says so. Previous and Next step one day at a time, and so do <code>[</code> and <code>]</code>.</p>
+<h2 id="find-a-strip">Find a strip</h2>
+<p>Press <code>⌘F</code>, or click the search field above the board, and type a scene number, set, cast name, location or words from the synopsis. Matching strips stay bright and the rest fade. Enter goes to the next match, <code>⇧Enter</code> goes to the previous match, and Esc clears the search while keeping you on that strip.</p>
+<p>Several words narrow the search: <code>church night ext</code> finds the night exteriors at the church. <code>12</code> finds scenes 12 and 12A but not 112, and <code>#5</code> finds everything cast member 5 is in. Matches that are not on the board are counted as unscheduled.</p>
+<h2 id="unscheduled-scenes">Unscheduled scenes</h2>
+<p>Scenes that are not on the board wait in the panel on the left. The Unscheduled button shows how many there are and opens or closes the panel. Drag a scene from the panel to the board, or drag a strip onto the panel or the button to take it off the board.</p>
 <h2 id="arrange-the-board">Arrange the board</h2>
 <ol>
 <li>Drag strips into shooting order, or select several and move them together.</li>
-<li>Insert day breaks between scenes to close a day. Use End day on a strip or insert a day break where the shooting day ends.</li>
-<li><code>⌥↑</code> and <code>⌥↓</code> move the focused strip (or banner or day break).</li>
-<li>Enter opens the strip inspector; Esc closes it.</li>
-<li>Enter on an unscheduled scene boards it.</li>
+<li>Point at a strip and choose End day to close the day after it. Day break at the top of the view does the same after the selected strip, or at the end of the board when nothing is selected.</li>
+<li>Choose Banner to add a non-scene row, such as a meal or a company move. Its color and Remove banner are in the Banner menu on the row.</li>
+<li><code>↑</code> and <code>↓</code> go from row to row. <code>⌥↑</code> and <code>⌥↓</code> move the focused strip, banner or day break.</li>
+<li>Enter opens the scene inspector; Esc closes it.</li>
+<li>Enter on an unscheduled scene adds it to the end of the board.</li>
 </ol>
-<p>Backlot warns when a cast member is double-booked across units.</p>
+<p>Backlot warns when a cast member is double-booked across units. The day break shows the conflict or conflict count, and the day&#39;s panel lists each one.</p>
+<h2 id="move-a-whole-day">Move a whole day</h2>
+<ol>
+<li>Click a day break to select its day. <code>⌘</code>-click adds another day, and <code>⇧</code>-click selects every day between.</li>
+<li>Drag any row of the day to its new place. It lands between days, never in the middle of one.</li>
+<li>Or press <code>⌥↑</code> or <code>⌥↓</code> on the day break, or choose Move day in the panel on the right.</li>
+</ol>
+<p>The panel also shows the day&#39;s cast, call times, locations, sets and conflicts. The whole move is one undo.</p>
+<p>To keep the order and change the dates instead, choose Change dates from here in the same panel. It moves the day and every day after it earlier or later by a number of working days.</p>
+<h2 id="estimated-time">Estimated time</h2>
+<p>In the scene inspector, enter how long a scene should take to shoot under Est. time: <code>90</code>, <code>1:30</code> or <code>1h 30m</code>. Once one scene has an estimate, the board shows a column for it, and each day break totals that day. A plus after a day&#39;s total means some of its scenes have no estimate yet.</p>
+<p>A scene shot over several days splits its estimate across those days by page count. To give one day its own estimate, open that day under On the board in the inspector and fill in Est. time on this day. A pickup has no estimate until you give it one there.</p>
+<p>Splitting a scene divides its estimate between the two parts by page count. A day with its own estimate keeps the share for its remaining pages, and a pickup&#39;s estimate stays as it is. If the scene has no estimate, the new part has none either and each day keeps its own.</p>
+<p>Backlot measures a day from its call to its estimated wrap in Day details, or 12 hours if those are blank. When the scene estimates add up to more, the day break shows how far over they run. It is only a note, and Backlot does not block or move anything.</p>
+<p>The one-line schedule and the shooting schedule print the estimates once a scene has one.</p>
 <h2 id="sort-board">Sort board</h2>
 <p>Sort board groups scenes by location, set and time of day against a page target. Review the result before accepting: location availability, company moves and night shoots matter, so treat the sort as a starting draft, not a schedule. Backlot asks you to confirm the sort before applying it.</p>
 <h2 id="boards-and-units">Boards and units</h2>
-<p>The Board menu at the top of the view shows the active board. Sheets, schedule, DOOD and call sheets all read it.</p>
+<p>The Board menu at the top of the view shows the active board and lets you switch, add, rename or delete boards. Sheets, schedule, DOOD and call sheets all read the active board. The start date, the work week, days off, Sort board, Strip colors and Import schedule are in the same menu.</p>
+<p>Unit, call times, meals and company moves for one day are in the Day menu on its day break. Click the date on a day break to pin that day to a date.</p>
 <h2 id="video-walkthrough">Video walkthrough</h2>
 <p><a href="videos/building-a-schedule.mp4">Build a shooting schedule</a> · <a href="videos/building-a-schedule.srt">Captions</a>. See <a href="videos/index.html">video notes and draft narration</a>.</p>
 <footer>MindInMotion LLC. Beta software; the guide identifies differences between released and newer screens. <a href="LICENSE.txt">Guide license</a>.</footer></main></div></body></html>

@@ -9,9 +9,20 @@ People (`⌘7`) holds contacts, cast, crew and locations. The DOOD (`⌘6`) is t
 **Cast** lists roles from the script. **Contacts** holds real people, including actors, crew and vendors. After importing a script you can have four roles and no actors assigned yet.
 
 1. Open **Cast** and select a role. Choose **Add actor** to make a new contact with the role already selected. If the actor is in Contacts, choose **Use existing contact**. This list excludes people who already play a role or appear on a crew list. You can also choose a role under **Plays** on a contact.
-2. For crew and vendors, choose **+ Contact** and leave **Plays** at **Crew or other contact** if the menu appears. Add a position, department and contact details.
-3. In **Locations**, check which sets use each shooting location. Add the address, parking instructions and nearest emergency room.
+2. For crew and vendors, open **Contacts**, choose **Add contact** and leave **Plays** at **Not cast**. Add a role, department and contact details.
+3. In **Locations**, check which sets use each shooting location. Add the address, parking instructions and nearest emergency room. Paste a map link or type the coordinates so the [call sheet](call-sheets.md#sunrise-and-sunset) can calculate sunrise and sunset. Set the **Time zone** if the location is in a different time zone from your Mac.
 4. Review the actor's deal and employment dates. Assigned actors appear on [call sheets](call-sheets.md) for their scenes.
+
+### Import a crew list
+
+If the crew is already in a spreadsheet, bring everybody in at once.
+
+1. Choose **People tools > Import crew list…**, then **Choose a CSV file…**. Excel, Numbers and Google Sheets can all export a CSV. You can also copy the rows in the spreadsheet and paste them.
+2. Backlot reads the headings and works out which column is which. If a column is wrong, open **Columns** and change it.
+3. Check the list. **New** people are added. **Changed** people are already in Contacts and get the details shown. Rows under **Look at these** need your decision, for example when a name matches but the phone number doesn't, or when a new name has the phone number or email of somebody already in Contacts. Backlot adds that new name as another person unless you choose **Update**. If a role in the file already has an actor, Backlot imports the person without that role and notes it in the list.
+4. Choose **Import**. It is one change, so `⌘Z` takes the whole list back out.
+
+Contacts prints as the crew list from [Reports](reports-and-exports.md), grouped by department in call sheet order.
 
 ## DOOD
 

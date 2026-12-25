@@ -1,6 +1,6 @@
 # Backlot user guide
 
-Backlot is a Mac application for film production: script breakdown, scheduling, day out of days, budgets, cost tracking, call sheets and daily reports, all in standard printed forms. Version 0.7.0 beta 12, for Apple silicon Macs running macOS 13 or later. Backlot stores each project as a folder on the local disk, with a change journal, undo and backups.
+Backlot is a Mac application for film production: script breakdown, scheduling, day out of days, budgets, cost tracking, call sheets and daily reports, all in standard printed forms. Version 0.8.0 beta 2, for Apple silicon Macs running macOS 13 or later. Backlot stores each project as a folder on the local disk, with a change journal, undo and backups.
 
 ## Start here
 
@@ -15,7 +15,7 @@ New to Backlot? [Install it and make an empty practice project](getting-started.
 | [Breakdown](breakdown.md) | Import a script and tag its elements by category. |
 | [Stripboard](stripboard.md) | Shooting order, day breaks, the strip colors, Sort board. |
 | [Calendar](calendar.md) | Give the board its dates. |
-| [Budget and costs](budget-and-costs.md) | Accounts and lines, globals, alternatives, actuals and EFC, purchase orders and petty cash. |
+| [Budget and costs](budget-and-costs.md) | Accounts and lines, spreadsheet import, globals, alternatives, actuals and final cost, purchase orders and petty cash. |
 | [People and the DOOD](people-and-dood.md) | Contacts, cast links, deal memos, and the day out of days. |
 | [Call sheets](call-sheets.md) | Draft, issue, distribute, confirm, correct. |
 | [Day reports](day-reports.md) | Pages shot, times, incidents, photos. |
@@ -23,7 +23,7 @@ New to Backlot? [Install it and make an empty practice project](getting-started.
 | [Script import, revisions, and live script](script-import-and-revisions.md) | FDX and Fountain import, revised-draft reviews, following a Cold Open draft. |
 | [Projects, backups, and sending a copy](projects-and-sending.md) | The journal, undo, backups, and the `.backlot` file. |
 | [Sharing a project](sharing.md) | Let someone work in your project from their own Mac: invite, join, roles, sending to crew from a shared copy, stopping and revoking. |
-| [How do I…?](how-do-i.md) | Short recipes: import and schedule, Movie Magic export, call sheets, live script. |
+| [How do I…?](how-do-i.md) | Short recipes: import and schedule, a breakdown for Movie Magic Scheduling, call sheets, live script. |
 | [Troubleshooting](troubleshooting.md) | Totals, import, PDF output, delivery and providers. |
 
 ## Videos
@@ -36,4 +36,4 @@ The screenshots show the app in light mode and were captured on 2026-11-02.
 
 ## This guide and the app
 
-This guide covers Backlot 0.7.0-beta.12, including script import, PDF output and guided AI setup. Report problems on the [public Backlot issue tracker](https://github.com/MIM18-code/homebrew-backlot/issues).
+This guide covers Backlot 0.8.0-beta.2, including script import, PDF output and guided AI setup. Report problems on the [public Backlot issue tracker](https://github.com/MIM18-code/homebrew-backlot/issues).
