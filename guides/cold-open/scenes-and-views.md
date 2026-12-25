@@ -4,7 +4,7 @@ The left sidebar lists your scenes and your characters. Five more views let you 
 
 ## The scene navigator
 
-View > Left Sidebar > Scenes toggles it; View > Toggle Left Sidebar (`⌘⌥S`) hides and shows the whole sidebar.
+View > Left Sidebar > Scenes toggles it; View > Toggle Left Sidebar (`⌘⌥S`) hides and shows the whole sidebar. In a blank new script, the sidebar lists your recent scripts. The Scenes and Characters tabs appear when you start writing.
 
 The list shows every scene with its number, its length in page eighths, and totals ("6 scenes · 2 1/8 pp"). Selecting a scene jumps the editor to it.
 
