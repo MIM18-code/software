@@ -8,8 +8,8 @@ Sharing is not the same as Send a Copy. Send a Copy hands someone a separate fil
 
 ## Before you start
 
-- Both Macs need the same Backlot release.
-- Both Macs need to be on the same Wi-Fi or wired network, or both signed in to the same Tailscale network.
+- Both Macs need the same Backlot release. If they differ, the guest's window says so, and some changes can't be saved until both are updated.
+- Both Macs need to be on the same Wi-Fi or wired network, or connected through Tailscale. With separate Tailscale accounts, the host shares their Mac from the Tailscale Machines page and the guest accepts with their own account.
 - The host's Backlot has to be open on the project, and the host's Mac awake. Guests can reach the project only then.
 - Whoever you invite can see everything in the project, including the budget and contacts' phone numbers and emails. Backlot has no role that hides the budget.
 
@@ -23,24 +23,24 @@ Sharing is not the same as Send a Copy. Send a Copy hands someone a separate fil
 
 "Keep this Mac awake while sharing" is checked by default. Closing the lid still puts the Mac to sleep, and guests lose the connection until it wakes.
 
-The panel shows a plain-English readiness line ("Ready for teammates on the same Wi-Fi" or "Ready for teammates on your Wi-Fi or working remotely with Tailscale") and an expandable guide for sharing across different locations with Tailscale. Exact network addresses and the Port setting live under **Network & advanced settings** at the bottom of the panel (leave the Port as-is unless another app uses it).
+The panel shows a plain-English readiness line ("Ready for teammates on the same Wi-Fi" or "Ready for teammates on your Wi-Fi or working remotely with Tailscale") and an expandable guide for sharing across different locations with Tailscale. The guide says who does each step, and names the people who have already connected and can skip it. Exact network addresses and the Port setting live under **Network & advanced settings** at the bottom of the panel (leave the Port as-is unless another app uses it).
 
 Sharing stays on for that project. When you open the same project in Backlot again, sharing resumes.
 
 ## Invite someone (host)
 
 1. In the Sharing panel, type the person's name under "Their name".
-2. Choose their Access: "Can edit" or "Can view".
+2. Choose their Access: "Can edit" or "Can view". The panel explains what each level allows. Both can see everything in the project, including the budget, pay rates, cast deals, contact details, incident reports and attached files such as signed forms. Backlot has no access level that hides any of it, so only invite people who should see all of it.
 3. Choose Create Invite.
 4. Choose Copy Invite and send the text to that person yourself, by Messages or email.
 
-The invite works once, on the first Mac that uses it, and expires in 72 hours. Backlot shows it once. After you leave the panel, you cannot read it again, so create a new one if you lose it. Until it is used, the person's row says "Invite not used yet" and when it expires. Choose Revoke… on that row to cancel it.
+The invite works once, on the first device that uses it, and expires in 72 hours. Backlot shows it once. After you leave the panel, you cannot read it again, so create a new one if you lose it. Until it is used, the person's row says "Invite not used yet" and when it expires. Choose Revoke… on that row to cancel it.
 
 Each person you have invited has a row with the access menu, Rename… and Revoke…. Under each Can edit person is a "Can send to crew" checkbox, covered below.
 
 ## Join a shared project (guest)
 
-1. Click the link in the invite. Or choose File > Join Shared Project…, paste the whole invite message and choose Continue.
+1. Click the link in the invite. Or choose File > Join Shared Project…, paste the whole invite message and choose Continue. If you paste a Cold Open script invite, a Tailscale link or part of an invite, Backlot tells you what it is and what to do next.
 2. Backlot shows who the invite is from and which access it gives (expand **Connection details** if you want to check the exact network addresses and port first). Nothing has connected yet. If you did not expect this invite, choose Cancel.
 3. Choose Join. Backlot says "Connecting to Dana Ruiz's Mac…" and opens the project in your window.
 
@@ -54,11 +54,11 @@ Your code appears in the top bar menu: "Your code with Dana Ruiz: 482 913". The 
 
 ## What you can do as a guest
 
-- **Can view.** You can look at everything and open report previews. Controls that change the project are disabled, and the top says "You can view this project. Ask Dana Ruiz for edit access to make changes."
+- **Can view.** You can look at everything, the budget and contact details included, and open report previews. Controls that change the project are disabled, and the top says "You can view this project. Ask Dana Ruiz for edit access to make changes."
 - **Can edit.** You can change the board, breakdown, budget, people, locations, call sheet drafts and day reports. You can add and delete attachments. You can issue a call sheet.
 - **Can edit with "Can send to crew".** You can also email call sheets and daily reports, remind people, text crew and sync confirmations.
 
-Your changes show on Dana's screen within about a second. Dana sees a notice such as "Sam Okafor: Move scene 12 to Day 2", and History lists the change under your name with "· remote". You see Dana's changes the same way.
+Your changes show on Dana's screen within about a second. Dana sees a notice such as "Sam Okafor: Move scene 12 to Day 2", and History lists the change under your name with "remote". You see Dana's changes the same way.
 
 ⌘Z undoes your own latest change, and nothing else. It never undoes Dana's or another guest's. If someone changed the same items afterwards, Backlot says who and refuses. If you have nothing to undo, it says "You have nothing of your own to undo."
 
@@ -71,12 +71,12 @@ If the host changes your access while you work, you see "Dana Ruiz changed your 
 You need Can edit and "Can send to crew". If sending is off, the Send, Remind and Text controls are disabled with "Dana Ruiz has turned off sending to crew for you. Ask Dana Ruiz to send it, or to turn it back on."
 
 1. Open Call sheets and choose the day. Choose Issue PDF if the sheet is not issued yet. You get "Issued Day 4, issue 3." with Open PDF.
-2. In the Distribute panel, tick the recipients. The list shows only the people the call sheet calls. You cannot add anyone else or type an address.
+2. In the Distribute panel, select the recipients. The list shows only the people the call sheet calls. You cannot add anyone else or type an address.
 3. Add an optional note under "Note at the top of the email (optional)". The crew read it as "Note from Sam Okafor."
 4. Choose Send to 28. A confirm names the mail account: "Each person gets the PDF and a one-tap confirmation link, from office@lanternroad.example (Dana Ruiz's account). Dana Ruiz gets a notice that you sent it." Choose Send.
 5. The panel shows "Sending… 12 of 28" and a Stop button. At the end you get a notice such as "Sent to 26, 2 skipped".
 
-The email goes out from Dana's mail account, run by Dana's Mac. Phone pages go to Dana's confirm site. Texts are different: Text the crew opens Messages on your own Mac and the texts come from your own number. The confirm says so.
+The email goes out from Dana's mail account, run by Dana's Mac. Phone pages go to Dana's confirm site. Texts are different: choose Text, then Open in Messages or Text each person. Messages opens on your own Mac and the texts come from your own number. The confirm says so.
 
 Daily reports work the same way. Choose Send… on the day report, pick "Producers and department heads" or "Everyone with an email", and confirm.
 
@@ -88,9 +88,9 @@ Backlot limits what one guest can send: one send at a time, 12 sends and 10 issu
 
 ### What the host sees
 
-Dana gets a notification and a notice in Backlot when your send starts, with a Stop button: "Sam Okafor is sending the Day 4 call sheet" with "Issue 2 to 28 people from office@lanternroad.example. Open Backlot to stop it." When it ends: "Sam Okafor sent the Day 4 call sheet", with how many it reached and how many were skipped. If you entered or changed a recipient's address in the last week, the end notice names that person. History lists each delivery under your name.
+Dana gets a Mac notification and a notice in Backlot when your send starts, with a Stop button: "Sam Okafor is sending the Day 4 call sheet" with "Issue 2 to 28 people from office@lanternroad.example. Open Backlot to stop it." When it ends: "Sam Okafor sent the Day 4 call sheet", with how many it reached and how many were skipped. If you entered or changed a recipient's address in the last week, the end notice names that person. History lists each delivery under your name.
 
-Dana can also stop your send. Then you see "Dana Ruiz stopped your send of the Day 4 call sheet after 12 of 28. The other 16 haven't been sent it."
+Dana can also stop your send. Then you see "Dana Ruiz stopped your send of the Day 4 call sheet after 12 of 28. The other 16 weren't sent it."
 
 ## When the host's Mac goes away
 
@@ -106,7 +106,7 @@ A change that was being saved when the connection dropped shows "The connection 
 
 **Host: revoke.** Choose Revoke… on the person's row and confirm: "Stop sharing with Sam Okafor?" Revoke ends their access for good. Their Backlot disconnects now and cannot reconnect. To work with them again, send a new invite. A send they have running stops after the current email.
 
-**Host: change access.** Use the access menu on the row to switch between Can edit and Can view, or tick or clear "Can send to crew". Clearing it while the person is sending asks "Turn off sending and stop it after the current email?"
+**Host: change access.** Use the access menu on the row to switch between Can edit and Can view, or check or clear "Can send to crew". Clearing it while the person is sending asks "Turn off sending and stop it after the current email?"
 
 **Guest: revoked.** Your window shows "Dana Ruiz stopped sharing “Lantern Road” with you." Choose Back to Home.
 

@@ -4,24 +4,24 @@
 <h2 id="unexpected-totals">Unexpected totals</h2>
 <ol>
 <li>Check which board is active: the Board menu at the top of the Stripboard.</li>
-<li>Check which budget alternative is active: Budget view &gt; Budget administration and alternatives. The active one is marked.</li>
+<li>Check which budget alternative is active: its name is beside the Budget title. Choose the name to see them all, each with its total.</li>
 <li>Budget lines do not read the board&#39;s day count; they use the Shoot days global. The Mismatches row in the Budget view says when that global or a day-priced line disagrees with the board.</li>
 <li>For dated fringes, the board&#39;s dates decide how much of the fringe is charged, so fixing the Calendar can fix the fringe math.</li>
-<li>Actuals and estimated final cost overrides are the same in every alternative: switching alternatives changes budget figures, never what was spent.</li>
+<li>Actuals and final costs set by hand are the same in every alternative: switching alternatives changes budget figures, never what was spent.</li>
 </ol>
 <h2 id="an-older-version-reports-missing-tools">An older version reports missing tools</h2>
-<p>Beta 8 includes FDX/Fountain reading, tagged FDX export, actor sides and desktop PDF output. Update an older Backlot if script import asks for a Python reader or desktop PDF output asks for Chrome. Gorilla/Movie Magic budget interchange remains separate and is disabled when unavailable.</p>
+<p>Beta 8 includes FDX/Fountain reading, tagged FDX export, actor sides and desktop PDF output. Update an older Backlot if script import asks for a Python reader or desktop PDF output asks for Chrome. Gorilla workbooks, budget XML and schedule XML exports remain separate and are disabled when unavailable.</p>
 <h2 id="a-project-will-not-create">A project will not create</h2>
 <p>If <strong>Create</strong> is disabled, enter a title. Leave <strong>Advanced</strong> closed unless you need company details, budget files or a custom project file. Backlot asks where to save the project if you haven’t picked a folder yet.</p>
 <p>If a folder with the same name already exists, your form stays open. Click <strong>Create</strong> again to accept the suggested folder name, or use <strong>Choose folder</strong> to save elsewhere. A custom project file in Advanced overrides the suggested folder. Clear that field to return to the automatic folder name.</p>
-<p>To reopen the existing project instead, click <strong>Cancel</strong> and choose it under Recent, or use <strong>Open file…</strong> to select its project file.</p>
+<p>To reopen the existing project instead, click <strong>Cancel</strong> and choose it under Recent, or use <strong>Open project…</strong> to select its folder.</p>
 <h2 id="reports-will-not-save-as-pdf">Reports will not save as PDF</h2>
 <p>PDF output is built into the Mac app. Keep the project open, retry Save PDF or Issue, and report the exact message if it fails. An issue that fails to produce its PDF remains a draft. Only a separately launched background service still needs Chrome. The Mac app does not.</p>
 <h2 id="script-import-fails">Script import fails</h2>
-<p>Backlot previews a script before importing scenes. If you cancel the preview during project creation, the new project stays open. Choose <strong>Review attached script</strong> in Breakdown to try again. If the file cannot be read, keep the original and use <strong>Import script</strong> to choose another Final Draft or Fountain file. Report a valid file that fails.</p>
+<p>Backlot previews a script before importing scenes. If you cancel the preview during project creation, the new project stays open. Choose <strong>Review attached script</strong> in Breakdown to try again. If the file cannot be read, keep the original and use <strong>Script &gt; Import script…</strong> in Breakdown to choose another Final Draft or Fountain file. Report a valid file that fails.</p>
 <p>If an older app reports a missing screenwriting bridge or Python interpreter, update Backlot. You do not need to install any developer code to import scripts.</p>
-<h2 id="gorilla-or-movie-magic-export-is-disabled">Gorilla or Movie Magic export is disabled</h2>
-<p>These budget and schedule formats need a separate export tool that this installer does not include. PDF reports and CSV exports still work. Signing into AI does not enable those formats.</p>
+<h2 id="gorilla-or-xml-export-is-disabled">Gorilla or XML export is disabled</h2>
+<p>Gorilla workbooks, budget XML and schedule XML need a separate export tool that this installer does not include. PDF reports and CSV exports still work. Signing into AI does not enable those formats.</p>
 <h2 id="call-sheet-delivery-looks-stuck">Call sheet delivery looks stuck</h2>
 <ol>
 <li>Open the issue&#39;s delivery history: every attempt and its outcome is listed.</li>
@@ -45,9 +45,9 @@
 </ol>
 <p>For help with invites, access or revoking a device, see <a href="sharing.html">Sharing a project</a>.</p>
 <h2 id="union-status-changed-after-project-start">Union status changed after project start</h2>
-<p>There is nothing to recalculate. Change Union status, and the SAG agreement for a SAG-AFTRA project, in the Parameters row of the Budget view. The DOOD and the agreement rule checks follow the new status at once. Rates and fringes you entered on budget lines stay as they are, so review the cast lines against the new agreement.</p>
+<p>There is nothing to recalculate. Change Union status, and the SAG agreement for a SAG-AFTRA project, under Globals and settings in the Budget view. The DOOD and the agreement rule checks follow the new status at once. Rates and fringes you entered on budget lines stay as they are, so review the cast lines against the new agreement.</p>
 <h2 id="a-change-went-the-wrong-way">A change went the wrong way</h2>
-<p>Undo it in the History view (or <code>⌘Z</code> outside a text field), or restore a backup from the Home view. Both are recorded, so you can undo the undo.</p>
+<p>Undo it in the History view (or <code>⌘Z</code> outside a text field), or restore a backup from the Home view (<strong>Copies and backups</strong>). Both are recorded, so you can undo the undo.</p>
 <h2 id="ask-for-help">Ask for help</h2>
 <p>Report a problem on the <a href="https://github.com/MIM18-code/homebrew-backlot/issues">public Backlot issue tracker</a>. Include the exact message, Backlot version, macOS version and the action you tried. Describe whether you started with an empty project or opened an existing one. You can report the error without attaching your screenplay, account keys or a production project.</p>
 <footer>MindInMotion LLC. Beta software; the guide identifies differences between released and newer screens. <a href="LICENSE.txt">Guide license</a>.</footer></main></div></body></html>

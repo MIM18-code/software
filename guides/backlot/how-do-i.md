@@ -5,17 +5,30 @@ Short recipes for common jobs in Backlot.
 ## Import a tagged script and start scheduling
 
 1. Create a project or open the project you want to schedule.
-2. Open Breakdown (`⌘1`), choose **Import script** and select the tagged `.fdx` from Cold Open. Check the changes and choose **Confirm import**.
+2. Open Breakdown (`⌘1`), choose **Script > Import script…** and select the tagged `.fdx` from Cold Open. Check the changes and choose **Confirm import**.
 3. Stripboard `⌘2`: arrange the order, insert day breaks, run Sort board once as a draft.
 4. Calendar `⌘3`: set Production start to place shoot days. Drag a day within the calendar, or choose Change date, to pin a different date.
 
-## Export a breakdown to Movie Magic
+## Get a breakdown into Movie Magic Scheduling
 
-These budget and schedule formats need a separate export tool and stay disabled without it. PDF and CSV output are included.
+1. Open Reports and choose **Scheduling export (.sex)** under Courtesy exports. Backlot saves `breakdown.sex` with every active scene, its length, its cast and its elements.
+2. In Movie Magic Scheduling, import that file as a script.
 
-1. Tag the script in Cold Open and export the `.fdx` (or use Review Draft in Backlot…), or import it here.
-2. Reports view: pick the stripboard or one-line schedule export.
-3. Choose the Movie Magic XML export for the budget or the schedule, and save it for Movie Magic.
+This is the same format Final Draft calls a Scheduling Export. The format does not carry the board, shoot days, quantities or notes, so your board starts fresh in Movie Magic. Any element in a category Movie Magic lacks, such as Set or Location Details, goes under Miscellaneous.
+
+Backlot cannot save a budget that Movie Magic Budgeting opens. That program opens only its own files; the budget and schedule XML in Reports are for other uses.
+
+## Bring in a crew list from a spreadsheet
+
+1. Save the spreadsheet as CSV, or copy its rows.
+2. People (`⌘7`): choose People tools > Import crew list…, then choose the file or paste the rows.
+3. Check who is new and who changed, then choose Import.
+
+## Give a department its list
+
+1. Reports view: pick Department list.
+2. Choose the department, and By shoot day or By scene.
+3. Save PDF.
 
 ## Get a call sheet out today
 
@@ -28,19 +41,19 @@ These budget and schedule formats need a separate export tool and stay disabled 
 ## Follow a script that is being written
 
 1. Ask the writer for a read-only invite from Cold Open’s Co-writing panel.
-2. Open Breakdown (`⌘1`), choose **Watch for changes…** and paste the invite.
+2. Open Breakdown (`⌘1`), choose **Script > Watch for changes…** and paste the invite.
 3. Choose **Review changes** to check edits and affected shoot days. Backlot updates your project only when you confirm the import.
 
 ## Send the whole production to a producer
 
-1. Home > Send a copy.
+1. Home > Copies and backups > Send a copy….
 2. Send the `.backlot` file. It carries the project, history, attachments, issued sheets and reports.
 3. Tell the recipient to open it with Backlot and to change nothing while you still have your copy.
 
 ## Let someone work in my project from their Mac
 
 1. Open the project and choose File > Share Project…. Type your name, choose Save name, and turn on Sharing.
-2. Type their name under "Their name", pick Can edit or Can view, and choose Create Invite.
+2. Type their name under "Their name", pick Can edit or Can view, and choose Create Invite. Both can see everything in the project, the budget included.
 3. Choose Copy Invite and send it to them by Messages or email. It works once and expires in 72 hours.
 4. They choose File > Join Shared Project…, paste it, and choose Join. Keep Backlot open and your Mac awake while they work.
 
@@ -53,7 +66,7 @@ These budget and schedule formats need a separate export tool and stay disabled 
 ## Send a call sheet from a shared copy
 
 1. You need Can edit and "Can send to crew". Ask the host to turn it on if the Send controls are disabled.
-2. Call sheets: Issue PDF, then tick recipients in the Distribute panel and choose Send to the number shown.
+2. Call sheets: Issue PDF, then select recipients in the Distribute panel and choose Send to the number shown.
 3. Confirm. The email goes from the host's account and the host gets a notice. Choose Stop in the panel to stop it after the current email.
 
 ## Stop a guest's send, or end their access
@@ -65,7 +78,7 @@ These budget and schedule formats need a separate export tool and stay disabled 
 ## Recover yesterday's board
 
 1. History view: find the change and undo from there; or
-2. Home view: restore one of the thirty backups. Restores are journaled and undoable.
+2. Home view: Copies and backups > Restore a backup…, and choose one of the thirty backups. Restores are journaled and undoable.
 
 ## Add a fringes line that follows shoot days
 

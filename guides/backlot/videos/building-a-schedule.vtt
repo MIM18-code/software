@@ -1,29 +1,29 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:09.000
-Open the sample project and choose Stripboard.
+00:00:00.000 --> 00:00:06.769
+Import a script, and its scenes wait under Unscheduled.
 
 2
-00:00:10.036 --> 00:00:19.036
-The left column holds scenes that are not yet scheduled.
+00:00:06.849 --> 00:00:11.973
+Start with scene 1 puts the first strip on the board.
 
 3
-00:00:20.106 --> 00:00:29.106
-Choose an unscheduled scene and press Enter to add it to the board.
+00:00:12.053 --> 00:00:18.434
+Press Enter on a scene to add it after the last strip.
 
 4
-00:00:30.120 --> 00:00:39.120
-The board groups scene strips by shooting day.
+00:00:18.515 --> 00:00:23.638
+A day break ends the shoot day.
 
 5
-00:00:40.146 --> 00:00:49.146
-Add a day break to divide the schedule.
+00:00:23.718 --> 00:00:28.841
+The bar adds up the day’s scenes, cast and pages.
 
 6
-00:00:50.175 --> 00:00:59.175
-Calendar displays the schedule once a start date is set.
+00:00:28.920 --> 00:00:35.112
+In Calendar, set a production start to date the days.
 
 7
-00:01:00.206 --> 00:01:09.206
-DOOD summarizes cast and element days across the board.
+00:00:35.192 --> 00:00:40.314
+Day out of days shows who works on each day.

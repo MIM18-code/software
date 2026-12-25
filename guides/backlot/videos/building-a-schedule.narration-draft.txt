@@ -1,15 +1,7 @@
-Build a shooting schedule.
-
-Open the sample project and choose Stripboard.
-
-The left column holds scenes that are not yet scheduled.
-
-Choose an unscheduled scene and press Enter to add it to the board.
-
-The board groups scene strips by shooting day.
-
-Add a day break to divide the schedule.
-
-Calendar displays the schedule once a start date is set.
-
-DOOD summarizes cast and element days across the board.
+Import a script, and its scenes wait under Unscheduled.
+Start with scene 1 puts the first strip on the board.
+Press Enter on a scene to add it after the last strip.
+A day break ends the shoot day.
+The bar adds up the day’s scenes, cast and pages.
+In Calendar, set a production start to date the days.
+Day out of days shows who works on each day.

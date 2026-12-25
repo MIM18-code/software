@@ -20,9 +20,9 @@ The app does not update itself. To update without Terminal, repeat these steps w
 
 ![Projects on a fresh installation, with no recent projects](images/first-run-home.png)
 
-Projects is the starting screen. On a new installation, Recent says "Nothing opened yet". Create a project or open a file to start.
+Projects is the starting screen. On a new installation, Recent says "Nothing opened yet". Create a project or open one to start. To see what a working production looks like first, choose **Open the sample**. It is a made-up short film, and the copy is yours to change.
 
-Version 0.7.0 beta 12 includes script import and PDF output. You do not need Python, Chrome or an AI download for the steps below.
+Version 0.8.0 beta 2 includes script import and PDF output. You do not need Python, Chrome or an AI download for the steps below.
 
 ## Make an empty practice project
 
@@ -39,7 +39,7 @@ Keep the whole project folder when you back it up or move it. Its project file, 
 
 If you already have a screenplay, use **Choose script** in New project. Pick a Final Draft or Fountain file. Backlot suggests a title from the filename if Title is blank. Click **Create and review** to go straight to the preview. You can cancel the import and keep the project. Click **Review attached script** in Breakdown to return to the preview.
 
-For a script in Cold Open, choose **Start from Cold Open** in New project and click **Create and see steps**. Open your script in Cold Open and choose **File > Review Draft in Backlot…**. Select the project you just created, check the changes and approve the draft. To follow later edits, choose **Watch for changes…** in Breakdown and paste a read-only invite from Cold Open’s Co-writing panel.
+For a script in Cold Open, choose **Start from Cold Open** in New project and click **Create and see steps**. Open your script in Cold Open and choose **File > Review Draft in Backlot…**. Select the project you just created, check the changes and approve the draft. To follow later edits, choose **Script > Watch for changes…** in Breakdown and paste a read-only invite from Cold Open’s Co-writing panel.
 
 ## Import a screenplay
 
@@ -47,7 +47,7 @@ For a script in Cold Open, choose **Start from Cold Open** in New project and cl
 2. Choose a `.fdx` or `.fountain` screenplay. You can use the [six-scene Fountain sample](sample/Night-Ferry.fountain) or [tagged Final Draft sample](sample/Night-Ferry-tagged.fdx).
 3. Review the proposed scenes, page lengths, cast and tags. Cancel keeps the project unchanged.
 4. Click **Confirm import** when the preview matches your script. The scenes appear in Breakdown and under Unscheduled in Stripboard.
-5. Use **Read scene** to check a scene’s source text. In Stripboard, click **Start with scene 1** to schedule the opening scene, or drag a different scene onto the board.
+5. In Breakdown, each scene’s script appears beside its breakdown sheet. In Stripboard, click **Start with scene 1** to schedule the opening scene, or drag a different scene onto the board.
 
 Fountain carries no breakdown tags. Both formats work without AI or another reader. [Script import and revisions](script-import-and-revisions.md) explains revised drafts and missing-scene choices.
 
@@ -81,7 +81,7 @@ The sample scripts are fictional and can be imported directly after installing B
 | What you see | What to do |
 | --- | --- |
 | Create is unavailable | Enter a title. You can leave Union status at Unknown. |
-| The project folder already exists | Click Create again for the suggested folder or choose another location. To resume the original project, cancel and click Open file… |
+| The project folder already exists | Click Create again for the suggested folder or choose another location. To resume the original project, cancel and click Open project… |
 | A script cannot be read | Keep the original, dismiss the error and check that the file is a valid FDX or Fountain screenplay. The project is unchanged. Update an older Backlot installation if it reports a missing Python reader. |
 | An older Backlot asks for Chrome | Update to beta 8 or later, which has PDF output built in. |
 | AI is not ready | Close the AI sheet and keep working, or follow its setup and retry steps in [Setup and AI providers](setup-and-ai.md). |

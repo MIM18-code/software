@@ -3,14 +3,14 @@
 ## Unexpected totals
 
 1. Check which board is active: the Board menu at the top of the Stripboard.
-2. Check which budget alternative is active: Budget view > Budget administration and alternatives. The active one is marked.
+2. Check which budget alternative is active: its name is beside the Budget title. Choose the name to see them all, each with its total.
 3. Budget lines do not read the board's day count; they use the Shoot days global. The Mismatches row in the Budget view says when that global or a day-priced line disagrees with the board.
 4. For dated fringes, the board's dates decide how much of the fringe is charged, so fixing the Calendar can fix the fringe math.
-5. Actuals and estimated final cost overrides are the same in every alternative: switching alternatives changes budget figures, never what was spent.
+5. Actuals and final costs set by hand are the same in every alternative: switching alternatives changes budget figures, never what was spent.
 
 ## An older version reports missing tools
 
-Beta 8 includes FDX/Fountain reading, tagged FDX export, actor sides and desktop PDF output. Update an older Backlot if script import asks for a Python reader or desktop PDF output asks for Chrome. Gorilla/Movie Magic budget interchange remains separate and is disabled when unavailable.
+Beta 8 includes FDX/Fountain reading, tagged FDX export, actor sides and desktop PDF output. Update an older Backlot if script import asks for a Python reader or desktop PDF output asks for Chrome. Gorilla workbooks, budget XML and schedule XML exports remain separate and are disabled when unavailable.
 
 ## A project will not create
 
@@ -18,7 +18,7 @@ If **Create** is disabled, enter a title. Leave **Advanced** closed unless you n
 
 If a folder with the same name already exists, your form stays open. Click **Create** again to accept the suggested folder name, or use **Choose folder** to save elsewhere. A custom project file in Advanced overrides the suggested folder. Clear that field to return to the automatic folder name.
 
-To reopen the existing project instead, click **Cancel** and choose it under Recent, or use **Open file…** to select its project file.
+To reopen the existing project instead, click **Cancel** and choose it under Recent, or use **Open project…** to select its folder.
 
 ## Reports will not save as PDF
 
@@ -26,13 +26,13 @@ PDF output is built into the Mac app. Keep the project open, retry Save PDF or I
 
 ## Script import fails
 
-Backlot previews a script before importing scenes. If you cancel the preview during project creation, the new project stays open. Choose **Review attached script** in Breakdown to try again. If the file cannot be read, keep the original and use **Import script** to choose another Final Draft or Fountain file. Report a valid file that fails.
+Backlot previews a script before importing scenes. If you cancel the preview during project creation, the new project stays open. Choose **Review attached script** in Breakdown to try again. If the file cannot be read, keep the original and use **Script > Import script…** in Breakdown to choose another Final Draft or Fountain file. Report a valid file that fails.
 
 If an older app reports a missing screenwriting bridge or Python interpreter, update Backlot. You do not need to install any developer code to import scripts.
 
-## Gorilla or Movie Magic export is disabled
+## Gorilla or XML export is disabled
 
-These budget and schedule formats need a separate export tool that this installer does not include. PDF reports and CSV exports still work. Signing into AI does not enable those formats.
+Gorilla workbooks, budget XML and schedule XML need a separate export tool that this installer does not include. PDF reports and CSV exports still work. Signing into AI does not enable those formats.
 
 ## Call sheet delivery looks stuck
 
@@ -64,11 +64,11 @@ For help with invites, access or revoking a device, see [Sharing a project](shar
 
 ## Union status changed after project start
 
-There is nothing to recalculate. Change Union status, and the SAG agreement for a SAG-AFTRA project, in the Parameters row of the Budget view. The DOOD and the agreement rule checks follow the new status at once. Rates and fringes you entered on budget lines stay as they are, so review the cast lines against the new agreement.
+There is nothing to recalculate. Change Union status, and the SAG agreement for a SAG-AFTRA project, under Globals and settings in the Budget view. The DOOD and the agreement rule checks follow the new status at once. Rates and fringes you entered on budget lines stay as they are, so review the cast lines against the new agreement.
 
 ## A change went the wrong way
 
-Undo it in the History view (or `⌘Z` outside a text field), or restore a backup from the Home view. Both are recorded, so you can undo the undo.
+Undo it in the History view (or `⌘Z` outside a text field), or restore a backup from the Home view (**Copies and backups**). Both are recorded, so you can undo the undo.
 
 ## Ask for help
 

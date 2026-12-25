@@ -4,31 +4,41 @@
 <p>Import a file to work from a saved draft. If the writer uses Cold Open, they can send a draft directly or let you watch for changes as they write.</p>
 <h2 id="import-a-file">Import a file</h2>
 <ol>
-<li>Open Breakdown (<code>⌘1</code>) and choose <strong>Import script</strong>.</li>
+<li>Open Breakdown (<code>⌘1</code>) and choose <strong>Script &gt; Import script…</strong>.</li>
 <li>Select a Final Draft (<code>.fdx</code>) or Fountain (<code>.fountain</code>) file. Both readers come with Backlot. You can also <a href="getting-started.html#add-one-scene-without-importing-a-script">enter scenes by hand</a>.</li>
 <li>Check the proposed scenes, cast and page counts. A tagged Final Draft file also brings in breakdown elements such as props.</li>
 <li>Choose <strong>Confirm import</strong> to update the project.</li>
 </ol>
-<p>Dialogue cues supply cast names. NELL and NELL (V.O.) count as one character. YOUNG NELL stays separate. A speaker who also appears silently in an action line can appear in that scene’s cast.</p>
+<p>Dialogue cues supply cast names. NELL and NELL (V.O.) count as one character. YOUNG NELL stays separate, unless the writer has marked two names as one person in Cold Open.</p>
+<p>Someone can also be in a scene without a line:</p>
+<ul>
+<li>If the writer adds a character to the scene in Cold Open, they join its cast.</li>
+<li>If an action line only names someone (“Jo’s jacket hangs on the door”), Backlot asks. Check the box beside each person who is in the scene. Nobody joins a scene or a call sheet from an action line unless you check their box.</li>
+<li>If the writer marks someone as not in the scene, Backlot leaves them off and doesn’t ask.</li>
+</ul>
+<p>If two names look like one person, Backlot asks before merging them. It keeps them apart until you say yes, then remembers your choice. If you rename a role in Backlot, it also remembers the script’s name for it.</p>
+<p>A scene’s breakdown sheet lists anyone named in the script who isn’t in the cast. Click a name to add them.</p>
 <p>Backlot uses scene lengths measured by Cold Open or stored in a Final Draft file. If a file leaves lengths out or uses placeholders, Backlot marks its own estimates. A new estimate won’t replace a page count you already have.</p>
 <p>If a file won’t open, keep the original and see <a href="troubleshooting.html">Troubleshooting</a>.</p>
 <h2 id="review-a-revised-draft">Review a revised draft</h2>
-<p>Choose <strong>Import script</strong> again for a revised file. To send a draft from Cold Open, choose <strong>File &gt; Review Draft in Backlot…</strong> in Cold Open and check the project name before you approve it.</p>
+<p>Choose <strong>Script &gt; Import script…</strong> again for a revised file. To send a draft from Cold Open, choose <strong>File &gt; Review Draft in Backlot…</strong> in Cold Open and check the project name before you approve it.</p>
 <ul>
 <li>Check the matches, especially when a scene changed numbers or two scenes share a heading.</li>
 <li>Look for script edits and check the shoot days they affect. A single line can change without changing the page count. If production split the scene across days, check each day.</li>
+<li>Check cast changes. Cast members you added by hand stay, and Backlot tells you when the script drops one of them. Backlot also lists other cast members the script dropped, and removes them only if you choose <strong>Add and remove cast to match the draft</strong>, on this import or a later one. If you split the scene, Backlot removes them from every part. If you choose <strong>Leave cast unchanged</strong>, the next import offers the same cast changes again.</li>
+<li>Backlot lists any scene that moved in the script. Your shooting order, splits and day assignments don’t change.</li>
 <li>If a day already has an issued call sheet, check that copy before deciding whether to send a correction. Importing a draft never sends one.</li>
 <li>In Backlot, decide what to do with each missing scene. <strong>Keep active</strong> leaves it in the breakdown. <strong>Omit</strong> keeps its record at zero pages so you can restore it later. Scheduled scenes need a choice. If the draft reuses the number, omit the old scene or cancel and renumber it first.</li>
 </ul>
-<p>Confirm the import when the preview matches your decisions. Backlot marks changed scenes with a colored tab for the revision.</p>
+<p>Confirm the import when the preview matches your decisions. Backlot marks changed scenes with the revision’s color, and any scene you had <a href="breakdown.html#keep-track-of-what-is-done">marked broken down</a> is flagged to check again.</p>
 <h2 id="live-script">Live script</h2>
 <ol>
-<li>In Cold Open, the writer chooses <strong>File &gt; Share for Co-writing…</strong>. Under <strong>Send a script invite</strong>, they copy a <strong>Read-only invite</strong> for you.</li>
-<li>In Backlot, open <strong>Breakdown &gt; Watch for changes…</strong> and paste the invite. Writers in the session can see which scenes are scheduled and which are on a day with an issued call sheet.</li>
-<li>When the writer pauses, Backlot checks for new, missing, renumbered or retitled scenes. It also flags text edits and length changes as small as 1/8 page.</li>
+<li>In Cold Open, the writer chooses <strong>File &gt; Share for Co-writing…</strong>. Under <strong>Send a script invite</strong>, they copy a <strong>Read-only invite</strong> for you. If they are in another location, follow the <a href="https://mindinmotionsoftware.com/cold-open/#cowriting-tailscale">co-writing walkthrough</a> first: they share their Mac in Tailscale, and you accept with your own account.</li>
+<li>In Backlot, open Breakdown, choose <strong>Script &gt; Watch for changes…</strong> and paste the invite. If you paste something else, such as an editing invite, a Backlot project invite or a Tailscale link, Backlot says what it is and what to do with it. Writers in the session can see which scenes are scheduled and which are on a day with an issued call sheet.</li>
+<li>When the writer pauses, Backlot lists what an import would change: new, missing, moved, renumbered or retitled scenes, text edits, length changes as small as 1/8 page, cast, and breakdown tags. Each change names its shoot days and whether a call sheet has been issued.</li>
 <li>Choose <strong>Review changes</strong> to check a copy of the script as it stood when you clicked. You decide which changes to import. The writer can keep working.</li>
 </ol>
 <p>Backlot cannot edit the writer’s script. If the writer stops sharing, you can still review the last copy Backlot received.</p>
 <h2 id="video-walkthrough">Video walkthrough</h2>
-<p><a href="videos/import-tagged-script.mp4">Import and reconcile a tagged script</a> · <a href="videos/import-tagged-script.srt">Captions</a>. See <a href="videos/index.html">video notes and draft narration</a>.</p>
+<p><a href="videos/import-tagged-script.mp4">Import a tagged script</a> · <a href="videos/import-tagged-script.srt">Captions</a>. See <a href="videos/index.html">video notes and draft narration</a>.</p>
 <footer>MindInMotion LLC. Beta software; the guide identifies differences between released and newer screens. <a href="LICENSE.txt">Guide license</a>.</footer></main></div></body></html>

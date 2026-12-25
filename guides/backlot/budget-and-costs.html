@@ -5,24 +5,46 @@
 <p>The Budget view (<code>⌘4</code>) plans spending. The Costs view (<code>⌘5</code>) records what actually went out.</p>
 <h2 id="build-the-budget">Build the budget</h2>
 <ol>
-<li>In an empty budget, choose <strong>Preview default chart</strong> to see the account names and numbers. <strong>Add default chart</strong> creates the empty accounts. You can also add your own accounts.</li>
-<li>Choose <strong>+</strong> beside an account to add a cost. Enter a quantity, unit and rate. A line can also use an arithmetic expression.</li>
-<li>For a cost that depends on the length of the shoot, choose <strong>+ global</strong>. Backlot suggests the current number of shoot days on the board. Adjust the estimate if needed, then link the lines that use it. Changing a global recalculates every linked line.</li>
-<li>If the schedule changes, check <strong>Mismatches</strong>. Select a day count there to review the line or the Shoot days global. The board leaves your quantities and rates alone. A crew member who works through prep and wrap may need more days than the shoot.</li>
-<li>Add fringes as needed. The Parameters row holds the union status and agreement you chose when creating the project. Changing these updates the DOOD and rule checks while keeping the rates you entered.</li>
+<li>In an empty budget, choose <strong>Preview default chart</strong> to see the account names and numbers. <strong>Add default chart</strong> creates the empty accounts. If the budget is already in a spreadsheet, choose <strong>Import a spreadsheet</strong> instead.</li>
+<li>The budget opens on its topsheet, with one row for each account. Choose an account to open its lines, then choose <strong>Add line</strong> to add a cost. Enter a quantity, unit and rate. To use a formula for a line&#39;s total, choose <strong>Line details</strong>.</li>
+<li>For a cost that depends on the length of the shoot, choose <strong>Globals and settings</strong> and <strong>Add number</strong>. Backlot suggests the current number of shoot days on the board. For a rate that several lines share, such as a crew day rate, choose <strong>Add rate</strong> and type it in dollars. Then link the lines in Line details. A global number sets a line&#39;s quantity, and a global rate sets its rate. Changing a global recalculates every linked line.</li>
+<li>If the schedule changes, check <strong>Mismatches</strong>. Choose Review, then a row, to go to the line or the global. The board leaves your quantities and rates alone. A crew member who works through prep and wrap may need more days than the shoot.</li>
+<li>Fringes, contingency, sections, the union status and the agreement are in <strong>Globals and settings</strong> too. Changing the union status updates the DOOD and rule checks and keeps the rates you entered.</li>
 </ol>
-<p>Keyboard basics in the budget grid: <code>⌘Enter</code> adds a line below the current line, Enter commits and moves down, Tab moves to the next field, and <code>1,000</code> is accepted as 1000.</p>
+<p>An account&#39;s lines work like a spreadsheet. Enter saves and moves down, Tab moves to the next cell, the arrow keys move between cells, <code>⌘Enter</code> adds a line below the current line, and <code>1,000</code> is read as 1000. Hold Shift and press an arrow key, or drag, to select a block. You can copy that block into a spreadsheet, or paste a block from a spreadsheet. Backlot shows what will change before applying it.</p>
+<p><strong>Find a code, name or amount</strong> at the top looks through every line in the budget and shows the total of what it finds.</p>
+<h2 id="import-a-budget-from-a-spreadsheet">Import a budget from a spreadsheet</h2>
+<p>Backlot reads Excel workbooks (.xlsx), CSV files and tab-separated text.</p>
+<ol>
+<li>Choose <strong>Budget tools</strong> &gt; <strong>Import a spreadsheet…</strong>. An empty budget has the same button in the middle.</li>
+<li>Backlot finds the row with the headings and matches the columns. On the <strong>Columns</strong> tab, check what each column holds, and pick another sheet or heading row if the guess is wrong.</li>
+<li><strong>Accounts and lines</strong> previews the budget from your file. Backlot checks every total in the file against the lines it covers. The top of the window says whether they agree, by how much the grand total differs, and which rows to check before you import.</li>
+<li><strong>Left out</strong> lists every row Backlot could not import as written, with its amount and the reason. Backlot leaves out total rows because it calculates its own totals. A total row appears here only when its lines don&#39;t add up to it. Backlot also leaves out fringe and contingency rows because it calculates them from Globals and settings. Set those rates there.</li>
+<li>Choose <strong>Import</strong>. One undo takes the whole import back.</li>
+</ol>
+<p>Importing never overwrites an existing budget. The file opens as an alternative, next to the budget you have. Accounts and lines with the same codes stay linked to their actuals and purchase orders, and a line with posted costs stays in the budget at zero if the file leaves it out.</p>
+<p>Some files can be read two ways. Movie Magic prints a Subtotal on every line and the account&#39;s Total beside its last line, and a European file writes 1,250.50 as 1.250,50. In some files <strong>Amount</strong> is how many days or units, and in others it is what the line costs. Backlot uses the reading whose lines add up to the file&#39;s own totals, and says at the top which one that is. If the file doesn&#39;t settle it, choose on the <strong>Columns</strong> tab before you import.</p>
+<p>Where a file&#39;s total for a line is not its quantity times its rate, Backlot keeps the file&#39;s total as a flat amount and writes the quantity and rate in the line&#39;s notes. It does the same with a rate in fractions of a cent, such as 0.585 a mile.</p>
+<p><strong>Budget tools</strong> &gt; <strong>Save as a spreadsheet</strong> saves every account and line as a CSV file. You can import that file again here, or into another budget program that reads spreadsheets.</p>
 <h2 id="alternatives">Alternatives</h2>
-<p>An alternative is a full second plan. Making one copies lines and rates, never money spent. Every alternative shows the same actuals, so switching changes only the plan. Flip between alternatives to compare a five-day and a six-day shoot. The active alternative is marked; Budget administration and alternatives shows the list and switches it.</p>
+<p>An alternative is a full second plan. Making one copies lines and rates, never money spent. Every alternative shows the same actuals, so switching changes only the plan. Use one to compare a five-day and a six-day shoot.</p>
+<p>Choose <strong>Budget tools</strong> &gt; <strong>New alternative…</strong> to make the first. After that, the name beside the Budget title says which budget is open. Choose that name to see every alternative with its total and its difference from the main budget. From that menu you can open, rename or remove one. The main budget is the one you started with. While an alternative is open, a bar under the title gives the difference in total, and the topsheet and the lines show it row by row.</p>
 <p>If a project saved in an older version had separate actuals per alternative, Backlot keeps the active budget&#39;s actual when the alternatives disagreed, and the line&#39;s notes record what the others had.</p>
-<h2 id="actuals-efc-and-cents">Actuals, EFC and cents</h2>
-<p>Each line, account and section reports four figures: committed, spent, forecast and variance against budget. All amounts store in whole cents.</p>
+<h2 id="actuals-cost-to-complete-and-final-cost">Actuals, cost to complete and final cost</h2>
+<p>The topsheet gives every account its budget, actual, committed, cost to complete, final cost and variance. In an account, choose <strong>Costs so far</strong> to see the same for each line. All amounts are stored in whole cents.</p>
 <ul>
-<li>Type an actual or an estimated final cost (EFC) override on a budget line. It counts for that line&#39;s account, once for the project, in every alternative. In an alternative without that line, the actual still counts toward the account, on a row marked &quot;not in this alternative&quot;; the × on that row clears it in every alternative.</li>
+<li><strong>Actual</strong> is what has been spent. <strong>Committed</strong> is what approved purchase orders hold until they are billed or paid.</li>
+<li><strong>To complete</strong> is what is still to be spent after those two. <strong>Final cost</strong> is the three together, and <strong>variance</strong> is the budget less the final cost. A variance in red is over budget.</li>
+<li>Backlot expects a line to cost its budget, or what is already spent and committed when that is more. If you know better, choose the line&#39;s final cost, enter what is left to spend or the final cost, and give the reason. The figure gets a mark, the reason shows when you point at it, and the printed cost report lists it. <strong>Use the forecast</strong> goes back to Backlot&#39;s own figure.</li>
+<li>Type an actual on a budget line when there is no invoice for it. It counts for that line&#39;s account, once for the project, in every alternative. In an alternative without that line, the actual still counts toward the account, on a row marked &quot;not in this alternative&quot;. Clear it from that row&#39;s menu.</li>
 <li>A posted purchase order, invoice or receipt on the line replaces a typed actual with what was posted, credits included.</li>
 <li>A posted credit alone reduces the typed actual: type $500.00, post a $50.00 refund, and the line shows $450.00.</li>
 <li>Drafts and voided records change nothing.</li>
 </ul>
+<h2 id="the-cost-register">The cost register</h2>
+<p>The Costs view lists every purchase order, invoice, receipt and credit, one to a line. Choose a heading to sort by it. The search box and the lists beside it narrow the register, and the bar says how many costs match and what they come to. Choose a cost to see its full details, or point at its row for the next step, such as Approve or Pay.</p>
+<p>To approve or pay several at once, select them, or check the box in the heading to select every matching cost. <strong>Approve</strong> and <strong>Pay</strong> say how many of the selected costs they apply to, and show the total before anything changes. One undo takes it back.</p>
+<p><strong>Cost summary</strong> is the budget&#39;s topsheet again. Choose an account there to see its costs in the register.</p>
 <h2 id="purchase-orders-invoices-petty-cash">Purchase orders, invoices, petty cash</h2>
 <ol>
 <li>Raise a purchase order (New PO) to reserve a number before committing. It starts as a draft. Approve it, then Receive it when the goods or service arrive. An approved or received PO counts as committed.</li>
@@ -32,6 +54,6 @@
 <li>For petty cash, issue an envelope to a contact and reconcile it later.</li>
 </ol>
 <h2 id="which-board-am-i-looking-at">Which board am I looking at</h2>
-<p>When a total surprises you, check the active board (Board menu, Stripboard) and the active alternative (Budget administration and alternatives) before anything else. See <a href="troubleshooting.html">Troubleshooting</a>.</p>
+<p>When a total surprises you, check the active board (Board menu, Stripboard) and the active alternative (the name beside the Budget title) before anything else. See <a href="troubleshooting.html">Troubleshooting</a>.</p>
 <p><img src="images/costs.png" alt="Spending records in Costs"></p>
 <footer>MindInMotion LLC. Beta software; the guide identifies differences between released and newer screens. <a href="LICENSE.txt">Guide license</a>.</footer></main></div></body></html>

@@ -1,24 +1,52 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Breakdown · Backlot</title><link rel="icon" type="image/png" href="mindinmotion-logo.png"><link rel="stylesheet" href="guide.css"></head>
 <body><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="index.html"><img src="mindinmotion-logo.png" alt="" width="30" height="30">Backlot user guide</a><a href="https://mindinmotionsoftware.com/#backlot">Get Backlot</a><a href="https://mindinmotionsoftware.com/downloads/Backlot-user-guide.zip" download>Download complete guide</a></header><div class="layout"><nav aria-label="Guide pages"><details><summary>Guide pages</summary><ul><li><a href="index.html">Guide home</a></li><li><a aria-current="page" href="breakdown.html">Breakdown</a></li><li><a href="budget-and-costs.html">Budget and costs</a></li><li><a href="calendar.html">Calendar</a></li><li><a href="call-sheets.html">Call sheets</a></li><li><a href="day-reports.html">Day reports</a></li><li><a href="getting-started.html">Getting started with Backlot</a></li><li><a href="how-do-i.html">How do I…?</a></li><li><a href="people-and-dood.html">People and the DOOD</a></li><li><a href="projects-and-sending.html">Projects, backups, and sending a copy</a></li><li><a href="reports-and-exports.html">Reports and exports</a></li><li><a href="script-import-and-revisions.html">Script import, revisions, and live script</a></li><li><a href="setup-and-ai.html">Setup and AI providers</a></li><li><a href="sharing.html">Sharing a project</a></li><li><a href="stripboard.html">Stripboard</a></li><li><a href="troubleshooting.html">Troubleshooting Backlot</a></li><li><a href="videos/index.html">Video walkthroughs</a></li></ul></details></nav><main id="content"><h1 id="breakdown">Breakdown</h1>
-<p>Breakdown tags each scene&#39;s cast, props, vehicles, special equipment and other production elements. Backlot counts page eighths and records which characters appear in each scene. The stripboard, schedule, budget and call sheets all read from here, so tag first.</p>
-<p><img src="images/breakdown-stripboard.png" alt="Breakdown view with import"></p>
+<p>Breakdown lists what each scene needs: cast, props, vehicles, special equipment and other production elements. Backlot counts page eighths and records which characters appear in each scene. The stripboard, schedule, budget and call sheets all read from here, so tag first.</p>
+<p><img src="images/breakdown-stripboard.png" alt="A scene&#39;s breakdown sheet beside its page of the script"></p>
+<p>The left column lists each scene with its page count and element count. The open scene&#39;s breakdown sheet is in the middle, and its script is on the right.</p>
 <h2 id="bring-in-a-script">Bring in a script</h2>
 <ol>
-<li>Open Breakdown (<code>⌘1</code>) and choose <strong>Import script</strong>.</li>
+<li>Open Breakdown (<code>⌘1</code>) and choose <strong>Script &gt; Import script…</strong>.</li>
 <li>Choose a Final Draft (<code>.fdx</code>) or Fountain (<code>.fountain</code>) file. You can also <a href="getting-started.html#add-one-scene-without-importing-a-script">enter scenes by hand</a>.</li>
 <li>Check the scenes, cast and any changes to scheduled shoot days. Choose <strong>Confirm import</strong> when you’re ready. A tagged Final Draft file brings its breakdown elements with it.</li>
 </ol>
-<h2 id="tag-the-elements">Tag the elements</h2>
-<p>Each scene&#39;s elements are grouped in the standard categories: cast members, background actors, stunts, vehicles, props, special effects, wardrobe, makeup/hair, animals, music, sound, set dressing, visual effects and miscellaneous.</p>
+<h2 id="read-and-tag-a-scene">Read and tag a scene</h2>
+<p>The script beside the sheet marks every element where it appears. <strong>Show script</strong> hides the script or brings it back.</p>
 <ol>
-<li>Select a scene.</li>
-<li>Add each element the scene uses, in its category.</li>
-<li>Backlot keeps character appearances from the script&#39;s dialogue automatically.</li>
+<li>Select the words in the script, such as “brass key”.</li>
+<li>Click a category above the script, or press its letter: <code>P</code> for Props, <code>W</code> for Wardrobe, <code>V</code> for Vehicles.</li>
+<li>Backlot adds the element to the sheet and marks it in the script.</li>
 </ol>
+<p>Click an element on the sheet to see its lines in the script. Click a marked word in the script to find it on the sheet.</p>
+<p>Backlot keeps character appearances from the script’s dialogue automatically. If an action line names someone who does not speak, the sheet lists them under <strong>Named in action, no line</strong>. Click the name to add them.</p>
+<h2 id="add-elements-from-the-keyboard">Add elements from the keyboard</h2>
+<ol>
+<li>Press <code>/</code> to go to <strong>Add an element</strong>.</li>
+<li>Type the category’s letter, a space and the name: <code>p brass key</code>. You can also type the start of the category’s name and a colon: <code>ward: apron</code>.</li>
+<li>Press Enter. The category stays selected, so you can type the next prop right away. Type another letter and a space to change category, or press Delete in the empty field to clear it. Only the first letter sets the category, so <code>e C stand</code> adds “C stand” to Special Equipment. If you click a category on the sheet first, the next name goes in just as you type it.</li>
+</ol>
+<p>As you type, Backlot lists elements the production already has. Use the arrow keys and Enter to pick one, so the same prop keeps the same name in every scene.</p>
+<p><code>[</code> and <code>]</code> open the previous and next scene. Press <code>⌘/</code> for every shortcut.</p>
+<h2 id="give-an-element-a-quantity-or-a-note">Give an element a quantity or a note</h2>
+<p>Point at an element and choose <strong>Details</strong>. The quantity and note belong to this scene.</p>
+<h2 id="follow-one-element-through-the-picture">Follow one element through the picture</h2>
+<p><strong>Details</strong> also lists every scene the element is in, with its shoot days. Click a scene or a day to open it.</p>
+<ul>
+<li><strong>Name</strong> and <strong>Category</strong> change the element in every scene at once.</li>
+<li><strong>Add to scenes</strong> takes numbers and ranges, such as <code>4, 7-9, 12A</code>.</li>
+<li><strong>On the day out of days</strong> gives the element its own row in the DOOD.</li>
+<li>If the same thing is written two ways, choose <strong>Make them one</strong>. If a similar element is listed under <strong>May be the same</strong>, choose <strong>Merge into this</strong>.</li>
+</ul>
+<p>Undo takes back any of these in one step.</p>
+<h2 id="keep-track-of-what-is-done">Keep track of what is done</h2>
+<p>Choose <strong>Mark broken down</strong> when a scene is finished, or press <code>⌘Enter</code> to mark it and open the next scene left. The list shows how far you are, such as “41 of 118 scenes broken down”. Click <strong>Show 77 left</strong> to list only the rest.</p>
+<p>If you accept a script change to a scene after marking it, the scene counts as unfinished again and Backlot shows what changed. Look it over and mark it again.</p>
+<p>For a breakdown you started before Backlot had this mark, choose <strong>Script &gt; Mark scenes with elements done</strong>.</p>
+<h2 id="reorder-split-and-number-scenes">Reorder, split and number scenes</h2>
+<p>The <strong>Scene</strong> menu moves a scene in the script, splits it, omits it or deletes it. You can also drag a scene in the list. <strong>Script &gt; Scene numbering…</strong> locks the numbers, renumbers scenes or letters the ones added since the lock.</p>
 <p>Page eighths are counted from the scenes: Backlot writes two and five eighths as 2 5/8, the same as paper stripboards.</p>
 <h2 id="reading-a-script-while-it-is-written">Reading a script while it is written</h2>
-<p>Choose <strong>Watch for changes…</strong> and paste a read-only invite from Cold Open. Choose <strong>Review changes</strong> to check the draft before updating the project. See <a href="script-import-and-revisions.html">Script import, revisions and live script</a>.</p>
+<p>Choose <strong>Script &gt; Watch for changes…</strong> and paste a read-only invite from Cold Open. Choose <strong>Review changes</strong> to check the draft before updating the project. See <a href="script-import-and-revisions.html">Script import, revisions and live script</a>.</p>
 <h2 id="what-comes-next">What comes next</h2>
-<p>When every scene has its elements, move to the <a href="stripboard.html">stripboard</a> to arrange the shooting order.</p>
+<p>When every scene is broken down, move to the <a href="stripboard.html">stripboard</a> to arrange the shooting order.</p>
 <footer>MindInMotion LLC. Beta software; the guide identifies differences between released and newer screens. <a href="LICENSE.txt">Guide license</a>.</footer></main></div></body></html>

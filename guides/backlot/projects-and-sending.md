@@ -4,13 +4,25 @@
 
 A Backlot project is one folder: `project.json` with attachments, issued PDFs, the journal and the backups beside it.
 
+## The Home view
+
+![Home, with the next shoot day, what needs attention, pages and money](images/home.png)
+
+Click the Backlot icon at the top of the sidebar. Home shows the next shoot day, anything that needs attention before it, pages shot, money spent and your recent projects. Click a line to go to it.
+
+**Copies and backups** holds Send a copy, Open shared copy, Restore a backup and the sample production.
+
+## Look around in a sample production
+
+Choose **Open the sample** on a new installation, or **Copies and backups > Open the sample production** later. It is a made-up short film on its second day of shooting, with a script, breakdown, board, budget, costs, a day report and a draft call sheet. Each time you open it, Backlot makes a new copy, so change anything you like. Its phone numbers and email addresses are not real.
+
 ## Back the right thing up
 
 Back up the entire project folder, not `project.json` alone. Attachments and issued call sheets live beside it.
 
 ## Undo and the journal
 
-The History view lists changes with a note and offers Undo where it is available. Press `⌘Z` outside a text field to undo the latest eligible change. Sent call sheets and reports remain sent; their delivery records and changes they lock cannot be undone. History explains other blocked actions, including gaps in the journal.
+The History view lists changes, who made them and when, and offers Undo where it is available. You can search the list or filter by one person or one kind of change. Press `⌘Z` outside a text field to undo the latest eligible change. Sent call sheets and reports remain sent; their delivery records and changes they lock cannot be undone. History explains other blocked actions, including gaps in the journal.
 
 1. Undo and redo add new entries rather than rewriting existing ones, so the journal is a complete record.
 2. If an undo would overwrite a later edit, Backlot blocks it and names the conflicting entry.
@@ -19,13 +31,13 @@ The History view lists changes with a note and offers Undo where it is available
 
 1. Backlot writes a backup once a day, and before risky operations such as restoring, renumbering and sorting the board.
 2. The thirty newest backups of each kind are kept, so a run of sorts or imports cannot push out the daily backups.
-3. Restore one from the Home view. The restore is recorded in the journal and is undoable like any other change.
+3. Restore one from the Home view: **Copies and backups > Restore a backup…**. The restore is recorded in the journal and is undoable like any other change.
 
 Backlot asks you to confirm before it sorts, renumbers or re-imports a draft.
 
 ## Send a project
 
-1. File > Send a Copy, or Send a copy on the Home view.
+1. File > Send a Copy, or **Copies and backups > Send a copy…** on the Home view.
 2. Backlot saves one `.backlot` file holding the project, its history, attachments, saved call sheets and reports, then offers Mail, Messages or AirDrop.
 3. The other person opens the `.backlot` file with Backlot.
 
@@ -44,6 +56,6 @@ Claude, or another program on this Mac that uses Backlot, can prepare an email o
 3. Approve and Send asks once more, with Cancel as the default. Backlot then sends exactly what the card showed and the card follows the send to its end. For texts, Messages opens on this Mac with the texts ready, and sending them is up to you.
 4. Decline sends nothing. You can tell the program why.
 
-If the project changed after the program asked (a new issue, a changed address, another mail account), the card turns grey, lists what changed and sends nothing. Ask the program to prepare the send again. A request nobody answers expires after 24 hours.
+If the project changed after the program asked (a new issue, a changed address, another mail account), the card turns gray, lists what changed and sends nothing. Ask the program to prepare the send again. A request nobody answers expires after 24 hours.
 
 Only this Mac's Backlot window can approve. A guest in a shared project never sees these requests. If another program, such as an MCP client, opened the project in the background, Approvals lists the requests but can't approve them until you close that program and open the project here.

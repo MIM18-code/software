@@ -1,15 +1,7 @@
-Prepare a call sheet.
-
-Open the sample project.
-
-Choose Call sheets to see the scheduled shooting days.
-
-Select a shooting day to open its draft call sheet.
-
-Review general, crew, and shooting call times.
-
-Choose locations and the crew included on the sheet.
-
-Review individual calls and the day’s scenes.
-
-Return to the top to preview or issue the PDF.
+Open Call sheets to see every shoot day and where its sheet stands.
+Choose a day to open its sheet. The page beside it is what prints.
+Type the calls any way you like: 645 or 6:45a.
+The scenes, cast and locations come from the board.
+Further down, choose the crew and the calls for each department.
+Page shows the whole sheet.
+Issue PDF locks a numbered copy. Nobody is sent anything until you send it.

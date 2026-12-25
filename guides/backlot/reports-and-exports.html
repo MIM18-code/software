@@ -4,8 +4,12 @@
 <p>The Reports view previews and saves production reports in standard printed layouts.</p>
 <p><img src="images/reports.png" alt="Reports list"></p>
 <h2 id="the-reports">The reports</h2>
-<p>Budget topsheet and detail, cost report, budget comparison, stripboard, one-line schedule, shooting schedule, element list, day out of days, cast list, crew list, location list, shot list, production calendar, cash flow by week, deal memos, editor log, purchase orders, and petty cash reconciliation.</p>
-<p>Select a report to preview its printed layout before saving anything. The preview is what prints.</p>
+<p>Budget topsheet and detail, cost report, budget comparison, stripboard, one-line schedule, shooting schedule, breakdown sheets, element list, department list, day out of days, cast list, crew list, location list, shot list, production calendar, cash flow by week, deal memos, editor log, purchase orders, and petty cash reconciliation.</p>
+<p>Select a report to preview its printed layout before saving anything. The preview is what prints. Type in <strong>Search reports</strong> to find one by name or by what it holds.</p>
+<h3 id="breakdown-sheets">Breakdown sheets</h3>
+<p>One page per scene: set, page count, cast, and everything tagged in the breakdown, boxed by category. Under <strong>Print</strong>, choose the whole script, one shoot day or one scene. <strong>Strip colors</strong> tints the heading of each sheet to match its strip on the board.</p>
+<h3 id="department-list">Department list</h3>
+<p>What each department needs ready, and when. Choose one department, such as Props or Vehicles, or print every department starting on its own page. <strong>By shoot day</strong> follows the board and shows when each item works next, or marks its last day. <strong>By scene</strong> follows the script. Unscheduled scenes appear at the end.</p>
 <h2 id="export-production-book">Export production book</h2>
 <p>Export production book writes every report into one dated folder. Keep it for your records, or give it to a producer or bond company.</p>
 <h2 id="interchange-exports">Interchange exports</h2>
@@ -17,20 +21,25 @@
 </tr>
 </thead>
 <tbody><tr>
-<td>Gorilla budgets and stripboards</td>
-<td>Gorilla-compatible</td>
+<td>Gorilla budget, stripboard and day out of days</td>
+<td>Excel workbooks (.xlsx)</td>
 </tr>
 <tr>
 <td>Budget and schedule</td>
-<td>Movie Magic XML</td>
+<td>XML</td>
+</tr>
+<tr>
+<td>Breakdown for Movie Magic Scheduling</td>
+<td>Scheduling export (.sex)</td>
 </tr>
 <tr>
 <td>Written file and payroll</td>
-<td>Transactions CSV, payroll timecard CSV</td>
+<td>Transactions CSV, payroll timecard CSV (hours from each day report&#39;s <a href="day-reports.html#crew-in-and-out">crew in and out</a>)</td>
 </tr>
 </tbody></table>
 <p>Use these exports when a line producer or accountant works in other software.</p>
-<p>The Gorilla and Movie Magic exports need a separate budget tool that does not come with Backlot. In a standard install their buttons are disabled; see <a href="troubleshooting.html#gorilla-or-movie-magic-export-is-disabled">Gorilla or Movie Magic export is disabled</a>. The transactions and payroll timecard CSVs need nothing extra.</p>
+<p><strong>Movie Magic does not open the XML files.</strong> Movie Magic Budgeting can save a budget as XML but cannot open one, and Movie Magic Scheduling opens its own files and imports scripts. Use the XML when another program or person asks for the figures in that format. Backlot can also read its own schedule XML back in. To get a breakdown into Movie Magic Scheduling, use the <a href="how-do-i.html#get-a-breakdown-into-movie-magic-scheduling">scheduling export</a>.</p>
+<p>The Gorilla and XML exports need a separate budget tool that does not come with Backlot. In a standard install their buttons are disabled; see <a href="troubleshooting.html#gorilla-or-xml-export-is-disabled">Gorilla or XML export is disabled</a>. The scheduling export and the transactions and payroll timecard CSVs need nothing extra.</p>
 <h2 id="script-imports-and-the-cold-open-handoff">Script imports and the Cold Open handoff</h2>
 <p>FDX with breakdown tags, Fountain files, and the &quot;Review Draft in Backlot…&quot; handoff from Cold Open all land in the Breakdown view; see <a href="script-import-and-revisions.html">Script import, revisions and live script</a>.</p>
 <h2 id="printing-prerequisites">Printing prerequisites</h2>
