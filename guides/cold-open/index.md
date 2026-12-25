@@ -2,7 +2,7 @@
 
 Cold Open is a free, open-source screenwriting app for Apple silicon Macs (macOS 14+). It writes screenplays with Final Draft's elements and pagination, works with Final Draft and Fountain files, and shares one live script with co-writers, an iPhone and the Backlot production app.
 
-New in beta 43, you can [follow a character through the script](scenes-and-views.md#the-characters-panel), [save your own templates](writing.md#templates) and [record a keyboard shortcut](settings.md#change-a-shortcut). Writing with someone in another city? [Watch both writers connect](co-writing.md#in-another-city-tailscale) in 48 seconds.
+New in beta 44, Final Draft files keep [joined names](scenes-and-views.md#the-characters-panel), Table Read voices follow a character through a rename, and [co-writing](co-writing.md) keeps your text in place when several people work at once. Every co-writer should update before you share a script. Writing with someone in another city? [Watch both writers connect](co-writing.md#in-another-city-tailscale) in 48 seconds.
 
 ## Pages
 

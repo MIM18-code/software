@@ -4,7 +4,7 @@ Cold Open can answer questions about your script, proofread as you write and sug
 
 If you choose a cloud provider, Dictate, Format Draft, Auto-format and iPhone dictation use it by default. To keep formatting on your Mac, choose Settings > AI > Format with > **Only a model on this Mac**.
 
-Auto-format is off by default. When you turn it on, Cold Open sends incoming text to the selected formatter and applies the result automatically. Opening the Phone panel formats uncued iPhone dictation and scene suggestions. You review them in the inbox before adding them to the script.
+Auto-format is off by default. When you turn it on, Cold Open sends incoming text to the selected formatter and applies the result automatically. Opening the Phone panel formats plain iPhone dictation and scene suggestions. You review them in the inbox before adding them to the script.
 
 ## Choose a provider
 
