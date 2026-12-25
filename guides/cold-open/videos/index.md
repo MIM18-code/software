@@ -14,7 +14,7 @@ These silent videos use the fictional script *Night Ferry*. Each MP4 includes on
 
 The co-writing video shows the Tailscale steps with illustrations. Two local copies of Cold Open beta 43 share a draft. The addresses and invite codes are hidden.
 
-The AI and table-read recordings stop before account sign-in, downloads or voice playback. The transcript walkthrough shows a real local formatting preview in the Dictate panel and inserts the result; microphone dictation was not tested. The Movie Magic example writes a real export using a scripted native save dialog. The tagging and handoff example applies a real Prop tag and imports the reviewed draft into an isolated Backlot project. Its native project chooser and confirmation are supplied by the recording harness.
+The AI and table-read recordings stop before account sign-in, downloads or voice playback. The transcript video shows a real local formatting preview in the Dictate panel and inserts the result; it does not show microphone dictation. The Movie Magic video writes a real export, with the save dialog filled in automatically. The tagging and handoff video applies a real Prop tag and imports the reviewed draft into a separate Backlot project, with the project chooser and confirmation filled in automatically.
 
 The AI setup example uses a simulated connection to show the first-use controls.
 
