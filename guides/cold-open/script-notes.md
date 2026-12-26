@@ -49,7 +49,7 @@ If Cold Open cannot interpret a group of takes, it keeps the original FDX data a
 
 ## Brainstorm
 
-Click Brainstorm, left of Write in the title bar, and the cursor is already in a new note. Type an idea, or press Dictate and talk; the microphone only starts when you press it. The note saves as you go.
+Click **Brainstorm** to the left of **Write**. Type an idea or press **Dictate** to start the microphone. If you opened an FDX or Fountain file, choose **Save a Cold Open copy…** to keep the notes with the script.
 
 Press `⌘↵` or Done to finish the note and start the next one. Your open notes are listed under the box, where you can edit, resolve, reply to or remove them. Brainstorm notes aren't attached to a line in the script, and they also appear in the Notes panel under General.
 

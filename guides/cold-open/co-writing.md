@@ -64,8 +64,10 @@ Choose **File > Sync Through Folder** to share a Cold Open file through a synced
 
 ## Invites and leaving
 
-Use the copy buttons in the Co-writing panel (or Copy Editing Invite and Copy Read-only Invite in the Command Palette) to re-copy invites. Read-only is what you hand Backlot or a reader who only needs to follow along. Stop sharing ends a session hosted on your Mac. On a team relay, Leave session disconnects your Mac. Other writers can keep working and the existing invites can still be used. To return to that session, join with an invite you copied earlier. Sharing again starts a new session.
+Use the copy buttons in the Co-writing panel (or Copy Editing Invite and Copy Read-only Invite in the Command Palette) to re-copy invites. A regular read-only invite includes planning material such as notes and pictures. Stop sharing ends a session hosted on your Mac. On a team relay, Leave session disconnects your Mac. Other writers can keep working and the existing invites can still be used. To return to that session, join with an invite you copied earlier. Sharing again starts a new session.
 
 ## Let Backlot follow the script
 
-Backlot can follow this same draft as it is written. Hand it the read-only invite from [Invites and leaving](#invites-and-leaving) above. Backlot then shows up in the session as a read-only participant, and the Production Changes panel can mark which scenes it has scheduled. The reviewed update is in the [Backlot pages](backlot.md).
+Choose **Copy script invite for Backlot** and send it privately to production. In Backlot, open **Breakdown > Script > Watch for changes…** and paste it there. Production can read script notes, tags, cast names and locked pages. Your storyboard and Brainstorm notes stay out of this copy.
+
+The hosting Mac can see scheduling and call-sheet flags in **Production Changes**. Keep the script open on this Mac. Stopping sharing ends the feed. See [Handoff to Backlot](backlot.md) for how to review and apply an update.

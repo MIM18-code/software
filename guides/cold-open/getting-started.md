@@ -59,7 +59,9 @@ The tips above the page follow your first scene through the first line of dialog
 
 **Local backup only** means Cold Open has a recovery copy on this Mac. **Backup pending** means your latest edits still need a recovery copy. Click the message to save your work to a file. To have Cold Open update a saved Cold Open file (`.screenplay`) every 30 seconds, turn on autosave in Settings > Saving & History.
 
-A Cold Open file (`.screenplay`) saves revision colors, tags, scene number locks, notes, structure points and its link to Draft History on this Mac. Draft History versions stay on this Mac; copying the file alone does not carry those saved versions. `.fdx` keeps Final Draft's data. `.fountain` keeps plain text only.
+A Cold Open file (`.screenplay`) keeps the storyboard, notes, revision colors, tags, scene number locks, structure points and the link to Draft History on this Mac. The older versions stay on this Mac when you copy the file.
+
+**Text saved** means the FDX or Fountain file left something out. To keep the full draft with you, choose **File > Save As…** and save a Cold Open file. If you already closed the script after **Save Anyway**, choose **File > Recover Unsaved Scripts…** on the same Mac to find the full draft. Each new save updates that local copy until you save the full script.
 
 ## Try the sample
 

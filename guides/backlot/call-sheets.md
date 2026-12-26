@@ -16,7 +16,13 @@ You can type times the short way: `7`, `730a` and `19:30` all work, and Return m
 
 On an AM/PM sheet, if you leave off AM or PM, Backlot picks the half of the day that fits the call. On a 5:00 PM call, `430` becomes 4:30 PM and a wrap of `5` becomes 5:00 AM. If a time could be either, the field asks **AM or PM?** and does not save until you type `a` or `p`. On a new sheet there is no call to go by yet, so type the first one in full: `7a`. While a call is waiting for AM or PM, any times that depend on it wait too. Answer the call first, then press Tab through the others. A time typed with AM or PM, or in 24-hour format, stays as you typed it.
 
+**Before you issue a sheet in beta 4**, back up the whole project folder and update every Mac that opens it. Once you issue a sheet, earlier versions of Backlot can’t reopen that project. If you use Backlot on an iPhone, update it too and check the calls and directions in Today against the issued PDF.
+
+A new issue keeps the calls and directions printed on its PDF. Changing a department or address later can make that issue out of date. Review the warning before sending again and issue a correction if the crew needs new instructions. The phone keeps showing the current issue until the correction takes effect. For older issues, open the PDF to check the details.
+
 ## Rest, meals and long days
+
+When everyone has an individual or department call, the sheet says **See individual calls**. Backlot still checks each person’s rest. To see company totals and meal timing, enter a crew or general call.
 
 Under **Calls**, Backlot works out how long the day runs, when the first meal comes, and how much rest the crew and each performer get from the previous day and before the next. It warns before you issue when rest is short, the first meal is late or the day runs long.
 

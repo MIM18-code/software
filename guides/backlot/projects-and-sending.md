@@ -16,6 +16,8 @@ Click the Backlot icon at the top of the sidebar. Home shows the next shoot day,
 
 Choose **Open the sample** on a new installation, or **Copies and backups > Open the sample production** later. It is a made-up short film on its second day of shooting, with a script, breakdown, board, budget, costs, a day report and a draft call sheet. Each time you open it, Backlot makes a new copy, so change anything you like. Its phone numbers and email addresses are not real.
 
+Each copy has its own folder in **Backlot Samples** in your home folder. If an older sample on the Projects screen offers **Copy to Backlot Samples**, use that button to keep your edits and make the script available for Breakdown, sides and shared copies. The original stays in place.
+
 ## Back the right thing up
 
 Back up the entire project folder, not `project.json` alone. Attachments and issued call sheets live beside it.

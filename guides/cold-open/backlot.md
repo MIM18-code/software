@@ -16,7 +16,9 @@ Cold Open remembers the production for this script on this Mac. **Save As…** c
 4. Check the highlighted shooting days and call sheets. Match any uncertain scenes. A missing scene stays active by default. For each missing scheduled scene, choose **Keep active** or **Mark omitted**. Choose **Update preview** if prompted.
 5. Choose **Update Backlot…** and confirm. You can undo the import in Backlot. With a compatible Backlot open on this Mac, use the button to open an affected day or the shooting schedule.
 
-Preview saves a read-only Final Draft copy inside the selected Backlot project folder without changing the production project. Earlier copies stay on disk so Backlot can keep its import history. Cold Open does not change your schedule, send call sheets, or run AI breakdown automatically. If Backlot's own synopsis automation is turned on, it may run after the import.
+![An edit to the parking lot scene affects Day 1 in Backlot](images/backlot-preview.png)
+
+Preview uses a temporary Final Draft file on this Mac. Cold Open removes it after Backlot reads it. Closing the preview leaves the project folder untouched. When you approve **Update Backlot**, Cold Open saves a full FDX in the project folder and checks the changes again. Anyone with access to that folder can read the file. Keep earlier copies in place for Backlot’s import history.
 
 Matched scenes keep their identities from the last reviewed import, so a renamed heading stays on the same scene and missing scenes stay active unless you deliberately omit them.
 
@@ -26,7 +28,7 @@ View > Right Sidebar > Production Changes opens a panel that compares this draft
 
 ![Production Changes panel](images/panel-backlot.productionChanges.png)
 
-- Every scene that has not been sent yet shows as Added.
+- The first time you connect, the panel counts the scenes in the draft and marks them **Added**. After Backlot accepts a draft, the panel counts only the scenes that changed and shows when you last sent it.
 - Choose **Review Draft in Backlot…** to open the review dialog, click **Connect to “\<Project\>”** if Backlot is already open, or use **Choose Backlot project…** to pick a project folder without going to Settings.
 - When Backlot is open on this Mac (or sharing live in a co-writing session), Cold Open reads live schedule and issued call-sheet status directly from Backlot and marks affected scenes with **Needs Backlot review**.
 - During a handoff preview, Cold Open sends the outgoing change summary and Backlot checks those changed scenes against its own schedule board, returning a list of affected shooting days that calls out scheduled scenes and any scenes (including split parts) on a day with an issued call sheet.
@@ -34,7 +36,9 @@ View > Right Sidebar > Production Changes opens a panel that compares this draft
 
 ## Watch for changes as you write
 
-To share ongoing changes, expand **Want Backlot to follow your edits live instead?** in the handoff dialog. Start sharing in **Co-writing**, then copy the **Read-only invite**. In Backlot, open **Breakdown > Watch for changes…** and paste the invite. The other person can follow edits. Choose **Review changes** in Backlot to approve a new draft. Stop watching to disconnect.
+In **Co-writing**, start sharing and choose the connection. Click **Copy script invite for Backlot** there or under **Follow edits live** in the handoff dialog. In Backlot, open **Breakdown > Script > Watch for changes…** and paste the invite. Choose **Review changes** to check the next draft before applying it.
+
+This invite shares the screenplay, including script notes, breakdown tags, page locks and cast names. It leaves out the storyboard and Brainstorm notes. A regular **Read-only invite** shares the whole draft. To switch an existing production to the smaller feed, stop watching and paste the new invite.
 
 A change to a line of action or dialogue can affect production even when the scene length stays the same. After the first handoff, Cold Open compares the text itself and shows only the current excerpt.
 

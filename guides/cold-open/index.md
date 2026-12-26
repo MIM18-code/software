@@ -1,8 +1,10 @@
 # Cold Open user guide
 
-Cold Open is a free, open-source screenwriting app for Apple silicon Macs (macOS 14+). It writes screenplays with Final Draft's elements and pagination, works with Final Draft and Fountain files, and shares one live script with co-writers, an iPhone and the Backlot production app.
+Cold Open 0.1.0 beta 48 runs on Apple silicon Macs with macOS 14 or later. You can write with other people, open a Final Draft or Fountain file, and send a script to [Backlot](backlot.md) for production.
 
-In beta 45, [dictation](dictation.md) and Format Draft keep a character's full speech together, keep action out of scene headings, and don't repeat a character name already waiting for dialogue. If you co-write, every writer should be on beta 44 or later before you share a script. Writing with someone in another city? [Watch both writers connect](co-writing.md#in-another-city-tailscale) in 48 seconds.
+Keep a `.screenplay` copy when you move to another Mac. If Cold Open says **Text saved**, your export left something out. Open **File > Recover Unsaved Scripts** on the Mac where you saved it to [recover the full draft](troubleshooting.md).
+
+Before you share a draft, have every writer update to beta 44 or later. [Watch two writers connect](co-writing.md#in-another-city-tailscale) in 48 seconds.
 
 ## Pages
 

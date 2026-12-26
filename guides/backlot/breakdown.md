@@ -65,7 +65,7 @@ Page eighths are counted from the scenes: Backlot writes two and five eighths as
 
 ## Reading a script while it is written
 
-Choose **Script > Watch for changes…** and paste a read-only invite from Cold Open. Choose **Review changes** to check the draft before updating the project. See [Script import, revisions and live script](script-import-and-revisions.md).
+Choose **Script > Watch for changes…** and paste the link from **Copy script invite for Backlot** in Cold Open’s Co-writing panel. Choose **Review changes** to check the draft before updating the project. See [Script import, revisions and live script](script-import-and-revisions.md).
 
 ## What comes next
 

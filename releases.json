@@ -1,26 +1,26 @@
 {
   "_comment": "Fallback release facts written into the pages. The pages also read the newest GitHub release when they load, so these only show when GitHub cannot be reached. After a release: edit the app's entry, run `python3 scripts/build-site.py`, commit.",
   "cold-open": {
-    "version": "0.1.0 beta 47",
+    "version": "0.1.0 beta 48",
     "size": "151 MB",
-    "dmg": "https://github.com/MIM18-code/cold-open/releases/download/v0.1.0-beta.47/ColdOpen-0.1.0-beta.47.dmg",
-    "dmg_file": "ColdOpen-0.1.0-beta.47.dmg",
-    "sha256": "bdb6e223d020fa419a086233bb9260fdc0ee23d397ce1cf7aeb9ccf99f84d7eb",
-    "release": "https://github.com/MIM18-code/cold-open/releases/tag/v0.1.0-beta.47",
-    "source": "https://github.com/MIM18-code/cold-open/releases/download/v0.1.0-beta.47/ColdOpen-0.1.0-beta.47-source.tar.gz",
+    "dmg": "https://github.com/MIM18-code/cold-open/releases/download/v0.1.0-beta.48/ColdOpen-0.1.0-beta.48.dmg",
+    "dmg_file": "ColdOpen-0.1.0-beta.48.dmg",
+    "sha256": "9a6b5e952649bb1ad611a742b50229f90de2f6b44c69ff9bd7beabaae2268efc",
+    "release": "https://github.com/MIM18-code/cold-open/releases/tag/v0.1.0-beta.48",
+    "source": "https://github.com/MIM18-code/cold-open/releases/download/v0.1.0-beta.48/ColdOpen-0.1.0-beta.48-source.tar.gz",
     "source_note": "9.1 MB",
-    "sums": "https://github.com/MIM18-code/cold-open/releases/download/v0.1.0-beta.47/SHA256SUMS"
+    "sums": "https://github.com/MIM18-code/cold-open/releases/download/v0.1.0-beta.48/SHA256SUMS"
   },
   "backlot": {
-    "version": "0.8.0 beta 3",
+    "version": "0.8.0 beta 4",
     "size": "130 MB",
-    "dmg": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.3/Backlot-0.8.0-beta.3.dmg",
-    "dmg_file": "Backlot-0.8.0-beta.3.dmg",
-    "sha256": "9f4cd5953121f90f7be960e7f818025adf670298b54f217e19349aa7f64bd7f2",
-    "release": "https://github.com/MIM18-code/homebrew-backlot/releases/tag/v0.8.0-beta.3",
-    "source": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.3/Backlot-0.8.0-beta.3-source.tar.gz",
+    "dmg": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.4/Backlot-0.8.0-beta.4.dmg",
+    "dmg_file": "Backlot-0.8.0-beta.4.dmg",
+    "sha256": "0c1052fba0ae0f082611dd2eda00a6eef8878fff2a4b2241b8e208795d269fea",
+    "release": "https://github.com/MIM18-code/homebrew-backlot/releases/tag/v0.8.0-beta.4",
+    "source": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.4/Backlot-0.8.0-beta.4-source.tar.gz",
     "source_note": "2.9 MB",
-    "sums": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.3/SHA256SUMS"
+    "sums": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.4/SHA256SUMS"
   },
   "dumptruck": {
     "version": "0.8.1 beta",

@@ -74,6 +74,6 @@ Choose a version to see what has changed since then: the scenes that differ, the
 
 When you export a PDF, Final Draft, Fountain or Movie Magic file, a watermarked PDF or sides, the version it came from is kept and lists the file name, so you can find the draft someone else is reading. This follows the same setting as automatic versions, and works for saved Cold Open files (`.screenplay`).
 
-Draft History holds up to 64 versions and 128 MB for each script. When it is full, the oldest automatic versions go first, and the last 10 exported versions after those. Up to 20 named versions are never cleared to make room. The history is separate from the screenplay file and from crash recovery.
+Draft History holds up to 64 versions and 128 MiB for each script. Each version can be up to 32 MiB, including pictures. When it is full, the oldest automatic versions go first, and the last 10 exported versions after those. Up to 20 named versions are never cleared to make room. The history is separate from the screenplay file and from crash recovery.
 
 A Cold Open file keeps its link to Draft History across restarts. Final Draft and Fountain files cannot hold one.

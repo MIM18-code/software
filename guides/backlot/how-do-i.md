@@ -40,7 +40,7 @@ Backlot cannot save a budget that Movie Magic Budgeting opens. That program open
 
 ## Follow a script that is being written
 
-1. Ask the writer for a read-only invite from Cold Open’s Co-writing panel.
+1. Ask the writer to choose **Copy script invite for Backlot** in Cold Open’s Co-writing panel and send you the link.
 2. Open Breakdown (`⌘1`), choose **Script > Watch for changes…** and paste the invite.
 3. Choose **Review changes** to check edits and affected shoot days. Backlot updates your project only when you confirm the import.
 

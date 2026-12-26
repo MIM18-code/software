@@ -10,7 +10,7 @@
 
 ## An older version reports missing tools
 
-Beta 8 includes FDX/Fountain reading, tagged FDX export, actor sides and desktop PDF output. Update an older Backlot if script import asks for a Python reader or desktop PDF output asks for Chrome. Gorilla workbooks, budget XML and schedule XML exports remain separate and are disabled when unavailable.
+If script import asks for Python or PDF export asks for Chrome, update Backlot. The Mac app includes FDX and Fountain import, tagged FDX export, actor sides and PDF output. Gorilla workbooks, budget XML and schedule XML exports remain separate and are disabled when unavailable.
 
 ## A project will not create
 

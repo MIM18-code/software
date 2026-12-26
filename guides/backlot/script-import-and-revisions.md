@@ -40,8 +40,8 @@ Confirm the import when the preview matches your decisions. Backlot marks change
 
 ## Live script
 
-1. In Cold Open, the writer chooses **File > Share for Co-writing…**. Under **Send a script invite**, they copy a **Read-only invite** for you. If they are in another location, follow the [co-writing walkthrough](https://mindinmotionsoftware.com/cold-open/#cowriting-tailscale) first: they share their Mac in Tailscale, and you accept with your own account.
-2. In Backlot, open Breakdown, choose **Script > Watch for changes…** and paste the invite. If you paste something else, such as an editing invite, a Backlot project invite or a Tailscale link, Backlot says what it is and what to do with it. Writers in the session can see which scenes are scheduled and which are on a day with an issued call sheet.
+1. In Cold Open, the writer chooses **File > Share for Co-writing…**. They choose **Copy script invite for Backlot** and send you the link. That invite carries the script and cast names without the writer’s storyboard or Brainstorm notes. A regular read-only invite also works, but includes the full draft. If they are in another location, follow the [co-writing walkthrough](https://mindinmotionsoftware.com/cold-open/#cowriting-tailscale) first: they share their Mac in Tailscale, and you accept with your own account.
+2. In Backlot, open Breakdown, choose **Script > Watch for changes…** and paste the invite. If you paste something else, such as an editing invite, a Backlot project invite or a Tailscale link, Backlot says what it is and what to do with it. The writer hosting the session can see which scenes are scheduled and which are on a day with an issued call sheet.
 3. When the writer pauses, Backlot lists what an import would change: new, missing, moved, renumbered or retitled scenes, text edits, length changes as small as 1/8 page, cast, and breakdown tags. Each change names its shoot days and whether a call sheet has been issued.
 4. Choose **Review changes** to check a copy of the script as it stood when you clicked. You decide which changes to import. The writer can keep working.
 

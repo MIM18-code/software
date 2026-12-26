@@ -43,7 +43,7 @@ APPS = {
             ("Script files", 'Open and save Final Draft (.fdx) and Fountain files. <a href="../guides/cold-open/exports.html#import-from-another-screenwriting-app">Import an editable copy</a> from Highland, Fade In, Open Screenplay Format or legacy Celtx. Cold Open can also read screenplay PDFs with selectable text.'),
             ("Characters and scenes", "Click a name to jump to the next speech. Review one character’s dialogue in a single list. Move scenes on cards or in the outline, and see where each character appears on the Story Map."),
             ("Planning", 'Keep your <a href="../guides/cold-open/scenes-and-views.html#plan-beside-the-script">cards, outline or beats beside the script</a> as you write. The plan follows the scene at the cursor.'),
-            ("Storyboard", 'Sketch shots or add pictures to a scene. Save the <a href="../guides/cold-open/scenes-and-views.html#storyboard">storyboard</a> in a Cold Open file and print it as a separate PDF.'),
+            ("Storyboard", 'Sketch shots or add pictures to a scene. Keep a <code>.screenplay</code> file to take the <a href="../guides/cold-open/scenes-and-views.html#storyboard">storyboard</a> to another Mac. Print it as a separate PDF.'),
             ("Revisions", "Review changes by writer and accept or reject edits. Lock pages and scene numbers for production, print revised pages or export a watermarked PDF for an actor."),
             ("Co-writing", 'On the same Wi-Fi, send a script invite. In different locations, share your Mac through Tailscale first, then send the script invite. <a href="../guides/cold-open/co-writing.html#in-another-city-tailscale">Read the steps</a>.'),
             ("iPhone companion", 'Read the live script on your phone and send notes back to your Mac. The <a href="../guides/cold-open/phone.html">pairing guide</a> covers home Wi-Fi and working away from home.'),
@@ -112,6 +112,7 @@ APPS = {
     },
     "backlot": {
         "name": "Backlot",
+        "upgrade": "Back up the project folder and update every Mac before issuing a call sheet. Older versions can’t open a project with a call sheet issued in beta 4.",
         "icon": "assets/backlot-mark.svg",
         "macos": "macOS 13 Ventura or later", "license": "GPL-3.0",
         "category": "BusinessApplication",
@@ -119,15 +120,15 @@ APPS = {
         "description": "Backlot is a free, open-source production office for Mac: breakdowns, stripboards, budgets, cost tracking, day out of days, call sheets and daily reports.",
         "what": "Free film budgeting, breakdown and scheduling for Mac",
         "tagline": "Budgets, breakdowns, schedules and call sheets for a film shoot.",
-        "summary": "Import a Final Draft, Fountain or Cold Open script, tag the breakdown and schedule it on a stripboard. Backlot also handles the budget and costs, the day out of days, call sheets and daily reports, and prints them as standard production forms.",
+        "summary": "Import a Final Draft, Fountain or Cold Open script. Tag what each scene needs, build a shooting schedule and see which days each actor works. Track spending against the budget.",
         "shot_alt": "Backlot's stripboard: colored scene strips for interior and exterior scenes, split by black end-of-day bars, with the first three shoot days in view.",
-        "lede": "Backlot is free, open-source production software for Mac, made for the producer, AD or UPM running an independent shoot. Import the script, tag the breakdown and schedule it on a stripboard. The same project holds the budget and costs, the day out of days, call sheets and daily reports, and prints them all as PDFs. Each project is a folder on your Mac, with undo history and automatic backups.",
+        "lede": "Break down a script, arrange the shoot on a stripboard and print the day’s call sheet. The schedule, budget and reports live in one folder on your Mac. Backlot keeps automatic backups.",
         "features": [
             ("Script breakdown", "Import a Final Draft or Fountain script, or send one over from Cold Open. Work through a breakdown sheet with the script beside it. Select words and press a letter to tag them. When a revised draft comes in, Backlot shows what changed before it touches anything and marks changed scenes in revision colors."),
-            ("Stripboard and calendar", "Drag scenes into shoot days on a board colored the way paper stripboards are. Sort board drafts an order by location, set and time of day for you to review. Backlot adds up scene time estimates by day and flags days over your page target. The calendar gives each day its date."),
+            ("Stripboard and calendar", "Drag scenes into shoot days on a board colored the way paper stripboards are. Choose Sort board to preview a shooting order grouped by location, set and time of day. Backlot adds up scene time estimates by day and flags days over your page target. The calendar gives each day its date."),
             ("Budget and costs", "Budget lines take rates, fringes and globals such as shoot days, and the budget warns when those disagree with the board. Paste lines from a spreadsheet, or import a whole budget from Excel or CSV. Keep budget alternatives to compare. Post purchase orders, invoices and petty cash to see committed, spent and variance on every line."),
             ("Cast, crew and the DOOD", "People holds cast, crew, vendors and locations, with deal memos and employment dates. The day out of days comes from the board, the calendar and those records, with work days and holds for each cast member."),
-            ("Call sheets and day reports", "Draft a call sheet from the day's strips, issue it as a locked PDF, and send it by email, text or a phone page. Recipients confirm, and you can remind anyone who hasn't. Each sheet shows sunrise and sunset once the location has coordinates. Backlot warns when turnaround is short or the first meal runs late under your rules. After wrap, day reports log pages shot, crew and cast times, incidents and photos."),
+            ("Call sheets and day reports", "Draft a call sheet from the day's strips, issue it as a locked PDF, and send it by email, text or a phone page. Check who confirmed and remind anyone who hasn’t. If a call or address changes, Backlot warns you before you resend the old issue. It also checks rest against each person’s call. After wrap, day reports log pages shot, crew and cast times, incidents and photos."),
             ("Reports", "Budget topsheet and detail, cost report, one-line and shooting schedules, DOOD, cast, crew and location lists, department list, sides, shot list, weekly cash flow and more, all as PDFs. Backlot also writes a scheduling export (.sex) for Movie Magic Scheduling, though it has not been tested in Movie Magic yet. Export production book writes every report into one dated folder."),
             ("Sharing a project", "Invite people on other Macs to work in the same project with you, over your network or Tailscale. The files stay on your Mac. You choose who can edit and who can only view."),
             ("Sending a project", "Send a copy packs the whole project into one .backlot file for Mail, Messages or AirDrop. When it comes back, Backlot saves your copy first, then offers to replace it."),
@@ -148,14 +149,14 @@ APPS = {
             "Gorilla workbooks and the budget and schedule XML files need a separate tool you set up yourself. Until then those exports stay off. PDF and CSV export work without it.",
             "Email goes through your own Resend account or Google Workspace.",
         ]),
-        "install_note": "Open the disk image and drag Backlot to Applications. Needs an Apple Silicon Mac with macOS 13 Ventura or later. Script import and PDF output are built in, so there is nothing else to install. Backlot doesn't update itself: install a newer version the same way, or with Homebrew.",
+        "install_note": "Open the disk image and drag Backlot to Applications. You need an Apple silicon Mac with macOS 13 Ventura or later. To update, back up the whole project folder first. Install this version on each Mac or use Homebrew.",
         "brew": "backlot",
         "brew_note": "The second line tells Homebrew to trust this tap, which it asks for once. Update later with <code>brew upgrade --cask backlot</code>.",
         "guide": ("guides/backlot/index.html", "downloads/Backlot-user-guide.zip"),
         "faq": [
             ("Is Backlot free?", "Yes. It is free and open source under GPL-3.0, and it needs no account."),
-            ("Can I look around before I start?", "Yes. Open the sample gives you your own copy of a made-up short film with tagged elements, a schedule and a budget."),
-            ("Where is my project stored?", "In a folder on your own disk: the project file with its attachments, issued PDFs, change history and backups. Keep the whole folder when you back it up. To send the project to someone, use Send a copy."),
+            ("Can I look around before I start?", "On the start screen, choose “Open the sample” to try a 15-scene short film with a breakdown, schedule and budget. You can edit your copy."),
+            ("Where is my project stored?", "The project file, attachments, issued PDFs, change history and backups share one folder on your Mac. Back up the whole folder. To share it, open “Copies and backups” and choose “Send a copy…”"),
             ("Can it read my script?", "Yes. It imports Final Draft and Fountain, reads breakdown tags from a tagged .fdx, takes drafts sent from Cold Open, and shows what changed when a revised draft comes in."),
         ],
     },
@@ -327,9 +328,15 @@ def footer(root):
 """
 
 
+def upgrade_note(slug):
+    text = APPS[slug].get("upgrade")
+    return f'\n      <p class="fineprint" id="{slug}-upgrade"><strong>Upgrading?</strong> {esc(text)}</p>' if text else ""
+
+
 def download_button(slug):
     rel = RELEASES[slug]
-    return (f'<a class="button" data-app="{slug}" data-href="dmg" href="{rel["dmg"]}">Download '
+    note = f' aria-describedby="{slug}-upgrade"' if "upgrade" in APPS[slug] else ""
+    return (f'<a class="button" data-app="{slug}" data-href="dmg" href="{rel["dmg"]}"{note}>Download '
             f'<small><span data-app="{slug}" data-field="size">{rel["size"]}</span></small></a>')
 
 
@@ -362,7 +369,7 @@ def build_index():
       {download_button(slug)}
       <a class="more" href="{slug}/">More about {esc(app["name"])}</a>
     </div>
-    <p class="fineprint">Version <span data-app="{slug}" data-field="version">{rel["version"]}</span>. {esc(app["macos"])}. {app["license"]}.</p>
+    <p class="fineprint">Version <span data-app="{slug}" data-field="version">{rel["version"]}</span>. {esc(app["macos"])}. {app["license"]}.</p>{upgrade_note(slug)}
   </div>
   {shot(slug, "", lazy=not first, link=f"{slug}/")}
 </section>
@@ -542,7 +549,7 @@ def build_app(slug):
         {download_button(slug)}
         {guide_link}
       </div>
-      <p class="fineprint">Version <span data-app="{slug}" data-field="version">{rel["version"]}</span>. {esc(app["macos"])}, Apple Silicon. Free, {app["license"]}.{size_note} <a href="#install">Other ways to install</a></p>
+      <p class="fineprint">Version <span data-app="{slug}" data-field="version">{rel["version"]}</span>. {esc(app["macos"])}, Apple Silicon. Free, {app["license"]}.{size_note} <a href="#install">Other ways to install</a></p>{upgrade_note(slug)}
     </div>
   </header>
   {shot(slug, root, lazy=False, wide=True)}

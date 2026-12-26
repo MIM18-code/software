@@ -108,7 +108,9 @@ Choose a different plan above the cards, or use the expand button to return to t
 3. Use the arrows to move the shot within its scene. Choose another scene below the picture to move the shot there. If you cut a scene, its pictures stay at the end under **Scene removed** until you reassign them or bring back the scene.
 4. Choose **Export storyboard PDF…** for a separate document you can print. A regular script PDF leaves out the storyboard.
 
-Save the script in Cold Open format (`.screenplay`) to keep the board. FDX and Fountain leave it out.
+Save the script in Cold Open format (`.screenplay`) to keep the board. FDX and Fountain leave it out. A board can hold 16 MiB of pictures. Before adding one, Cold Open also checks that the complete draft will fit the 32 MiB limit for Draft History and project search. If a picture would cross either limit, you can remove a picture or use a smaller one.
+
+On Mac, the storyboard PDF uses system fonts for characters outside the standard PDF font. For production, use [Copy script invite for Backlot](backlot.md#watch-for-changes-as-you-write) to share the script without the pictures.
 
 ## Story Map and structure points
 
