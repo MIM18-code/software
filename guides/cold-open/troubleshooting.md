@@ -75,7 +75,7 @@ Format Draft for pasted text needs no microphone, only a ready formatter (your s
 Typing in a scene that a co-writer moves at that moment normally goes along with the scene. It stays where the scene was if its exact place is gone or the script is read-only.
 
 1. Production > Scene Move Conflicts….
-2. Cut the flagged text and paste it into the moved scene. Cold Open never deletes it for you. Check the old location after a Redo as well. You may not get a notice in that case.
+2. Cut the flagged text and paste it into the moved scene. Cold Open never deletes it for you. If a co-writer used an older version of Cold Open, check the original location as well. Older files can lack the information needed to flag the text.
 
 ## Two writers moved the same scene
 

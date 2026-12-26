@@ -75,7 +75,7 @@ To start a new scene right from the script page, highlight text inside a scene a
 
 ## The views
 
-The switcher in the middle of the title bar lists Brainstorm, Write, Cards, Outline, Story Map and Beats (in a narrower window, the four planning views group into a Plan menu). Write is the script page and is where Cold Open opens. Brainstorm opens a page for loose ideas; see [Brainstorm](script-notes.md#brainstorm).
+Choose a view in the middle of the title bar. In a narrow window, choose **Plan** to see the planning views. Cold Open starts in Write. For loose ideas, see [Brainstorm](script-notes.md#brainstorm).
 
 | View | Shortcut | What it shows |
 | --- | --- | --- |
@@ -85,6 +85,7 @@ The switcher in the middle of the title bar lists Brainstorm, Write, Cards, Outl
 | Story Map | `⌃⌘4` | Timeline of scenes by page length, with target structure points and a chart of where each character appears. |
 | Beats | `⌃⌘5` | Ideas that are not scenes yet, as cards on a board or as a list. `⌃⌘6` opens the board. |
 | Brainstorm | `⌃⌘7` | A new note ready to type or dictate, with your open notes under it. |
+| Storyboard | `⌃⌘8` | Sketches, pictures and shot descriptions in script order. |
 
 ![Cards view](images/view-cards.png)
 
@@ -93,6 +94,21 @@ Cards and Outline open on the scene your cursor is in, marked with a thin line a
 In Cards and Outline, drag a scene to move it, or focus its card or heading and press `⌥` with an arrow key.
 
 In Cards and Outline, scenes without a synopsis show their opening in gray until you type one: the action, or the first lines of dialogue when a scene has no action. To color a scene, point at it or move the keyboard focus to it and use the circle beside its heading. When an AI provider is ready in Settings > AI, each card offers **Summarize** (or **⋯ > Rewrite synopsis** once a synopsis exists), and the bar above the cards offers **Summarize all cards** to fill cards without a synopsis while keeping any synopsis you already wrote. Every synopsis is one Undo step.
+
+## Plan beside the script
+
+In Cards, Outline, Beats or Storyboard, click **Beside script**. You can also choose **View > Show Cards Beside Script** while writing. The plan opens on the right. Drag its left edge to resize it.
+
+Choose a different plan above the cards, or use the expand button to return to the full view. In Cards and Outline, the highlighted scene follows the cursor. Double-click a card heading or press Return on a card to go to that scene without closing the plan. Changes on both sides share one Undo history.
+
+## Storyboard
+
+1. Put the cursor in a scene, open **Storyboard** and click **New shot**. Pick the framing and write what the camera sees.
+2. Choose **Draw** to sketch the shot. **Undo stroke** takes back the last stroke. **Use drawing** saves the picture. You can also choose **Add picture…** to import a JPEG, PNG or WebP up to 20 MB. Cold Open keeps a smaller copy with the script. Everyone you co-write with can see it.
+3. Use the arrows to move the shot within its scene. Choose another scene below the picture to move the shot there. If you cut a scene, its pictures stay at the end under **Scene removed** until you reassign them or bring back the scene.
+4. Choose **Export storyboard PDF…** for a separate document you can print. A regular script PDF leaves out the storyboard.
+
+Save the script in Cold Open format (`.screenplay`) to keep the board. FDX and Fountain leave it out.
 
 ## Story Map and structure points
 

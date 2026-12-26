@@ -67,8 +67,18 @@
 <li>Select your Backlot project folder (or the <code>project.json</code> file inside it).</li>
 </ol>
 <p>Ask then answers production questions with that project&#39;s data. Neither app changes anything in the other&#39;s files for this.</p>
+<h2 id="connect-another-ai-app-on-your-mac">Connect another AI app on your Mac</h2>
+<p>An AI app that accepts local MCP servers can work with the script in one Cold Open window. You can use this separately from Settings &gt; AI.</p>
+<ol>
+<li>Open the script, then choose <strong>Tools &gt; AI Apps…</strong>. Expand <strong>Connect an AI app</strong>.</li>
+<li>Click <strong>Copy settings</strong>. Add the Cold Open entry to the other app’s MCP settings. Keep any servers already listed there. If the app takes the command and arguments separately, use the path shown under <code>command</code> and the argument <code>mcp</code>. If you installed Cold Open with Homebrew and the other app can find it on your path, you can also use <code>cold-open</code> as the command.</li>
+<li>Click <strong>Share this script</strong>. In the other app, ask for the scene list. Cold Open asks before releasing any text. Click <strong>Allow</strong> only if you just started the request.</li>
+<li>Try “Find the first mention of the ferry and show me the line.” You can also ask the app to suggest a replacement. Review the original and suggested wording in Cold Open. <strong>Apply edit</strong> changes one paragraph. <strong>Dismiss</strong> leaves it alone. If a co-writer changed the line in the meantime, ask for a fresh suggestion.</li>
+<li>Click <strong>Stop sharing</strong> in the panel when finished. Closing the window or switching scripts also ends the connection. Click the sharing message at the bottom of the window to get back to the panel.</li>
+</ol>
+<p>An approved app can read unsaved screenplay text and may send it to its own provider. The connection omits the title page, notes, omitted scenes and planning material. It has no commands to open, save, export or delete files. Cold Open starts with sharing off.</p>
 <h2 id="where-your-script-goes">Where your script goes</h2>
-<p>AI features send script text to the provider you choose in <strong>Settings &gt; AI</strong>. Setting up a provider counts as permission, so Cold Open doesn&#39;t ask again for each feature. If you run Ollama on this Mac, your text stays there. Cold Open doesn&#39;t send script notes for casting help, sentence completion, card summaries, or breakdown suggestions. The Ask panel shows the active provider in its header and the model under each answer.</p>
+<p>Cold Open’s built-in AI features send script text to the provider you choose in <strong>Settings &gt; AI</strong>. Setting up a provider counts as permission, so Cold Open doesn&#39;t ask again for each feature. If you run Ollama on this Mac, your text stays there. Cold Open doesn&#39;t send script notes for casting help, sentence completion, card summaries, or breakdown suggestions. The Ask panel shows the active provider in its header and the model under each answer.</p>
 <h2 id="video-walkthrough">Video walkthrough</h2>
 <p><a href="videos/ai-setup.mp4">AI setup options</a> · <a href="videos/ai-setup.srt">Captions</a>. See <a href="videos/index.html">video notes and draft narration</a>.</p>
 <footer>MindInMotion LLC. Beta software; the guide identifies differences between released and newer screens. <a href="LICENSE.txt">Guide license</a>.</footer></main></div></body></html>

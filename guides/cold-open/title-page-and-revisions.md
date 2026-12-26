@@ -57,6 +57,8 @@ Two dialogs under Production help when two writers edit the same script at once:
 1. Production > Scene Number Conflicts… reviews scenes that ended up with the same number, and reports when every number is already unique.
 2. Production > Scene Move Conflicts… lets you compare two versions of a scene after simultaneous moves. It also lists typing left behind when the other writer moved or omitted the scene. What you type in a scene while someone moves it normally goes along with the scene. If the exact spot is gone (for example, the other writer also deleted the word before it), or the other writer omitted the scene, your words stay where the scene was. You get a notice and can cut and paste them. Cold Open never deletes your words.
 
+If you both move the same scene, Cold Open keeps one copy when it can verify that the two versions match. Otherwise you can compare them in Scene Move Conflicts. If you quit while offline, reopen the saved Cold Open file on the Mac where you made the edits. Each draft keeps a record of your cuts, formatting and line types so those edits can follow a scene when you reconnect. Only the Cold Open profile that saved the draft can use that record.
+
 When two writers edit scene numbers at once, Cold Open keeps the numbers unique and in order, and tells you which scene moved where.
 
 ## Draft history
