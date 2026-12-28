@@ -15,7 +15,7 @@ You only set up the optional features you use. A warning about one missing tool 
 | Gorilla workbooks, budget XML and schedule XML | Separate budget-export tools not included in the current installer | No |
 | In-app call-sheet email and receipt confirmations | An email service and a configured confirmation site | No |
 
-Backlot includes script import, tagged FDX export, sides and PDF output. Gorilla workbooks and the budget and schedule XML files need separate tools, and their buttons stay disabled without them. AI setup does not install those tools.
+Backlot includes script import, tagged FDX export, sides and PDF output. Gorilla workbooks and the budget and schedule XML files need separate tools. Without them, those buttons stay disabled. AI setup does not install those tools.
 
 ## Choose whether you want AI
 
@@ -26,6 +26,8 @@ AI is optional. It helps with tasks such as suggested breakdown elements and syn
 | Run on this Mac | Ollama and a downloaded local model | The AI request stays on this Mac. |
 | Your ChatGPT plan | Sign in and enable plan usage | The request goes to your selected ChatGPT connection under its plan limits. |
 | Your own API key | A key from Anthropic, OpenAI or Google | The request goes to that provider and uses its separately billed API service. |
+
+A Claude Pro or Max subscription is not a provider option. Your own Anthropic API key works, and Anthropic bills it separately.
 
 Pick one provider. Backlot does not silently switch between your local model, plan or API billing. Responses name the provider and model that answered. Saved account connections and keys are kept on this Mac, outside the project file. Cloud requests use that provider's connection.
 
@@ -66,8 +68,6 @@ Click the AI pill at the top. The settings list the providers directly.
 - To skip AI, close settings and continue the practice project.
 - For ChatGPT, choose Your ChatGPT plan and Continue with ChatGPT. Complete the browser sign-in, enable plan usage if requested, and choose an available model.
 - For local AI, install and open Ollama separately, then install the model named in the settings and use Warm up now. This earlier build does not install Ollama for you. If you do not already know that setup, use the app without AI rather than changing unfamiliar settings to get through the first project.
-
-A Claude Pro or Max subscription is not a provider option. Your own Anthropic API key is a separate route.
 
 ## Email and confirmation links
 

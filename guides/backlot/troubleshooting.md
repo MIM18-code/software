@@ -36,7 +36,7 @@ Gorilla workbooks, budget XML and schedule XML need a separate export tool that 
 
 ## Call sheet delivery looks stuck
 
-1. Open the issue's delivery history: every attempt and its outcome is listed.
+1. On the issued sheet, each person's row shows their status by email and by text.
 2. Retry failed deliveries; resend to late additions; remind unconfirmed recipients.
 3. A delivery with unknown outcome must be resolved first, by design, so retrying cannot send twice.
 

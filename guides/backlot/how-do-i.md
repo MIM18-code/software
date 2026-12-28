@@ -11,7 +11,7 @@ Short recipes for common jobs in Backlot.
 
 ## Get a breakdown into Movie Magic Scheduling
 
-1. Open Reports and choose **Scheduling export (.sex)** under Courtesy exports. Backlot saves `breakdown.sex` with every active scene, its length, its cast and its elements.
+1. Open Reports, choose **Spreadsheets and other software**, then **Save** beside **Scheduling export**. Backlot saves `breakdown.sex` with every active scene, its length, its cast and its elements.
 2. In Movie Magic Scheduling, import that file as a script.
 
 This is the same format Final Draft calls a Scheduling Export. The format does not carry the board, shoot days, quantities or notes, so your board starts fresh in Movie Magic. Any element in a category Movie Magic lacks, such as Set or Location Details, goes under Miscellaneous.

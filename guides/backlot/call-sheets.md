@@ -70,7 +70,7 @@ To change an issued sheet, issue a correction. Backlot marks the change inside t
 
 ## Delivery history
 
-Once an issue has gone out, each person's row says where they stand, by email and by text. The filters above the list show only those **Not sent**, **Not confirmed**, **Confirmed** or with **Problems**. You can search the list by name, role or job.
+Once an issue has gone out, each person's row shows their status by email and by text. The filters above the list show only those **Not sent**, **Not confirmed**, **Confirmed** or with **Problems**. You can search the list by name, role or job.
 
 1. Retry failed deliveries from the person's row.
 2. Send the same issue to recipients added late.
