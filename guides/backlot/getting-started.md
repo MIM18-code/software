@@ -4,7 +4,7 @@ Start by making a project and importing your screenplay, or add a scene by hand.
 
 Backlot requires an Apple silicon Mac running macOS 13 or later.
 
-**Already sharing a project?** Back up the project folder and update every Mac before you issue a [call sheet](call-sheets.md) in beta 4. Older versions can’t open the project after that.
+**Already sharing a project?** Back up the project folder and update every Mac before you issue a [call sheet](call-sheets.md) in beta 4 or later. Older versions can’t open the project after that.
 
 ## Install without using Terminal
 
@@ -24,7 +24,7 @@ The app does not update itself. To update without Terminal, repeat these steps w
 
 Projects is the starting screen. On a new installation, Recent says "Nothing opened yet". Create a project or open one to start. To see what a working production looks like first, choose **Open the sample**. It is a made-up short film, and the copy is yours to change.
 
-Version 0.8.0 beta 4 includes script import and PDF output. You do not need Python, Chrome or an AI download for the steps below.
+Version 0.8.0 beta 5 includes script import and PDF output. You do not need Python, Chrome or an AI download for the steps below.
 
 ## Make an empty practice project
 

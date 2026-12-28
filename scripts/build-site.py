@@ -112,7 +112,7 @@ APPS = {
     },
     "backlot": {
         "name": "Backlot",
-        "upgrade": "Back up the project folder and update every Mac before issuing a call sheet. Older versions can’t open a project with a call sheet issued in beta 4.",
+        "upgrade": "Back up the project folder and update every Mac before issuing a call sheet. Older versions can’t open a project with a call sheet issued in beta 4 or later.",
         "icon": "assets/backlot-mark.svg",
         "macos": "macOS 13 Ventura or later", "license": "GPL-3.0",
         "category": "BusinessApplication",
