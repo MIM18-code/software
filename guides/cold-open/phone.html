@@ -27,7 +27,7 @@
 <li><strong>Install Tailscale on the iPhone.</strong> On the pairing screen, tap <strong>Connect away from home</strong>, then <strong>Get Tailscale</strong>. Sign in with the same account as the Mac and allow the VPN configuration when prompted.</li>
 <li><strong>Pair through Tailscale.</strong> In the Phone panel, choose Tailscale under Connect through, check Remember this iPhone, choose Start phone pairing…, and confirm with Start Private-Network Link. Scan the QR code in Cold Open on the iPhone. If the panel is showing a pairing code and no Connect through, choose Pair another iPhone (or Stop phone link, for a one-off pairing) to bring it back. The list checks off this step once the iPhone has connected.</li>
 </ol>
-<p>An iPhone you already paired at home has to be paired again this way, because a home pairing only ever reaches the Mac on its own network. Do it at home, after everything you wrote has reached the Mac: what is still waiting belongs to the old pairing and is not sent through the new one. On the iPhone, tap the tray icon at the top right of the script to open Status and check that nothing says Pending. Then choose Disconnect and pair again, confirm Disconnect, and scan the new code.</p>
+<p>An iPhone you already paired at home has to be paired again this way, because a home pairing only ever reaches the Mac on its own network. Do it at home, after everything you wrote has reached the Mac: what is still waiting belongs to the old pairing and is not sent through the new one. On the iPhone, open the script, tap <strong>Status</strong> at the top right and check that nothing says Pending. Then choose Disconnect and pair again, confirm Disconnect, and scan the new code.</p>
 <p>When you leave:</p>
 <ul>
 <li>In the Phone panel, check Keep this Mac awake while it shares with an iPhone. Leave Cold Open and the paired script open, and Tailscale connected.</li>
@@ -35,7 +35,7 @@
 <li>Keep Tailscale on in the iPhone.</li>
 <li>If the iPhone can&#39;t reach the Mac, what you write waits on the phone and sends when it reaches the Mac again.</li>
 </ul>
-<p>The last, optional item on the list is an iCloud Drive folder. Choose it in the Mac&#39;s Phone panel, then choose the same folder on the iPhone: open Status (the tray icon) and tap Choose iCloud Drive fallback folder. When the iPhone can&#39;t reach the Mac, it saves what you write to that folder. Once iCloud has synced the file to the Mac, it lands in the Review inbox.</p>
+<p>The last, optional item on the list is an iCloud Drive folder. Choose it in the Mac&#39;s Phone panel, then choose the same folder on the iPhone: open the script, tap <strong>Status</strong>, then tap <strong>Choose iCloud Drive fallback folder</strong>. When the iPhone can&#39;t reach the Mac, it saves what you write to that folder. Once iCloud has synced the file to the Mac, it lands in the Review inbox.</p>
 <h2 id="notes-and-the-review-inbox">Notes and the Review inbox</h2>
 <p><strong>Notes.</strong> Notes sent from the iPhone do not need a script line and skip review on an editable script. They file straight into Notes, pinned to their passage if you picked one (or unattached if that passage changed). On a read-only script, notes wait in the Review inbox instead.</p>
 <p><strong>Review inbox.</strong> Writing, dictation and scene suggestions arrive in the Review inbox with their attached passage so nothing changes in the script without your review.</p>
@@ -45,8 +45,9 @@
 <li>If the attached passage changed, place the item at the cursor instead (Insert draft at cursor or Save to Cuts at cursor). If a scene suggestion&#39;s destination scene was removed, pick another scene from the list.</li>
 <li>When the live link reconnects, the iPhone shows which items you accepted or discarded.</li>
 </ol>
+<p>The Review inbox holds 100 items per script. When it is full, the iPhone says why and holds new items until you make room.</p>
 <p>Items stay in the Review inbox until you accept or discard them, even after sharing stops.</p>
-<p>The Cold Open iPhone app saves unfinished writing on the phone. If the app closes before you send, it reopens your text. If pairing ends while you write, copy your text before pairing again.</p>
+<p>The Cold Open iPhone app saves unfinished writing on the phone. If the app closes before you send, it reopens your text. If pairing ends while you write, copy your text before pairing again. With no Mac paired, tap the line under the note (<strong>Activity</strong>, or the number of notes waiting) to read and copy what the iPhone has saved.</p>
 <p>Tools &gt; Stop Phone Link ends a one-off pairing. Remembered iPhones stay connected; to remove one, choose Revoke beside it. The Connect through menu at the top of the panel chooses the path: Tailscale, or Home network (with its address and network name if the Mac has more than one).</p>
 <h2 id="limits-worth-knowing">Limits worth knowing</h2>
 <ul>

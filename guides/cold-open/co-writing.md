@@ -51,6 +51,10 @@ node packages/relay/src/cli.ts --port 4455 --host 0.0.0.0
 
 Put the relay address in Settings > Co-writing. The [relay setup instructions](https://github.com/MIM18-code/cold-open/blob/main/packages/relay/README.md) cover its address, TLS and room lifetime. You own the relay; Cold Open and the writers' Macs send script data through it.
 
+## When a co-writer removes your line
+
+If someone deletes or omits the line you are typing in, Cold Open tells you. Keep typing and your words start a new action line there.
+
 ## The writer's name
 
 Settings > Co-writing: "Your name, as other writers see it". Set it before you share; co-writers see this name next to edits.

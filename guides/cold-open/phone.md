@@ -36,7 +36,7 @@ Set up Tailscale on both devices before you leave the Mac. In Phone Companion, o
 5. **Install Tailscale on the iPhone.** On the pairing screen, tap **Connect away from home**, then **Get Tailscale**. Sign in with the same account as the Mac and allow the VPN configuration when prompted.
 6. **Pair through Tailscale.** In the Phone panel, choose Tailscale under Connect through, check Remember this iPhone, choose Start phone pairing…, and confirm with Start Private-Network Link. Scan the QR code in Cold Open on the iPhone. If the panel is showing a pairing code and no Connect through, choose Pair another iPhone (or Stop phone link, for a one-off pairing) to bring it back. The list checks off this step once the iPhone has connected.
 
-An iPhone you already paired at home has to be paired again this way, because a home pairing only ever reaches the Mac on its own network. Do it at home, after everything you wrote has reached the Mac: what is still waiting belongs to the old pairing and is not sent through the new one. On the iPhone, tap the tray icon at the top right of the script to open Status and check that nothing says Pending. Then choose Disconnect and pair again, confirm Disconnect, and scan the new code.
+An iPhone you already paired at home has to be paired again this way, because a home pairing only ever reaches the Mac on its own network. Do it at home, after everything you wrote has reached the Mac: what is still waiting belongs to the old pairing and is not sent through the new one. On the iPhone, open the script, tap **Status** at the top right and check that nothing says Pending. Then choose Disconnect and pair again, confirm Disconnect, and scan the new code.
 
 When you leave:
 
@@ -45,7 +45,7 @@ When you leave:
 - Keep Tailscale on in the iPhone.
 - If the iPhone can't reach the Mac, what you write waits on the phone and sends when it reaches the Mac again.
 
-The last, optional item on the list is an iCloud Drive folder. Choose it in the Mac's Phone panel, then choose the same folder on the iPhone: open Status (the tray icon) and tap Choose iCloud Drive fallback folder. When the iPhone can't reach the Mac, it saves what you write to that folder. Once iCloud has synced the file to the Mac, it lands in the Review inbox.
+The last, optional item on the list is an iCloud Drive folder. Choose it in the Mac's Phone panel, then choose the same folder on the iPhone: open the script, tap **Status**, then tap **Choose iCloud Drive fallback folder**. When the iPhone can't reach the Mac, it saves what you write to that folder. Once iCloud has synced the file to the Mac, it lands in the Review inbox.
 
 ## Notes and the Review inbox
 
@@ -58,9 +58,11 @@ The last, optional item on the list is an iCloud Drive folder. Choose it in the 
 3. If the attached passage changed, place the item at the cursor instead (Insert draft at cursor or Save to Cuts at cursor). If a scene suggestion's destination scene was removed, pick another scene from the list.
 4. When the live link reconnects, the iPhone shows which items you accepted or discarded.
 
+The Review inbox holds 100 items per script. When it is full, the iPhone says why and holds new items until you make room.
+
 Items stay in the Review inbox until you accept or discard them, even after sharing stops.
 
-The Cold Open iPhone app saves unfinished writing on the phone. If the app closes before you send, it reopens your text. If pairing ends while you write, copy your text before pairing again.
+The Cold Open iPhone app saves unfinished writing on the phone. If the app closes before you send, it reopens your text. If pairing ends while you write, copy your text before pairing again. With no Mac paired, tap the line under the note (**Activity**, or the number of notes waiting) to read and copy what the iPhone has saved.
 
 Tools > Stop Phone Link ends a one-off pairing. Remembered iPhones stay connected; to remove one, choose Revoke beside it. The Connect through menu at the top of the panel chooses the path: Tailscale, or Home network (with its address and network name if the Mac has more than one).
 

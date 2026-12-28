@@ -74,6 +74,7 @@ The [tagged Final Draft sample](sample/Night-Ferry-tagged.fdx) includes prop and
 1. Press `⌘O` (File > Open…).
 2. Choose a `.fdx`, `.fountain` or `.screenplay` file. You can also [import from Highland, Fade In, OSF or Celtx](exports.md#import-from-another-screenwriting-app). For a PDF, [preview the layout and open an editable copy](exports.md#import-a-pdf).
 3. To keep a Final Draft or Fountain original untouched, choose File > Save As… and save a Cold Open copy. After that, `⌘S` updates your copy.
+4. If Cold Open says it opened a file as Windows, Mac Roman or UTF-16 text, check the accents and quotes. Older apps saved text that way. `⌘S` changes the file to UTF-8, which current apps read.
 
 Every page in this guide:
 

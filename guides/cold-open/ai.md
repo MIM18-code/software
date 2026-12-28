@@ -54,9 +54,9 @@ Off by default. In Settings > AI choose Off, When I press `⌘Return`, or When I
 
 ## Production questions from Backlot
 
-Under Production answers in Settings > AI, point Backlot project at a Backlot project:
+In Settings > AI, set **Backlot project**:
 
-1. Choose Choose…
+1. Click **Choose…**.
 2. Select your Backlot project folder (or the `project.json` file inside it).
 
 Ask then answers production questions with that project's data. Neither app changes anything in the other's files for this.

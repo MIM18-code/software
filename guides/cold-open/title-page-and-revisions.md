@@ -47,8 +47,8 @@ Use the Production menu for revisions:
 Also in the Production menu:
 
 - Lock Pages and Unlock Pages freeze page breaks so a locked page never reflows. Locked numbers such as 12A keep the script stable across rewrites.
-- Lock Scene Numbers protects the published numbers.
-- Omit Scene grays out a scene with zero pages and keeps its text. Restore Omitted Scene brings it back.
+- Lock Scene Numbers protects the published numbers. If you delete a numbered scene, an OMITTED heading keeps its number. If you delete only the text and leave the empty heading, the heading keeps the number for the scene you write there.
+- Omit Scene replaces a scene with OMITTED and keeps its text. The scene is gray in the scene lists and has no length. The Locations report and Statistics leave it out. Restore Omitted Scene brings it back.
 
 ## Co-writing conflicts
 

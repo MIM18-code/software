@@ -1,10 +1,10 @@
 # Cold Open user guide
 
-Cold Open 0.1.0 beta 49 runs on Apple silicon Macs with macOS 14 or later. You can write with other people, open a Final Draft or Fountain file, and send a script to [Backlot](backlot.md) for production.
+Cold Open 0.1.0 beta 50 runs on Apple silicon Macs with macOS 14 or later. You can write with other people, open a Final Draft or Fountain file, and send a script to [Backlot](backlot.md) for production.
 
 Keep a `.screenplay` copy when you move to another Mac. If Cold Open says **Text saved**, your export left something out. Open **File > Recover Unsaved Scripts** on the Mac where you saved it to [recover the full draft](troubleshooting.md).
 
-Before you share a draft, have every writer update to beta 44 or later. [Watch two writers connect](co-writing.md#in-another-city-tailscale) in 48 seconds.
+Before you share a draft, have every writer update to beta 50, which fixes rare cases where shared edits lost text. [Watch two writers connect](co-writing.md#in-another-city-tailscale) in 48 seconds.
 
 ## Pages
 
@@ -13,7 +13,7 @@ Before you share a draft, have every writer update to beta 44 or later. [Watch t
 | [Getting started](getting-started.md) | Install (DMG or Homebrew), first launch, and a five-minute first project. |
 | [Writing and formatting](writing.md) | Elements, keyboard flow, SmartType, templates, paste formatting, reference script, rhymes, find and replace, tabs. |
 | [Format Draft and dictation](dictation.md) | Turn rough text into screenplay elements, choose which model formats, dictate. |
-| [Scenes, the navigator, and views](scenes-and-views.md) | Reorder scenes, the Characters panel, scene operations, Cards, Outline, Story Map, Beats, Brainstorm. |
+| [Scenes, the navigator, and views](scenes-and-views.md) | Reorder scenes, the Characters panel, scene operations, Cards, Outline, Story Map, Beats, Brainstorm, Storyboard. |
 | [Title page, revisions, and locked scene numbers](title-page-and-revisions.md) | Title pages, colored revisions, locked pages and numbers, omissions, draft history. |
 | [Notes, bookmarks, cuts and alternate lines](script-notes.md) | The Notes panel, which notes reach Final Draft, and alternate lines. |
 | [Reports and sides](reports.md) | The ten reports, their exports, and scene sides. |

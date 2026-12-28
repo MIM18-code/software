@@ -33,7 +33,7 @@ Tools > Pause / Resume Table Read (`⌘⇧Space`) and Tools > Stop Table Read co
 
 ## Casting
 
-The Cast section lists the speaking characters. **What to read aloud** controls whether action, scene headings, parentheticals and character names are spoken. Gender is taken from the script itself: descriptions, role words, pronouns and first names; where those say nothing, your chosen AI provider reads the character's scenes. A cloud provider asks for consent before its first casting request.
+The Cast section lists the speaking characters. **What to read aloud** controls whether action, scene headings, parentheticals and character names are spoken. Gender is taken from the script itself: descriptions, role words, pronouns and first names; where those say nothing, the provider in Settings > AI reads the character's scenes.
 
 1. Choose a voice per character with Choose voice and audition it with the play button beside it.
 2. Choose Recast to give the character a different voice right away. To compare options first, open Audition N voices and choose Use beside the one you want.

@@ -27,11 +27,11 @@ Choose Character with `⌘3`, or press Tab in an empty Action paragraph. Type th
 
 Return advances to the next element in screenplay order. You can change what follows each element in Settings > Writing under "What Return starts next". Bold `⌘B`, italic `⌘I` and underline `⌘U` work as usual.
 
-SmartType suggests character names, locations, transitions and times of day while you type. You can add or exclude entries per project in Settings > Spelling & SmartType.
+SmartType suggests character names, locations, transitions and times of day while you type. When what you typed is already a complete name, Return keeps it. Use the arrow keys to pick a longer one. You can add or exclude entries per project in Settings > Spelling & SmartType.
 
 ## Dual dialogue and acts
 
-- Script > Make Dual Dialogue (`⌘⌥D`) places two speeches side by side.
+- Script > Make Dual Dialogue (`⌘D`) places two speeches side by side.
 - Format > More Elements > New Act and Format > More Elements > End of Act mark act breaks. Templates place them on their own pages.
 
 ## Templates
@@ -87,6 +87,7 @@ Tools > Find Rhymes for Word (or the Rhymes right panel) searches an offline rhy
 
 - Edit > Find… (`⌘F`), Find Next (`⌘G`), Find Previous (`⌘⇧G`).
 - Edit > Find and Replace… (`⌘⌥F`) shows the changes before it applies them.
+- Straight and curly quotes and apostrophes match each other.
 - Edit > Search Across Scripts… searches the saved versions of up to 30 scripts you choose. It looks nothing up with AI and indexes nothing outside the dialog.
 
 ## Renaming characters

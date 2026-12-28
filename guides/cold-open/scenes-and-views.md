@@ -1,6 +1,6 @@
 # Scenes, the navigator, and views
 
-The left sidebar lists your scenes and your characters. Five more views let you work on the same script.
+The left sidebar lists your scenes and your characters. Six more views let you work on the same script.
 
 ## The scene navigator
 
@@ -89,7 +89,7 @@ Choose a view in the middle of the title bar. In a narrow window, choose **Plan*
 
 ![Cards view](images/view-cards.png)
 
-Cards and Outline open on the scene your cursor is in, marked with a thin line at its edge. If the cursor is still in that scene the next time you open them, they stay where you left them.
+Cards and Outline open on the scene your cursor is in, marked with a thin line at its edge. If the cursor is still in that scene the next time you open them, they stay where you left them. Until you close the script, Outline also remembers which sections are collapsed, and Story Map and Beats keep their zoom and position.
 
 In Cards and Outline, drag a scene to move it, or focus its card or heading and press `⌥` with an arrow key.
 
@@ -132,6 +132,6 @@ Final Draft files cannot store sections, structure points, beats, or synopses th
 
 Double-click the board or choose **New beat**, then type a title. Adding a beat never inserts a hidden scene; you move text into a scene yourself when you are ready.
 
-Switch between **Board** and **List** at the top. Cold Open remembers your choice. On the board, drag a card anywhere, or focus the dots at its top left and press an arrow key; `⇧` moves it farther. Give a beat a lane, such as a storyline, and link it to a scene. Zoom sits at 50 to 125 percent. Moving a card never moves screenplay text, and removing one takes a single Undo to bring back.
+Switch between **Board** and **List** at the top. Cold Open remembers your choice. On the board, drag a card anywhere (the board scrolls when you reach its edge), or focus the dots at its top left and press an arrow key; `⇧` moves it farther. Give a beat a lane, such as a storyline, and link it to a scene. Zoom sits at 50 to 125 percent. Moving a card never moves screenplay text, and removing one takes a single Undo to bring back.
 
 When a beat is linked to a scene that has no synopsis, **Use as synopsis** writes the beat's text there. The beat stays. A beat made from a Brainstorm note has a small note button that goes back to it.

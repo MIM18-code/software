@@ -54,6 +54,7 @@ Format Draft for pasted text needs no microphone, only a ready formatter (your s
 2. Paired at home: the iPhone has to be on the same network as the Mac. Away from home this pairing never connects. Back at the Mac, pair through Tailscale ([Phone Companion](phone.md#connect-from-anywhere-tailscale)).
 3. Paired through Tailscale: check that Tailscale is on and signed in to the same account on the iPhone and on the Mac.
 4. What you wrote is not lost. It waits on the iPhone, or goes to the iCloud Drive folder if you chose one, and sends when the iPhone reaches the Mac again.
+5. If the iPhone says to review the saved phone items, it did reach the Mac, but the Review inbox is full. Accept or discard some items in the Phone panel.
 
 ## Backlot will not connect or schedule flags are missing
 
@@ -90,6 +91,10 @@ Update Cold Open on both Macs before moving scenes together. An older version ca
 ## An FDX export refuses to run
 
 A script note is detached from the text it was pinned to. Select the text it belongs to, choose Reattach on the note in the Notes panel, and export again. Cold Open blocks the export instead of saving a changed note.
+
+## The script couldn't be saved
+
+If the file was moved, renamed or locked, its drive isn't connected or the disk is full, the message says so. Your edits stay open in the window. Choose **Save As…** to keep them in another file. Autosave tries again every 30 seconds.
 
 ## The file changed while Cold Open was saving
 
