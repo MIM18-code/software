@@ -4,10 +4,12 @@
 <p>Breakdown lists what each scene needs: cast, props, vehicles, special equipment and other production elements. Backlot counts page eighths and records which characters appear in each scene. The stripboard, schedule, budget and call sheets all read from here, so tag first.</p>
 <p><img src="images/breakdown-stripboard.png" alt="A scene&#39;s breakdown sheet beside its page of the script"></p>
 <p>The left column lists each scene with its page count and element count. The open scene&#39;s breakdown sheet is in the middle, and its script is on the right.</p>
+<h2 id="find-a-scene">Find a scene</h2>
+<p>Use <strong>Find a scene</strong> to search by scene number, set name, cast member or element. Type <code>sc 4</code> to find scene 4. Press Return to open the first match. Press Escape to clear the search.</p>
 <h2 id="bring-in-a-script">Bring in a script</h2>
 <ol>
 <li>Open Breakdown (<code>⌘1</code>) and choose <strong>Script &gt; Import script…</strong>.</li>
-<li>Choose a Final Draft (<code>.fdx</code>) or Fountain (<code>.fountain</code>) file. You can also <a href="getting-started.html#add-one-scene-without-importing-a-script">enter scenes by hand</a>.</li>
+<li>Choose a Final Draft (<code>.fdx</code>), Fountain (<code>.fountain</code>) or <a href="script-import-and-revisions.html#import-a-pdf">PDF script</a>. You can also <a href="getting-started.html#add-one-scene-without-importing-a-script">enter scenes by hand</a>.</li>
 <li>Check the scenes, cast and any changes to scheduled shoot days. Choose <strong>Confirm import</strong> when you’re ready. A tagged Final Draft file brings its breakdown elements with it.</li>
 </ol>
 <h2 id="read-and-tag-a-scene">Read and tag a scene</h2>
@@ -27,6 +29,10 @@
 </ol>
 <p>As you type, Backlot lists elements the production already has. Use the arrow keys and Enter to pick one, so the same prop keeps the same name in every scene.</p>
 <p><code>[</code> and <code>]</code> open the previous and next scene. Press <code>⌘/</code> for every shortcut.</p>
+<h2 id="add-an-item-to-scenes-that-share-a-vehicle-or-prop">Add an item to scenes that share a vehicle or prop</h2>
+<p>Open the picture car’s <strong>Details</strong> and choose <strong>Add a related item…</strong>. Pick <strong>Stunts</strong> and enter <code>Precision driver</code>. Uncheck scenes where the car stays parked. Backlot skips omitted scenes and any scene that already has the tag.</p>
+<p>If two scenes are selected, choose <strong>Add to 2 scenes</strong>. Undo removes only the tags you just added. This edit doesn’t book a person or add the driver to future scenes.</p>
+<p>An agent can do the same thing. Have it read <code>/script/scenes</code>, match both category and name, and show you the scenes with the car. When you approve the list, it can submit one <code>project_transact</code> with the reviewed revision and a <code>scene.addElement</code> operation for each selected scene that needs the driver.</p>
 <h2 id="give-an-element-a-quantity-or-a-note">Give an element a quantity or a note</h2>
 <p>Point at an element and choose <strong>Details</strong>. The quantity and note belong to this scene.</p>
 <h2 id="follow-one-element-through-the-picture">Follow one element through the picture</h2>
@@ -38,6 +44,29 @@
 <li>If the same thing is written two ways, choose <strong>Make them one</strong>. If a similar element is listed under <strong>May be the same</strong>, choose <strong>Merge into this</strong>.</li>
 </ul>
 <p>Undo takes back any of these in one step.</p>
+<h2 id="link-one-item-to-another">Link one item to another</h2>
+<p>A pickup needs its matching keys in every scene where it appears. It only needs a precision driver for the chase.</p>
+<ol>
+<li>In <strong>Breakdown</strong>, open the pickup’s <strong>Details</strong> and click <strong>Link another item…</strong>.</li>
+<li>Choose a category and enter the item name.</li>
+<li>Choose what happens when the pickup appears, then click <strong>Save link</strong>.</li>
+</ol>
+<p><strong>Suggest for review</strong> is the default. To review the precision driver, open <strong>Linked items</strong>, check the chase scenes, and click <strong>Add to selected</strong>. Check the scenes with the parked pickup and click <strong>Skip selected</strong>. Leave any scene unchecked to decide later.</p>
+<p><strong>Always add automatically</strong> fits items like the keys. Check how many scenes will change before you save. Backlot adds the keys to every current and future scene with the pickup, including scenes from a new draft. A linked item can trigger its own automatic links, and each item appears once per scene.</p>
+<h3 id="make-an-exception">Make an exception</h3>
+<p>To exclude scenes from a link, open <strong>Linked items</strong>, select the scenes, and click <strong>Skip selected</strong>. Backlot remembers each skipped scene even when scene numbers change. When you skip an automatic link, Backlot removes only the tag that link added. Existing tags from the script, another active link, or a manual entry stay on the breakdown sheet. Any tag with a quantity or note also stays. To reverse a skip, open <strong>Skipped</strong> and choose <strong>Restore</strong> for an automatic link or <strong>Reconsider</strong> for a suggestion.</p>
+<p><strong>Switch to review</strong> keeps all existing tags on the breakdown sheets. <strong>Switch to automatic…</strong> asks you to confirm, then adds the item to the remaining matching scenes. Both options keep your skipped scenes. Undo takes back one change, including any tags that change added.</p>
+<p>Links work one way, so adding keys does not add a pickup. <strong>Remove link</strong> deletes the rule and keeps all existing tags. <strong>Rename it in all of them</strong> updates the link rule to the new name. Renaming an item in one scene leaves the link rule on the original name. Tagging the driver does not book anyone.</p>
+<p>Once you save a link, everyone opening this project needs a version of Backlot with Linked items. Removing the link later doesn’t change that. If someone uses an older version, send a PDF of the breakdown.</p>
+<h2 id="flag-an-unavailable-vehicle-prop-or-piece-of-equipment">Flag an unavailable vehicle, prop or piece of equipment</h2>
+<p>In Breakdown, open <strong>Details</strong> for an item and click <strong>Add dates</strong> under <strong>Unavailable dates</strong>. Enter a start date and an end date. Both dates count. Use the same date for one day, for example when the hero car goes into the shop Tuesday. Remove a date range with the <strong>×</strong> beside it.</p>
+<p>Once you add dates, everyone opening this project needs Backlot 0.8.0 beta 8 or later.</p>
+<ul>
+<li>The stripboard flags each shoot day that calls for that name and category during the blocked dates.</li>
+<li>An item tracked in Day out of days gets an outline there. The printed grid leaves out the reason.</li>
+<li>Merging items keeps dates from both.</li>
+<li>Renaming the item in some scenes keeps the dates under both names.</li>
+</ul>
 <h2 id="keep-track-of-what-is-done">Keep track of what is done</h2>
 <p>Choose <strong>Mark broken down</strong> when a scene is finished, or press <code>⌘Enter</code> to mark it and open the next scene left. The list shows how far you are, such as “41 of 118 scenes broken down”. Click <strong>Show 77 left</strong> to list only the rest.</p>
 <p>If you accept a script change to a scene after marking it, the scene counts as unfinished again and Backlot shows what changed. Look it over and mark it again.</p>

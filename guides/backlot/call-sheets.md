@@ -42,6 +42,8 @@ Choose **Make sides** for your day to save a PDF. If the attached pages differ f
 
 To mark sides with each person's name, check **A copy for each person, marked with their name** and pick the people. The cast working that day are selected for you. Backlot saves one PDF for each person in a folder beside the call sheets, with their name across every page. Sides attached to the call sheet email are the unmarked copy.
 
+When you ask an agent to make sides, it checks each scene against the last import. Review changed pages before asking the agent to retry. If the pages change again, the agent must show you the new warning. For a call sheet with changed sides, import the new draft in **Breakdown**, or review the pages in **Distribute** and send the sheet yourself. The same rule applies to PDF, Final Draft and Fountain attachments. Named copies are PDFs only.
+
 ## Distribute
 
 Issue a call sheet, then send it by email, as a text message, or as a phone-friendly published page. The Distribute list shows everyone on the sheet, one row per person. Switch between **Email** and **Text**, select who to send to and choose **Send**. Recipients confirm receipt from their copy, and you can remind anyone who has not confirmed.

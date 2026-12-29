@@ -68,6 +68,7 @@ File > Draft History… (`⌘⇧H`) lists the versions of this script kept on yo
 Choose a version to see what has changed since then: the scenes that differ, then each changed line with added and removed words marked. Choose a line to go to it in the script. Full text shows the whole version.
 
 - **Compare with current** opens the version beside the current draft in Compare Drafts, in two columns.
+- **Compare saved versions…** appears when you select an older version. Choose a later version from the menu. Both drafts stay as you saved them, even if someone is still editing the open script.
 - **Open as new draft** opens the version as an unsaved script in its own window, with its notes, beats, tags and locks. The script you have open stays as it is.
 - **Restore…** puts the whole version, or one scene of it, back into the open script. Your current draft is kept in the history first, and Undo reverses the restore.
 - **Remove…**, in the menu at the end of a version's row, deletes that version.
@@ -77,3 +78,15 @@ When you export a PDF, Final Draft, Fountain or Movie Magic file, a watermarked 
 Draft History holds up to 64 versions and 128 MiB for each script. Each version can be up to 32 MiB, including pictures. When it is full, the oldest automatic versions go first, and the last 10 exported versions after those. Up to 20 named versions are never cleared to make room. The history is separate from the screenplay file and from crash recovery.
 
 A Cold Open file keeps its link to Draft History across restarts. Final Draft and Fountain files cannot hold one.
+
+## Compare a writer’s edits
+
+1. In **File > Draft History…**, select the earlier version and choose **Compare with current** or **Compare saved versions…**. To compare a file on disk with your open script, use **Tools > Compare Drafts…**.
+2. In **Tracked edits**, choose a writer or set **From** and **Through**. Each date includes the whole day in your local time. The filter uses the day Track Changes recorded the edit. The dates beside the draft names show when you saved each version.
+3. Each entry shows which draft had the pending edit. Check **Include edits in both drafts** to see edits that stayed the same. When you compare with the open script, **Go to edit** jumps to the passage and selects the change in the Track Changes panel.
+
+When a scene move is marked **Suggested via AI Apps**, the writer shown approved the move.
+
+If an edit appears only in the earlier draft, someone may have accepted it, rejected it or changed it again. Check **Inline** or **Side by side** to see which words made it into the later draft. These views include untracked changes, which don’t record an author.
+
+FDX and Fountain files don’t store Track Changes. When you choose one as the earlier draft, **Tracked edits** lists the open script’s pending edits. Some may predate that file.

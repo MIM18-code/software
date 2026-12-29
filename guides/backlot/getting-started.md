@@ -24,7 +24,7 @@ The app does not update itself. To update without Terminal, repeat these steps w
 
 Projects is the starting screen. On a new installation, Recent says "Nothing opened yet". Create a project or open one to start. To see what a working production looks like first, choose **Open the sample**. It is a made-up short film, and the copy is yours to change.
 
-Version 0.8.0 beta 7 includes script import and PDF output. You do not need Python, Chrome or an AI download for the steps below.
+The Mac app includes script import and PDF output. You can follow the steps below without installing Python, Chrome or an AI model.
 
 ## Make an empty practice project
 
@@ -48,12 +48,12 @@ For a script in Cold Open, choose **Start from Cold Open** in New project and cl
 ## Import a screenplay
 
 1. On an empty Stripboard or in Breakdown, click **Import script**.
-2. Choose a `.fdx` or `.fountain` screenplay. You can use the [six-scene Fountain sample](sample/Night-Ferry.fountain) or [tagged Final Draft sample](sample/Night-Ferry-tagged.fdx).
+2. Choose a `.fdx`, `.fountain` or [PDF screenplay with selectable text](script-import-and-revisions.md#import-a-pdf). You can use the [six-scene Fountain sample](sample/Night-Ferry.fountain) or [tagged Final Draft sample](sample/Night-Ferry-tagged.fdx).
 3. Review the proposed scenes, page lengths, cast and tags. Cancel keeps the project unchanged.
 4. Click **Confirm import** when the preview matches your script. The scenes appear in Breakdown and under Unscheduled in Stripboard.
 5. In Breakdown, each scene’s script appears beside its breakdown sheet. In Stripboard, click **Start with scene 1** to schedule the opening scene, or drag a different scene onto the board.
 
-Fountain carries no breakdown tags. Both formats work without AI or another reader. [Script import and revisions](script-import-and-revisions.md) explains revised drafts and missing-scene choices.
+Only a tagged Final Draft file brings in breakdown elements. The Mac app reads all three formats without AI. [Script import and revisions](script-import-and-revisions.md) explains revised drafts and missing-scene choices.
 
 ![Imported screenplay scenes in a practice project](images/first-run-import-success.png)
 

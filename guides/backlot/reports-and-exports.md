@@ -6,9 +6,21 @@ The Reports view previews and saves production reports in standard printed layou
 
 ## The reports
 
-Budget topsheet and detail, cost report, budget comparison, stripboard, one-line schedule, shooting schedule, breakdown sheets, element list, department list, day out of days, cast list, crew list, location list, shot list, production calendar, cash flow by week, deal memos, editor log, purchase orders, and petty cash reconciliation.
+Budget topsheet and detail, selected accounts, cost report, budget comparison, stripboard, one-line schedule, shooting schedule, breakdown sheets, element list, department list, day out of days, cast list, crew list, location list, shot list, production calendar, cash flow by week, deal memos, editor log, purchase orders, and petty cash reconciliation.
 
 Select a report to preview its printed layout before saving anything. The preview is what prints. Type in **Search reports** to find one by name or by what it holds.
+
+### Print a department budget
+
+In **Reports**, choose **Selected accounts**. Search by account number or name, then check each account you want. New searches keep the accounts you already checked.
+
+The preview shows line descriptions, quantities, rates, estimated amounts and a subtotal before fringes and contingency. Formula lines show the amount only. The report leaves out actuals, notes, formulas and production totals. Check the line descriptions for anything private before you click **Save PDF**.
+
+### Print cost groups
+
+Use **Reports > Cost groups** to print lines that belong together across departments. [Set up the groups in Budget](budget-and-costs.md#estimate-a-second-unit) first. Check the groups, review the preview and choose **Save PDF**.
+
+The PDF lists a total for each group and then the lines by account. When you select several groups, each line shows which of those groups include it. If two groups share a truck, the combined subtotal counts it once. The estimate includes line descriptions, quantities, rates and estimated amounts before fringes and contingency. Formula lines show the amount only. The PDF leaves out actuals, formulas, notes, unselected lines and the budget grand total.
 
 ### Breakdown sheets
 
@@ -24,15 +36,17 @@ Export production book writes every report into one dated folder. Keep it for yo
 
 ## Interchange exports
 
+In **Search reports**, type `Movie Magic` and press Return. Choose **Save** next to **Scheduling export**. The `.sex` file contains the scene lengths, cast and elements. Import it as a script in Movie Magic Scheduling. You still need to build the board there.
+
+Type `payroll` to find the timecard CSV or `Gorilla` for workbooks. Choose **Show all files** to return to the full list.
+
 | Export | Format |
 | --- | --- |
 | Budget for Gorilla | Excel workbook (.xlsx) that Gorilla's budget import opens |
 | Stripboard and day out of days | Excel workbooks (.xlsx) |
 | Budget and schedule | XML |
 | Breakdown for Movie Magic Scheduling | Scheduling export (.sex) |
-| Written file and payroll | Transactions CSV, payroll timecard CSV (hours from each day report's [crew in and out](day-reports.md#crew-in-and-out)) |
-
-Use these exports when a line producer or accountant works in other software.
+| Ledger and payroll | Transactions CSV and timecard CSV (hours from each day report's [crew in and out](day-reports.md#crew-in-and-out)) |
 
 **Movie Magic does not open the XML files.** Movie Magic Budgeting can save a budget as XML but cannot open one, and Movie Magic Scheduling opens its own files and imports scripts. Use the XML when another program or person asks for the figures in that format. Backlot can also read its own schedule XML back in. To get a breakdown into Movie Magic Scheduling, use the [scheduling export](how-do-i.md#get-a-breakdown-into-movie-magic-scheduling).
 

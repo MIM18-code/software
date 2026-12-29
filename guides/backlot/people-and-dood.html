@@ -20,6 +20,8 @@
 <li>Choose <strong>Import</strong>. It is one change, so <code>⌘Z</code> takes the whole list back out.</li>
 </ol>
 <p>Contacts prints as the crew list from <a href="reports-and-exports.html">Reports</a>, grouped by department in call sheet order.</p>
+<h3 id="preview-a-crew-list-with-an-agent">Preview a crew list with an agent</h3>
+<p>Paste spreadsheet rows into <code>sheet</code> for <code>crew_import_preview</code>. It reads CSV or tab-separated text and shows who is new, who matches an existing contact, and which fields would change. Check <code>needsChoice</code>. Pass a <code>choices</code> list with <code>row</code> and <code>choice</code> for each entry and run the preview again. The choices are <code>add</code>, <code>update</code> and <code>skip</code>. If <code>transaction</code> is null, there are no edits to save or a row still needs a decision. Once you approve the changes, pass the returned <code>transaction</code> to <code>project_transact</code>. It checks the revision and saves all edits together. Backlot sends nothing to the crew.</p>
 <h2 id="dood">DOOD</h2>
 <p>The DOOD uses the <a href="stripboard.html">stripboard</a> days, the <a href="calendar.html">calendar</a> dates and the People data, so set those up first. It reports each cast member&#39;s work days, travel days and holds. On a SAG-AFTRA agreement, a performer kept on an overnight location is held, and paid, for every day away from home. Other holds between work days appear only while union status is unknown or when a performer&#39;s engagement allows holds: non-union projects and the SAG-AFTRA low budget agreements waive them.</p>
 <p>The DOOD prints in standard form from <a href="reports-and-exports.html">Reports</a>.</p>

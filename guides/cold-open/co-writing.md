@@ -6,6 +6,8 @@ Co-writers edit the same draft. Each writer has a separate cursor. You can also 
 
 ## Share
 
+Before you share, ask every writer to choose **Cold Open > Check for Updates…** and install any available update. Even if the host has updated, a writer on an older version can still change a paragraph’s type for everyone by pressing Undo.
+
 Open the script and choose **File > Share for Co-writing**. Choose [the same network](#on-the-same-network) if you’re both on the same Wi-Fi. Otherwise, follow the [Tailscale steps](#in-another-city-tailscale) below. If your team runs its own server, see [your own relay](#in-another-city-your-own-relay).
 
 Keep your Mac awake and the script open while you write together. **Waiting for a co-writer** means nobody else has joined yet. Once they join, you’ll see both names in the Co-writing panel.

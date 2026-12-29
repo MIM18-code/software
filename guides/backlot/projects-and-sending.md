@@ -49,15 +49,12 @@ To work in one project together instead of passing copies, see [Sharing a projec
 
 Backlot cannot combine two sets of edits. While the other person has the project, leave your copy alone. If both copies changed, Backlot says so before replacing. Replacing keeps only theirs, and you can go back to the saved backup whenever you want. To keep both side by side, choose Open as Separate Project.
 
-## Approving a send an assistant prepared
+## Review a crew message
 
-Claude, or another program on this Mac that uses Backlot, can prepare an email of a call sheet, a reminder, texts to the crew or a daily report, but it can't send any of them. The send waits until you approve it in the Backlot window.
+Open the project in Backlot on the host Mac before connecting an agent. If the agent opened the project first, disconnect the agent and reopen the project in Backlot. Only that window can approve call sheets, reminders, texts or day reports. Guests can’t see approval requests.
 
-1. A notification says what is waiting, for example "Claude wants to send the Day 4 call sheet", and a badge beside the share button says how many sends are waiting. The Distribute panel and the daily report show a link to a send prepared for them.
-2. Click the badge to open Approvals. Each card shows exactly what would go out: the account it sends from, the attachment and sides, the note, each recipient's status on the sheet, and anyone skipped. Warnings come first: a sheet that no longer matches the board, people who aren't on the sheet, and contact details the program changed since a person last edited them.
-3. Approve and Send asks once more, with Cancel as the default. Backlot then sends exactly what the card showed and the card follows the send to its end. For texts, Messages opens on this Mac with the texts ready, and sending them is up to you.
-4. Decline sends nothing. You can tell the program why.
+Click the badge by **Share** to open **Approvals**. Check the sending account, note, attachments, sides, recipients and anyone skipped. Look for warnings about a sheet that no longer matches the board, someone missing from the sheet or contact details an agent changed.
 
-If the project changed after the program asked (a new issue, a changed address, another mail account), the card turns gray, lists what changed and sends nothing. Ask the program to prepare the send again. A request nobody answers expires after 24 hours.
+**Approve and Send** asks for confirmation. You still send texts yourself in Messages. **Decline** cancels the request and lets you say why.
 
-Only this Mac's Backlot window can approve. A guest in a shared project never sees these requests. If another program, such as an MCP client, opened the project in the background, Approvals lists the requests but can't approve them until you close that program and open the project here.
+If the sheet, an address or the sending account changes, Backlot blocks the request. Ask the agent to prepare a new one. Unanswered requests expire after 24 hours.

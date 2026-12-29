@@ -16,6 +16,19 @@ An account's lines work like a spreadsheet. Enter saves and moves down, Tab move
 
 **Find a code, name or amount** at the top looks through every line in the budget and shows the total of what it finds.
 
+## Estimate a second unit
+
+1. In **Budget > Budget tools > Cost groups…**, choose **New group** and enter “Second unit”.
+2. Check the lines you need in Camera, Transport and Locations. New searches keep the lines you already checked. Clear the search and choose **Selected only** to see the whole group.
+3. Review the total before fringes and contingency, then choose **Save group**.
+4. In **Reports > Cost groups**, check the groups to print, review the estimate and choose **Save PDF**.
+
+A group includes each whole line in the active budget alternative. If the second unit only needs the truck for two of its five days, put those two days on their own line before grouping. Changing or removing a group leaves the lines and the budget total alone.
+
+Each group has its own estimate. The combined subtotal counts a shared line only once. See [Print cost groups](reports-and-exports.md#print-cost-groups) for what the PDF includes.
+
+Once you save a group, everyone opening this project needs a version of Backlot with Cost groups. If someone uses an older version, send a PDF of the estimate instead.
+
 ## Import a budget from a spreadsheet
 
 Backlot reads Excel workbooks (.xlsx), CSV files and tab-separated text.
@@ -33,6 +46,12 @@ Some files can be read two ways. Movie Magic prints a Subtotal on every line and
 Where a file's total for a line is not its quantity times its rate, Backlot keeps the file's total as a flat amount and writes the quantity and rate in the line's notes. It does the same with a rate in fractions of a cent, such as 0.585 a mile.
 
 **Budget tools** > **Save as a spreadsheet** saves every account and line as a CSV file. You can import that file again here, or into another budget program that reads spreadsheets.
+
+### Preview a budget with an agent
+
+Copy your budget rows and column headings from the spreadsheet. Pass the copied CSV, tab-separated or semicolon-separated text to `budget_import_preview` in `sheet`. If `ask` comes back, set the columns or the decimal mark and preview again. Use `european: true` for a decimal comma and `european: false` for a decimal point.
+
+Review `left` for any skipped rows or cells. A line with a quantity and two unreadable prices can appear at zero. Correct the rate or total in the sheet and preview it again. Compare the totals against your spreadsheet. Check which budget the import will open. If your current budget already has lines, the import creates and opens a new alternative. The original stays available. Ask the agent to wait for your approval before it passes `transaction` to `project_transact`. If `transaction` is null, nothing is ready to save. For an Excel workbook, use the import window in Backlot.
 
 ## Alternatives
 

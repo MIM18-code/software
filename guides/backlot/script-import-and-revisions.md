@@ -5,7 +5,7 @@ Import a file to work from a saved draft. If the writer uses Cold Open, they can
 ## Import a file
 
 1. Open Breakdown (`⌘1`) and choose **Script > Import script…**.
-2. Select a Final Draft (`.fdx`) or Fountain (`.fountain`) file. Both readers come with Backlot. You can also [enter scenes by hand](getting-started.md#add-one-scene-without-importing-a-script).
+2. Choose a Final Draft (`.fdx`), Fountain (`.fountain`) or [PDF script](#import-a-pdf). You can also [enter scenes by hand](getting-started.md#add-one-scene-without-importing-a-script).
 3. Check the proposed scenes, cast and page counts. A tagged Final Draft file also brings in breakdown elements such as props.
 4. Choose **Confirm import** to update the project.
 
@@ -24,6 +24,22 @@ A scene’s breakdown sheet lists anyone named in the script who isn’t in the 
 Backlot uses scene lengths measured by Cold Open or stored in a Final Draft file. If a file leaves lengths out or uses placeholders, Backlot marks its own estimates. A new estimate won’t replace a page count you already have.
 
 If a file won’t open, keep the original and see [Troubleshooting](troubleshooting.md).
+
+## Import a PDF
+
+When Backlot detects a cover page, it leaves it out of the saved copy. A PDF has no locked script pages, so importing it clears old script page numbers on matched scenes. It keeps production lengths you’ve set.
+
+Start with an unlocked PDF up to 8 MB. Try selecting a line of dialogue. If the whole page is a single image, run text recognition (OCR) first.
+
+1. In **Breakdown > Script > Import script…**, choose the PDF.
+2. If Backlot finds pages before the first scene, check the original PDF. Leave **Keep these pages in the script** unchecked for a cover or contact information. Check it only when those pages belong in the script. Anyone who gets a shared copy can read them.
+3. Open **Scenes in PDF order** and compare the headings, numbers and lengths with the original. **Assigned** means Backlot filled in a missing number. Starting pages and lengths are estimates and may differ from the PDF.
+4. Compare any pages without selectable text against the original PDF. Check the box only if they contain no script text. If they do, cancel and run OCR first.
+5. Choose **Confirm import**.
+
+Backlot reads the PDF on your Mac and leaves the original untouched. It saves an FDX copy in the project’s `pdf-script` folder for reading and printing sides. Keep that folder with the project. When revisions arrive, import the new PDF. Your existing breakdown tags stay in place.
+
+A shared `.backlot` copy includes only the current script. If you use Undo to restore an earlier breakdown, choose its matching script again.
 
 ## Review a revised draft
 
@@ -46,6 +62,10 @@ Confirm the import when the preview matches your decisions. Backlot marks change
 4. Choose **Review changes** to check a copy of the script as it stood when you clicked. You decide which changes to import. The writer can keep working.
 
 Backlot cannot edit the writer’s script. If the writer stops sharing, you can still review the last copy Backlot received.
+
+### Save a live draft for review
+
+In **Breakdown**, choose **Script > Watch for changes…** and paste the read-only invite from Cold Open. Once the link connects, ask your agent to run `script_live_snapshot`. It saves an FDX file in the project's `live-script` folder. If you edited an earlier copy, Backlot keeps your edits and saves the current draft separately. Pass the returned `path` to `breakdown_import` as `scriptPath`. Review the scene changes before you apply the import. Saving a snapshot does not change the script or board.
 
 ## Video walkthrough
 

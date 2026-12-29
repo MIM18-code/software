@@ -1,10 +1,10 @@
 # Cold Open user guide
 
-Cold Open 0.1.0 beta 50 runs on Apple silicon Macs with macOS 14 or later. You can write with other people, open a Final Draft or Fountain file, and send a script to [Backlot](backlot.md) for production.
+Cold Open 0.1.0 beta 51 runs on Apple silicon Macs with macOS 14 or later. You can write with other people, open a Final Draft or Fountain file, and send a script to [Backlot](backlot.md) for production.
 
 Keep a `.screenplay` copy when you move to another Mac. If Cold Open says **Text saved**, your export left something out. Open **File > Recover Unsaved Scripts** on the Mac where you saved it to [recover the full draft](troubleshooting.md).
 
-Before you share a draft, have every writer update to beta 50, which fixes rare cases where shared edits lost text. [Watch two writers connect](co-writing.md#in-another-city-tailscale) in 48 seconds.
+Before you share a draft, have every writer update to beta 51. Older versions can lose text or formatting when two people cut, move or undo at the same time. [Watch two writers connect](co-writing.md#in-another-city-tailscale) in 48 seconds.
 
 ## Pages
 

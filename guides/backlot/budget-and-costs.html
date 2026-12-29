@@ -13,6 +13,16 @@
 </ol>
 <p>An account&#39;s lines work like a spreadsheet. Enter saves and moves down, Tab moves to the next cell, the arrow keys move between cells, <code>⌘Enter</code> adds a line below the current line, and <code>1,000</code> is read as 1000. Hold Shift and press an arrow key, or drag, to select a block. You can copy that block into a spreadsheet, or paste a block from a spreadsheet. Backlot shows what will change before applying it.</p>
 <p><strong>Find a code, name or amount</strong> at the top looks through every line in the budget and shows the total of what it finds.</p>
+<h2 id="estimate-a-second-unit">Estimate a second unit</h2>
+<ol>
+<li>In <strong>Budget &gt; Budget tools &gt; Cost groups…</strong>, choose <strong>New group</strong> and enter “Second unit”.</li>
+<li>Check the lines you need in Camera, Transport and Locations. New searches keep the lines you already checked. Clear the search and choose <strong>Selected only</strong> to see the whole group.</li>
+<li>Review the total before fringes and contingency, then choose <strong>Save group</strong>.</li>
+<li>In <strong>Reports &gt; Cost groups</strong>, check the groups to print, review the estimate and choose <strong>Save PDF</strong>.</li>
+</ol>
+<p>A group includes each whole line in the active budget alternative. If the second unit only needs the truck for two of its five days, put those two days on their own line before grouping. Changing or removing a group leaves the lines and the budget total alone.</p>
+<p>Each group has its own estimate. The combined subtotal counts a shared line only once. See <a href="reports-and-exports.html#print-cost-groups">Print cost groups</a> for what the PDF includes.</p>
+<p>Once you save a group, everyone opening this project needs a version of Backlot with Cost groups. If someone uses an older version, send a PDF of the estimate instead.</p>
 <h2 id="import-a-budget-from-a-spreadsheet">Import a budget from a spreadsheet</h2>
 <p>Backlot reads Excel workbooks (.xlsx), CSV files and tab-separated text.</p>
 <ol>
@@ -26,6 +36,9 @@
 <p>Some files can be read two ways. Movie Magic prints a Subtotal on every line and the account&#39;s Total beside its last line, and a European file writes 1,250.50 as 1.250,50. In some files <strong>Amount</strong> is how many days or units, and in others it is what the line costs. Backlot uses the reading whose lines add up to the file&#39;s own totals, and says at the top which one that is. If the file doesn&#39;t settle it, choose on the <strong>Columns</strong> tab before you import.</p>
 <p>Where a file&#39;s total for a line is not its quantity times its rate, Backlot keeps the file&#39;s total as a flat amount and writes the quantity and rate in the line&#39;s notes. It does the same with a rate in fractions of a cent, such as 0.585 a mile.</p>
 <p><strong>Budget tools</strong> &gt; <strong>Save as a spreadsheet</strong> saves every account and line as a CSV file. You can import that file again here, or into another budget program that reads spreadsheets.</p>
+<h3 id="preview-a-budget-with-an-agent">Preview a budget with an agent</h3>
+<p>Copy your budget rows and column headings from the spreadsheet. Pass the copied CSV, tab-separated or semicolon-separated text to <code>budget_import_preview</code> in <code>sheet</code>. If <code>ask</code> comes back, set the columns or the decimal mark and preview again. Use <code>european: true</code> for a decimal comma and <code>european: false</code> for a decimal point.</p>
+<p>Review <code>left</code> for any skipped rows or cells. A line with a quantity and two unreadable prices can appear at zero. Correct the rate or total in the sheet and preview it again. Compare the totals against your spreadsheet. Check which budget the import will open. If your current budget already has lines, the import creates and opens a new alternative. The original stays available. Ask the agent to wait for your approval before it passes <code>transaction</code> to <code>project_transact</code>. If <code>transaction</code> is null, nothing is ready to save. For an Excel workbook, use the import window in Backlot.</p>
 <h2 id="alternatives">Alternatives</h2>
 <p>An alternative is a full second plan. Making one copies lines and rates, never money spent. Every alternative shows the same actuals, so switching changes only the plan. Use one to compare a five-day and a six-day shoot.</p>
 <p>Choose <strong>Budget tools</strong> &gt; <strong>New alternative…</strong> to make the first. After that, the name beside the Budget title says which budget is open. Choose that name to see every alternative with its total and its difference from the main budget. From that menu you can open, rename or remove one. The main budget is the one you started with. While an alternative is open, a bar under the title gives the difference in total, and the topsheet and the lines show it row by row.</p>

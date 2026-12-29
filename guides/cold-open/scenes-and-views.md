@@ -95,6 +95,18 @@ In Cards and Outline, drag a scene to move it, or focus its card or heading and 
 
 In Cards and Outline, scenes without a synopsis show their opening in gray until you type one: the action, or the first lines of dialogue when a scene has no action. To color a scene, point at it or move the keyboard focus to it and use the circle beside its heading. When an AI provider is ready in Settings > AI, each card offers **Summarize** (or **⋯ > Rewrite synopsis** once a synopsis exists), and the bar above the cards offers **Summarize all cards** to fill cards without a synopsis while keeping any synopsis you already wrote. Every synopsis is one Undo step.
 
+## Move several scenes and check act lengths
+
+1. In **Outline > Plan scenes**, set a page target for each act you want to track. Each top-level section counts as an act. On a TV script, **New Act** starts an act and **End of Act** closes it. Moving a scene leaves New Act and End of Act lines in place. Enter a whole number, a fraction like 24 3/8, or a decimal like 24.375. The up and down arrows adjust the target by 1/8 page. The targets stay in this window until you close the script.
+2. Check the scenes to move, even if they’re in different acts. Shift-click or press Shift+Space to select a visible range. Collapsing a section keeps its checked scenes selected.
+3. Pick the destination section. Choose the scene to insert before, or the end of the section. If that spot falls inside a sequence, the menu names the sequence.
+4. Compare the current and projected lengths above the outline. Cold Open uses your print settings and adds up scene lengths rounded to eighths of a page. The sum can differ from the printed page count.
+5. Click **Move scenes**. The scenes stay in script order and remain checked. One Undo puts them back. Choose **Clear selection** before you start another group.
+
+A scene ends at the next scene heading or section. An act’s page count includes printed action before its first scene. Moving a scene leaves that action in place.
+
+Omitted scenes stay in place. You can preview a move in a read-only, numbered or locked script. To apply it, use an editable draft without scene numbers or production locks.
+
 ## Plan beside the script
 
 In Cards, Outline, Beats or Storyboard, click **Beside script**. You can also choose **View > Show Cards Beside Script** while writing. The plan opens on the right. Drag its left edge to resize it.

@@ -63,13 +63,18 @@ Ask then answers production questions with that project's data. Neither app chan
 
 ## Connect another AI app on your Mac
 
+For a saved file, you can [inspect the script and preview edits in Terminal](exports.md#inspect-or-edit-a-saved-script). That works without sharing a live window.
+
 An AI app that accepts local MCP servers can work with the script in one Cold Open window. You can use this separately from Settings > AI.
 
 1. Open the script, then choose **Tools > AI Apps…**. Expand **Connect an AI app**.
 2. Click **Copy settings**. Add the Cold Open entry to the other app’s MCP settings. Keep any servers already listed there. If the app takes the command and arguments separately, use the path shown under `command` and the argument `mcp`. If you installed Cold Open with Homebrew and the other app can find it on your path, you can also use `cold-open` as the command.
 3. Click **Share this script**. In the other app, ask for the scene list. Cold Open asks before releasing any text. Click **Allow** only if you just started the request.
 4. Try “Find the first mention of the ferry and show me the line.” You can also ask the app to suggest a replacement. Review the original and suggested wording in Cold Open. **Apply edit** changes one paragraph. **Dismiss** leaves it alone. If a co-writer changed the line in the meantime, ask for a fresh suggestion.
-5. Click **Stop sharing** in the panel when finished. Closing the window or switching scripts also ends the connection. Click the sharing message at the bottom of the window to get back to the panel.
+5. Try “Move the two dock scenes together before the first car scene.” Check the scene order and destination in **Suggested scene move**. If the move changes an act’s length, you’ll see the current and projected page counts. Choose **Move scenes** to apply the move or **Dismiss** to leave the script alone. If the draft changed, dismiss the suggestion and ask again.
+6. Click **Stop sharing** in the panel when finished. Closing the window or switching scripts also ends the connection. Click the sharing message at the bottom of the window to get back to the panel.
+
+For a scene move, the app uses the scene IDs from `cold_open_outline` and calls `cold_open_propose_scene_move` with `sceneIds`, `beforeSceneId` and a reason. Use `null` for the end of the script. The reply `awaiting_writer` means the writer still has to decide. Scene moves require an unnumbered, unlocked draft. With Track Changes on, a move you approve is marked **Suggested via AI Apps** and shows your name as the approver.
 
 An approved app can read unsaved screenplay text and may send it to its own provider. The connection omits the title page, notes, omitted scenes and planning material. It has no commands to open, save, export or delete files. Cold Open starts with sharing off.
 

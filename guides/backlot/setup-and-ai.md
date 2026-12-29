@@ -17,6 +17,28 @@ You only set up the optional features you use. A warning about one missing tool 
 
 Backlot includes script import, tagged FDX export, sides and PDF output. Gorilla workbooks and the budget and schedule XML files need separate tools. Without them, those buttons stay disabled. AI setup does not install those tools.
 
+## Connect an agent
+
+Open your project on the host Mac. Choose **File > Connect an Agent… > Copy MCP Setup** and paste the setup into a trusted client’s MCP settings. The agent can read and edit this project. You still approve messages to the crew in Backlot. The setup includes the command and project path. It leaves out credentials.
+
+The Mac app includes a command you can run in Terminal with [Node.js](https://nodejs.org/en/download). Replace the project path with your own.
+
+```sh
+cli="/Applications/Backlot.app/Contents/Resources/app/bin/backlot"
+project="$HOME/Documents/My Film/project.json"
+"$cli" tools
+"$cli" tools project_transact
+printf '%s\n' '{"path":"/revision"}' | "$cli" call project_read --project "$project" --input - --json
+```
+
+`tools` lists the commands. Add a tool name to see its fields. Pass a JSON object with `--input file.json` or pipe it with `--input -`. The last example prints the saved revision. Use that number as `expectedRevision` in `project_transact`. If someone saved a newer revision, read the project again and review the change before retrying. A retry of the same transaction can return `replayed: true`.
+
+Give `project_export` an absolute output path inside the project folder. To start a project or open a portable copy, use `project_create` or `project_open_zip` with the destination in the input. Omit `--project` for those two calls.
+
+For `breakdown_import`, open the project in Backlot or run `"$cli" serve --project "$project"` in a second terminal, and keep it open until you apply the import. Check the preview, then send the same input again with `plan: false` and the returned `planToken`. If no project is open, a standalone call returns `previewOnly`. If you restart the service, edit the script, or change your import choices, run a new preview first. When you finish, stop the service with Ctrl-C.
+
+For an MCP client, run `"$cli" mcp --project "$project"`. Open the project in the Backlot window first to review requests to contact the crew. Only someone at the host Mac can [approve them](projects-and-sending.md#review-a-crew-message).
+
 ## Choose whether you want AI
 
 AI is optional. It helps with tasks such as suggested breakdown elements and synopses. You can dismiss its setup and continue editing the project.

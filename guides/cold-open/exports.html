@@ -63,6 +63,11 @@
 <li>Press <code>⌘S</code> to save the new script. The original PDF stays unchanged.</li>
 </ol>
 <p>The preview shows up to 150 script elements. Import includes all detected text after the choices above. A PDF describes where text sits on a page, so unusual layouts may need manual corrections. Image-only pages need text recognition (OCR) first. For password-protected files choose an unlocked copy. Split large files into parts of at most 50 MB, 1,000 pages and two million characters each.</p>
+<h3 id="send-a-pdf-to-backlot-from-terminal">Send a PDF to Backlot from Terminal</h3>
+<p>Run <code>cold-open import-pdf Draft.pdf --lines --json</code> to inspect the scene count and element labels without saving a file. Compare the headings, scene numbers, and dialogue to the original PDF. Cold Open needs selectable text, so run OCR first on an image-only PDF.</p>
+<p>If <code>emptyPages</code> lists page numbers, check each page in the original and run OCR if it has text. Use <code>--allow-blank-pages</code> only after confirming those pages contain no script text.</p>
+<p>Run <code>cold-open import-pdf Draft.pdf --out Draft.fdx</code> to create a new file, then import it into Backlot. You can also write <code>.screenplay</code> or <code>.fountain</code> files. Cold Open will not replace an existing file. To stop if the PDF has changed since the preview, pass its <code>sourceHash</code> value to <code>--expect-hash</code> when you save.</p>
+<p>Cold Open detects the title page automatically and removes page numbers along with repeated headers and footers. Add <code>--title yes</code> or <code>--title no</code> to correct title page detection, or add <code>--keep-headers</code> to keep them. Use the same options for preview and export.</p>
 <h2 id="pdf-and-printing">PDF and printing</h2>
 <ul>
 <li>File &gt; Export PDF… (<code>⌘⇧E</code>) writes the screenplay with its pagination to a PDF.</li>
@@ -85,7 +90,7 @@
 <p>Checking <strong>Fit scenes on fewer pages</strong> repaginates the sides into a compact booklet while keeping original scene and page references so the actor can find their place in the shooting script.</p>
 <p>PDF export uses this Mac&#39;s fonts. If your script has non-Latin text, check the letter forms and any font substitutions before sending it.</p>
 <h2 id="export-from-terminal">Export from Terminal</h2>
-<p>From Cold Open 0.1.0 beta 22, <code>cold-open export</code> converts a script to PDF, FDX or Fountain without opening a window. Use it in a script, a batch job or a coding agent. It runs beside an open copy of Cold Open and doesn&#39;t touch its settings or recent files.</p>
+<p>Use <code>cold-open export</code> to make a PDF, Final Draft file, Fountain file or Movie Magic Scheduling breakdown. It reads the saved script without opening a window or changing your settings or recent files.</p>
 <p>Homebrew installs the <code>cold-open</code> command with the app. If you installed from the DMG, link it once:</p>
 <pre><code class="language-bash">mkdir -p ~/.local/bin
 ln -s &quot;/Applications/Cold Open.app/Contents/Resources/bin/cold-open&quot; ~/.local/bin/cold-open
@@ -97,18 +102,53 @@ cold-open export draft.screenplay --pdf blue-pages.pdf --revised-only
 </code></pre>
 <p>The PDF is the same one File &gt; Export PDF… makes. Its options match Settings &gt; Printing: <code>--title-page</code> or <code>--no-title-page</code>, <code>--scene-numbers both|left|right|none</code>, <code>--revised-only</code>, <code>--paper letter|a4</code>, <code>--header TEXT</code>, <code>--no-revision-marks</code> and <code>--revision-colors</code>. Anything you leave out uses the default, not your saved settings.</p>
 <ul>
-<li>An existing file is never replaced unless you add <code>--force</code>.</li>
+<li><code>export</code> refuses to replace an existing file unless you add <code>--force</code>. Even with <code>--force</code>, choose a different file from the input script.</li>
 <li>When Courier can&#39;t print a character, the command names it and uses a system font, as the app does. Add <code>--no-system-fonts</code> to stop instead.</li>
 <li><code>--json</code> prints the result, with page counts, for another program to read.</li>
-<li><code>cold-open --help</code> lists the options and exit codes.</li>
+<li><code>cold-open --help</code> lists the options and exit codes. For an AI app or script, use <code>cold-open help --json</code>. It returns the version, command names, AI Apps tools, exit codes and full help without opening a script. Listing a tool doesn’t give it permission to read a draft.</li>
 </ul>
-<h2 id="full-path-summary">Full path summary</h2>
-<p>A production workflow looks like this:</p>
+<h2 id="inspect-or-edit-a-saved-script">Inspect or edit a saved script</h2>
+<p>Run <code>cold-open --help</code> first to check that <code>inspect</code> and <code>edit</code> appear in your installed copy. Both commands read the saved file on disk, so save your work in the editor first. If you want another app to read a draft while you type and ask before each change, use <strong>Tools &gt; AI Apps…</strong> instead.</p>
+<p><code>cold-open inspect draft.fdx</code> lists page and word counts, scene numbers and lengths, characters, and formatting problems. Add <code>--json</code> for another program to read. Add <code>--lines</code> only if you want the script&#39;s text in the output. Keep that output private.</p>
+<pre><code class="language-sh">cold-open inspect draft.fdx --lines --json &gt; draft.json
+</code></pre>
+<p>Open <code>draft.json</code> and copy <code>sourceHash</code>, the <code>line</code> number, and the exact <code>text</code> of any line marked <code>editable: true</code>. Create a separate file named <code>edits.json</code> and replace the example values with your own.</p>
+<pre><code class="language-json">{&quot;sourceHash&quot;:&quot;paste the hash here&quot;,&quot;changes&quot;:[{&quot;line&quot;:2,&quot;before&quot;:&quot;The phone rings.&quot;,&quot;after&quot;:&quot;The phone buzzes.&quot;}]}
+</code></pre>
+<pre><code class="language-sh">cold-open edit draft.fdx --changes edits.json
+cold-open edit draft.fdx --changes edits.json --out second.screenplay
+</code></pre>
+<p>The first command previews the changes. The second writes a new Cold Open file. Neither command overwrites an existing file. Each change replaces one paragraph at a time. One file can hold up to 1,000 changes, with one change per line number. If the script changed on disk, any text does not match, or any change is invalid, the whole batch stops. Run <code>inspect</code> again before you retry. Paragraphs with inline notes, soft returns or more than 6,000 characters stay read-only. The line numbers refer to paragraphs in this saved copy, so they can skip over hidden notes.</p>
+<p>With Revision Mode on, edits count toward the active revision set. With Track Changes on, the copy lists them under <strong>Cold Open CLI</strong> for you to accept or reject.</p>
+<h2 id="preview-a-scene-move-from-terminal">Preview a scene move from Terminal</h2>
+<p>Run <code>cold-open outline draft.screenplay --json</code> to list scenes, sections and act lengths. The line numbers count paragraphs in the saved script, starting at 1. Use the numbers in this report, including the ones for scene headings. Keep the <code>sourceHash</code> so Cold Open can tell if the file changed.</p>
+<p>Suppose the scenes on lines 12 and 18 should move together, just before the scene on line 64 in section 52. Save the following as <code>move.json</code> and replace the example values with the ones from your outline.</p>
+<pre><code class="language-json">{
+  &quot;sourceHash&quot;: &quot;paste the sourceHash from the outline here&quot;,
+  &quot;sceneLines&quot;: [12, 18],
+  &quot;sectionLine&quot;: 52,
+  &quot;beforeSceneLine&quot;: 64,
+  &quot;targets&quot;: [{ &quot;sectionLine&quot;: 52, &quot;eighths&quot;: 240 }]
+}
+</code></pre>
+<p>Use <code>null</code> for <code>beforeSceneLine</code> to place the scenes at the end of the section. Setting <code>sectionLine</code> to <code>null</code> means the part before the first section, or the whole script if there are no sections. Targets are optional. This example sets a top-level act’s target to 30 pages.</p>
+<pre><code class="language-sh">cold-open outline draft.screenplay --plan move.json --json
+cold-open outline draft.screenplay --plan move.json --out rearranged.screenplay
+</code></pre>
+<p>The first command previews the new order and act lengths using the default print settings. Check <code>afterSceneLines</code>, <code>afterEighths</code> and any <code>blocked</code> message. The second writes a new file. It refuses to overwrite a file or apply a move to a numbered or locked script. If the script changed, run <code>outline</code> again and check the line numbers before updating your plan.</p>
+<h2 id="review-a-writers-pending-edits-from-terminal">Review a writer’s pending edits from Terminal</h2>
+<pre><code class="language-sh">cold-open review earlier.screenplay later.screenplay --author &quot;Mira&quot; --from 2026-12-01 --through 2026-12-15 --json
+</code></pre>
+<p>Both dates include the full day in your local time. Omit <code>--author</code> to see all writers. Add <code>--include-shared</code> to see edits that stayed the same. An edit that appears only in the earlier draft may have been accepted, rejected or revised again. Use <strong>Tools &gt; Compare Drafts…</strong> to check the actual wording.</p>
+<p>The <code>review</code> command omits private notes and new words it can no longer locate. Older drafts don’t record whether a deleted phrase came from a private note, so the command can leave out those deletions too. Use <strong>Track Changes</strong> in the app to read the original passage. For a move with <code>proposedBy</code> set to <code>ai-apps</code>, the writer in <code>author</code> approved the suggestion.</p>
+<h2 id="send-a-breakdown-to-the-scheduler">Send a breakdown to the scheduler</h2>
+<p><code>cold-open export draft.screenplay --sex breakdown.sex</code> writes the same Movie Magic Scheduling breakdown as <strong>File &gt; Export Movie Magic Scheduling (.sex)…</strong> with the default print settings. Add <code>--pdf draft.pdf</code> to the same command when you need a PDF and breakdown with matching page numbers. Check the imported scene numbers and lengths in the scheduling app.</p>
+<h2 id="take-a-tagged-script-into-backlot">Take a tagged script into Backlot</h2>
 <ol>
 <li>Tag the script (see <a href="breakdown.html">Breakdown tagging</a>).</li>
 <li>Export <code>.fdx</code> with the tags.</li>
 <li>Import that <code>.fdx</code> into Backlot, or use File &gt; Review Draft in Backlot… directly (see <a href="backlot.html">Handoff to Backlot</a>).</li>
-<li>In Backlot, use Reports for Movie Magic schedule XML and other production exports. For a <code>.sex</code> file, export directly from Cold Open as described above.</li>
+<li>If you’ve updated the breakdown in Backlot, open <strong>Reports</strong> there and export <strong>Scheduling export (.sex)</strong>. Movie Magic Scheduling needs the <code>.sex</code> file. The Schedule XML option is for other tools.</li>
 </ol>
 <h2 id="video-walkthrough">Video walkthrough</h2>
 <p><a href="videos/movie-magic-export.mp4">Export for Movie Magic Scheduling</a> · <a href="videos/movie-magic-export.srt">Captions</a>. See <a href="videos/index.html">video notes and draft narration</a>.</p>

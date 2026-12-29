@@ -10,7 +10,7 @@
 
 ## An older version reports missing tools
 
-If script import asks for Python or PDF export asks for Chrome, update Backlot. The Mac app includes FDX and Fountain import, tagged FDX export, actor sides and PDF output. Gorilla workbooks, budget XML and schedule XML exports remain separate and are disabled when unavailable.
+If script import asks for a Python reader or PDF export asks for Chrome, update Backlot. The Mac app includes Final Draft, Fountain and PDF script import, tagged FDX export, actor sides and PDF output. Gorilla workbooks, budget XML and schedule XML exports remain separate and are disabled when unavailable.
 
 ## A project will not create
 
@@ -26,7 +26,9 @@ PDF output is built into the Mac app. Keep the project open, retry Save PDF or I
 
 ## Script import fails
 
-Backlot previews a script before importing scenes. If you cancel the preview during project creation, the new project stays open. Choose **Review attached script** in Breakdown to try again. If the file cannot be read, keep the original and use **Script > Import script…** in Breakdown to choose another Final Draft or Fountain file. Report a valid file that fails.
+Backlot previews a script before importing scenes. If you cancel the preview during project creation, the new project stays open. Choose **Review attached script** in Breakdown to try again. If the file cannot be read, keep the original and use **Script > Import script…** in Breakdown to choose another copy. If a valid file fails to import, report it.
+
+For a [PDF script](script-import-and-revisions.md#import-a-pdf), try selecting the text on each page Backlot flagged. If a page shows dialogue or action you can’t select, run text recognition (OCR) and import that copy. If headings are missing, ask the writer for a Final Draft or Fountain file.
 
 If an older app reports a missing screenwriting bridge or Python interpreter, update Backlot. You do not need to install any developer code to import scripts.
 

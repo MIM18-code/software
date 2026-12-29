@@ -4,8 +4,14 @@
 <p>The Reports view previews and saves production reports in standard printed layouts.</p>
 <p><img src="images/reports.png" alt="Reports list"></p>
 <h2 id="the-reports">The reports</h2>
-<p>Budget topsheet and detail, cost report, budget comparison, stripboard, one-line schedule, shooting schedule, breakdown sheets, element list, department list, day out of days, cast list, crew list, location list, shot list, production calendar, cash flow by week, deal memos, editor log, purchase orders, and petty cash reconciliation.</p>
+<p>Budget topsheet and detail, selected accounts, cost report, budget comparison, stripboard, one-line schedule, shooting schedule, breakdown sheets, element list, department list, day out of days, cast list, crew list, location list, shot list, production calendar, cash flow by week, deal memos, editor log, purchase orders, and petty cash reconciliation.</p>
 <p>Select a report to preview its printed layout before saving anything. The preview is what prints. Type in <strong>Search reports</strong> to find one by name or by what it holds.</p>
+<h3 id="print-a-department-budget">Print a department budget</h3>
+<p>In <strong>Reports</strong>, choose <strong>Selected accounts</strong>. Search by account number or name, then check each account you want. New searches keep the accounts you already checked.</p>
+<p>The preview shows line descriptions, quantities, rates, estimated amounts and a subtotal before fringes and contingency. Formula lines show the amount only. The report leaves out actuals, notes, formulas and production totals. Check the line descriptions for anything private before you click <strong>Save PDF</strong>.</p>
+<h3 id="print-cost-groups">Print cost groups</h3>
+<p>Use <strong>Reports &gt; Cost groups</strong> to print lines that belong together across departments. <a href="budget-and-costs.html#estimate-a-second-unit">Set up the groups in Budget</a> first. Check the groups, review the preview and choose <strong>Save PDF</strong>.</p>
+<p>The PDF lists a total for each group and then the lines by account. When you select several groups, each line shows which of those groups include it. If two groups share a truck, the combined subtotal counts it once. The estimate includes line descriptions, quantities, rates and estimated amounts before fringes and contingency. Formula lines show the amount only. The PDF leaves out actuals, formulas, notes, unselected lines and the budget grand total.</p>
 <h3 id="breakdown-sheets">Breakdown sheets</h3>
 <p>One page per scene: set, page count, cast, and everything tagged in the breakdown, boxed by category. Under <strong>Print</strong>, choose the whole script, one shoot day or one scene. <strong>Strip colors</strong> tints the heading of each sheet to match its strip on the board.</p>
 <h3 id="department-list">Department list</h3>
@@ -13,6 +19,8 @@
 <h2 id="export-production-book">Export production book</h2>
 <p>Export production book writes every report into one dated folder. Keep it for your records, or give it to a producer or bond company.</p>
 <h2 id="interchange-exports">Interchange exports</h2>
+<p>In <strong>Search reports</strong>, type <code>Movie Magic</code> and press Return. Choose <strong>Save</strong> next to <strong>Scheduling export</strong>. The <code>.sex</code> file contains the scene lengths, cast and elements. Import it as a script in Movie Magic Scheduling. You still need to build the board there.</p>
+<p>Type <code>payroll</code> to find the timecard CSV or <code>Gorilla</code> for workbooks. Choose <strong>Show all files</strong> to return to the full list.</p>
 <table>
 <thead>
 <tr>
@@ -37,11 +45,10 @@
 <td>Scheduling export (.sex)</td>
 </tr>
 <tr>
-<td>Written file and payroll</td>
-<td>Transactions CSV, payroll timecard CSV (hours from each day report&#39;s <a href="day-reports.html#crew-in-and-out">crew in and out</a>)</td>
+<td>Ledger and payroll</td>
+<td>Transactions CSV and timecard CSV (hours from each day report&#39;s <a href="day-reports.html#crew-in-and-out">crew in and out</a>)</td>
 </tr>
 </tbody></table>
-<p>Use these exports when a line producer or accountant works in other software.</p>
 <p><strong>Movie Magic does not open the XML files.</strong> Movie Magic Budgeting can save a budget as XML but cannot open one, and Movie Magic Scheduling opens its own files and imports scripts. Use the XML when another program or person asks for the figures in that format. Backlot can also read its own schedule XML back in. To get a breakdown into Movie Magic Scheduling, use the <a href="how-do-i.html#get-a-breakdown-into-movie-magic-scheduling">scheduling export</a>.</p>
 <p>The Gorilla and XML exports need a separate budget tool that does not come with Backlot. In a standard install their buttons are disabled; see <a href="troubleshooting.html#gorilla-or-xml-export-is-disabled">Gorilla or XML export is disabled</a>. The scheduling export and the transactions and payroll timecard CSVs need nothing extra.</p>
 <h3 id="get-a-breakdown-into-gorilla">Get a breakdown into Gorilla</h3>

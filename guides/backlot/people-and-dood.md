@@ -24,6 +24,10 @@ If the crew is already in a spreadsheet, bring everybody in at once.
 
 Contacts prints as the crew list from [Reports](reports-and-exports.md), grouped by department in call sheet order.
 
+### Preview a crew list with an agent
+
+Paste spreadsheet rows into `sheet` for `crew_import_preview`. It reads CSV or tab-separated text and shows who is new, who matches an existing contact, and which fields would change. Check `needsChoice`. Pass a `choices` list with `row` and `choice` for each entry and run the preview again. The choices are `add`, `update` and `skip`. If `transaction` is null, there are no edits to save or a row still needs a decision. Once you approve the changes, pass the returned `transaction` to `project_transact`. It checks the revision and saves all edits together. Backlot sends nothing to the crew.
+
 ## DOOD
 
 The DOOD uses the [stripboard](stripboard.md) days, the [calendar](calendar.md) dates and the People data, so set those up first. It reports each cast member's work days, travel days and holds. On a SAG-AFTRA agreement, a performer kept on an overnight location is held, and paid, for every day away from home. Other holds between work days appear only while union status is unknown or when a performer's engagement allows holds: non-union projects and the SAG-AFTRA low budget agreements waive them.

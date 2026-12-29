@@ -5,7 +5,7 @@
 <h2 id="import-a-file">Import a file</h2>
 <ol>
 <li>Open Breakdown (<code>⌘1</code>) and choose <strong>Script &gt; Import script…</strong>.</li>
-<li>Select a Final Draft (<code>.fdx</code>) or Fountain (<code>.fountain</code>) file. Both readers come with Backlot. You can also <a href="getting-started.html#add-one-scene-without-importing-a-script">enter scenes by hand</a>.</li>
+<li>Choose a Final Draft (<code>.fdx</code>), Fountain (<code>.fountain</code>) or <a href="#import-a-pdf">PDF script</a>. You can also <a href="getting-started.html#add-one-scene-without-importing-a-script">enter scenes by hand</a>.</li>
 <li>Check the proposed scenes, cast and page counts. A tagged Final Draft file also brings in breakdown elements such as props.</li>
 <li>Choose <strong>Confirm import</strong> to update the project.</li>
 </ol>
@@ -20,6 +20,18 @@
 <p>A scene’s breakdown sheet lists anyone named in the script who isn’t in the cast. Click a name to add them.</p>
 <p>Backlot uses scene lengths measured by Cold Open or stored in a Final Draft file. If a file leaves lengths out or uses placeholders, Backlot marks its own estimates. A new estimate won’t replace a page count you already have.</p>
 <p>If a file won’t open, keep the original and see <a href="troubleshooting.html">Troubleshooting</a>.</p>
+<h2 id="import-a-pdf">Import a PDF</h2>
+<p>When Backlot detects a cover page, it leaves it out of the saved copy. A PDF has no locked script pages, so importing it clears old script page numbers on matched scenes. It keeps production lengths you’ve set.</p>
+<p>Start with an unlocked PDF up to 8 MB. Try selecting a line of dialogue. If the whole page is a single image, run text recognition (OCR) first.</p>
+<ol>
+<li>In <strong>Breakdown &gt; Script &gt; Import script…</strong>, choose the PDF.</li>
+<li>If Backlot finds pages before the first scene, check the original PDF. Leave <strong>Keep these pages in the script</strong> unchecked for a cover or contact information. Check it only when those pages belong in the script. Anyone who gets a shared copy can read them.</li>
+<li>Open <strong>Scenes in PDF order</strong> and compare the headings, numbers and lengths with the original. <strong>Assigned</strong> means Backlot filled in a missing number. Starting pages and lengths are estimates and may differ from the PDF.</li>
+<li>Compare any pages without selectable text against the original PDF. Check the box only if they contain no script text. If they do, cancel and run OCR first.</li>
+<li>Choose <strong>Confirm import</strong>.</li>
+</ol>
+<p>Backlot reads the PDF on your Mac and leaves the original untouched. It saves an FDX copy in the project’s <code>pdf-script</code> folder for reading and printing sides. Keep that folder with the project. When revisions arrive, import the new PDF. Your existing breakdown tags stay in place.</p>
+<p>A shared <code>.backlot</code> copy includes only the current script. If you use Undo to restore an earlier breakdown, choose its matching script again.</p>
 <h2 id="review-a-revised-draft">Review a revised draft</h2>
 <p>Choose <strong>Script &gt; Import script…</strong> again for a revised file. To send a draft from Cold Open, choose <strong>File &gt; Review Draft in Backlot…</strong> in Cold Open and check the project name before you approve it.</p>
 <ul>
@@ -39,6 +51,8 @@
 <li>Choose <strong>Review changes</strong> to check a copy of the script as it stood when you clicked. You decide which changes to import. The writer can keep working.</li>
 </ol>
 <p>Backlot cannot edit the writer’s script. If the writer stops sharing, you can still review the last copy Backlot received.</p>
+<h3 id="save-a-live-draft-for-review">Save a live draft for review</h3>
+<p>In <strong>Breakdown</strong>, choose <strong>Script &gt; Watch for changes…</strong> and paste the read-only invite from Cold Open. Once the link connects, ask your agent to run <code>script_live_snapshot</code>. It saves an FDX file in the project&#39;s <code>live-script</code> folder. If you edited an earlier copy, Backlot keeps your edits and saves the current draft separately. Pass the returned <code>path</code> to <code>breakdown_import</code> as <code>scriptPath</code>. Review the scene changes before you apply the import. Saving a snapshot does not change the script or board.</p>
 <h2 id="video-walkthrough">Video walkthrough</h2>
 <p><a href="videos/import-tagged-script.mp4">Import a tagged script</a> · <a href="videos/import-tagged-script.srt">Captions</a>. See <a href="videos/index.html">video notes and draft narration</a>.</p>
 <footer>MindInMotion LLC. Beta software; the guide identifies differences between released and newer screens. <a href="LICENSE.txt">Guide license</a>.</footer></main></div></body></html>
