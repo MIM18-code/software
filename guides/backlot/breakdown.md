@@ -81,13 +81,9 @@ To exclude scenes from a link, open **Linked items**, select the scenes, and cli
 
 Links work one way, so adding keys does not add a pickup. **Remove link** deletes the rule and keeps all existing tags. **Rename it in all of them** updates the link rule to the new name. Renaming an item in one scene leaves the link rule on the original name. Tagging the driver does not book anyone.
 
-Once you save a link, everyone opening this project needs a version of Backlot with Linked items. Removing the link later doesn’t change that. If someone uses an older version, send a PDF of the breakdown.
-
 ## Flag an unavailable vehicle, prop or piece of equipment
 
 In Breakdown, open **Details** for an item and click **Add dates** under **Unavailable dates**. Enter a start date and an end date. Both dates count. Use the same date for one day, for example when the hero car goes into the shop Tuesday. Remove a date range with the **×** beside it.
-
-Once you add dates, everyone opening this project needs Backlot 0.8.0 beta 8 or later.
 
 - The stripboard flags each shoot day that calls for that name and category during the blocked dates.
 - An item tracked in Day out of days gets an outline there. The printed grid leaves out the reason.

@@ -27,8 +27,6 @@ A group includes each whole line in the active budget alternative. If the second
 
 Each group has its own estimate. The combined subtotal counts a shared line only once. See [Print cost groups](reports-and-exports.md#print-cost-groups) for what the PDF includes.
 
-Once you save a group, everyone opening this project needs a version of Backlot with Cost groups. If someone uses an older version, send a PDF of the estimate instead.
-
 ## Import a budget from a spreadsheet
 
 Backlot reads Excel workbooks (.xlsx), CSV files and tab-separated text.

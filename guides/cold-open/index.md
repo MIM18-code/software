@@ -4,7 +4,7 @@ Cold Open 0.1.0 beta 51 runs on Apple silicon Macs with macOS 14 or later. You c
 
 Keep a `.screenplay` copy when you move to another Mac. If Cold Open says **Text saved**, your export left something out. Open **File > Recover Unsaved Scripts** on the Mac where you saved it to [recover the full draft](troubleshooting.md).
 
-Before you share a draft, have every writer update to beta 51. Older versions can lose text or formatting when two people cut, move or undo at the same time. [Watch two writers connect](co-writing.md#in-another-city-tailscale) in 48 seconds.
+Writing with someone else? [Watch two writers connect](co-writing.md#in-another-city-tailscale) in 48 seconds.
 
 ## Pages
 

@@ -112,7 +112,6 @@ APPS = {
     },
     "backlot": {
         "name": "Backlot",
-        "upgrade": "Back up the project folder and update every Mac that opens it first. Beta 7 and older can’t open a project once it has linked items, unavailable dates or cost groups.",
         "icon": "assets/backlot-mark.svg",
         "macos": "macOS 13 Ventura or later", "license": "GPL-3.0",
         "category": "BusinessApplication",
@@ -328,15 +327,9 @@ def footer(root):
 """
 
 
-def upgrade_note(slug):
-    text = APPS[slug].get("upgrade")
-    return f'\n      <p class="fineprint" id="{slug}-upgrade"><strong>Upgrading?</strong> {esc(text)}</p>' if text else ""
-
-
 def download_button(slug):
     rel = RELEASES[slug]
-    note = f' aria-describedby="{slug}-upgrade"' if "upgrade" in APPS[slug] else ""
-    return (f'<a class="button" data-app="{slug}" data-href="dmg" href="{rel["dmg"]}"{note}>Download '
+    return (f'<a class="button" data-app="{slug}" data-href="dmg" href="{rel["dmg"]}">Download '
             f'<small><span data-app="{slug}" data-field="size">{rel["size"]}</span></small></a>')
 
 
@@ -369,7 +362,7 @@ def build_index():
       {download_button(slug)}
       <a class="more" href="{slug}/">More about {esc(app["name"])}</a>
     </div>
-    <p class="fineprint">Version <span data-app="{slug}" data-field="version">{rel["version"]}</span>. {esc(app["macos"])}. {app["license"]}.</p>{upgrade_note(slug)}
+    <p class="fineprint">Version <span data-app="{slug}" data-field="version">{rel["version"]}</span>. {esc(app["macos"])}. {app["license"]}.</p>
   </div>
   {shot(slug, "", lazy=not first, link=f"{slug}/")}
 </section>
@@ -549,7 +542,7 @@ def build_app(slug):
         {download_button(slug)}
         {guide_link}
       </div>
-      <p class="fineprint">Version <span data-app="{slug}" data-field="version">{rel["version"]}</span>. {esc(app["macos"])}, Apple Silicon. Free, {app["license"]}.{size_note} <a href="#install">Other ways to install</a></p>{upgrade_note(slug)}
+      <p class="fineprint">Version <span data-app="{slug}" data-field="version">{rel["version"]}</span>. {esc(app["macos"])}, Apple Silicon. Free, {app["license"]}.{size_note} <a href="#install">Other ways to install</a></p>
     </div>
   </header>
   {shot(slug, root, lazy=False, wide=True)}

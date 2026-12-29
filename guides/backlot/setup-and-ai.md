@@ -59,8 +59,6 @@ Click the AI pill at the top, then Set up AI…. The sheet also appears when an 
 
 ![Backlot AI setup choices](images/ai-setup.png)
 
-Backlot 0.7.0 beta 7 has no **Set up AI…** button. Update Backlot or follow the steps for that version below.
-
 ### Use your ChatGPT plan
 
 1. Click Continue with ChatGPT. Complete the sign-in in the browser, then return to Backlot.
@@ -82,14 +80,6 @@ If the browser sign-in is canceled, return to the sheet and try Continue with Ch
 Closing the sheet leaves an active model download running. Not now closes the sheet without requiring you to finish setup. A pending Breakdown request retries after setup is saved successfully.
 
 With AI on this Mac, Backlot can write a one-line synopsis in the background for each scene that has none (the "Write a synopsis for scenes that have none" box in AI settings). It does this only with Ollama on this Mac, never with a cloud provider. If you set the Ollama URL to another computer, background synopses are off, Set up AI does not offer AI on this Mac, and every assist you run sends the scene's script text to that computer, unencrypted if the URL starts with `http://`. To keep script text on this Mac, leave the Ollama URL at `127.0.0.1` or `localhost`.
-
-## AI settings in Backlot 0.7.0 beta 7
-
-Click the AI pill at the top. The settings list the providers directly.
-
-- To skip AI, close settings and continue the practice project.
-- For ChatGPT, choose Your ChatGPT plan and Continue with ChatGPT. Complete the browser sign-in, enable plan usage if requested, and choose an available model.
-- For local AI, install and open Ollama separately, then install the model named in the settings and use Warm up now. This earlier build does not install Ollama for you. If you do not already know that setup, use the app without AI rather than changing unfamiliar settings to get through the first project.
 
 ## Email and confirmation links
 

@@ -4,8 +4,6 @@ Start by making a project and importing your screenplay, or add a scene by hand.
 
 Backlot requires an Apple silicon Mac running macOS 13 or later.
 
-**Already sharing a project?** Back up the project folder and update every Mac before you issue a [call sheet](call-sheets.md) in beta 4 or later. Older versions can’t open the project after that.
-
 ## Install without using Terminal
 
 1. Open the [Backlot downloads page](https://github.com/MIM18-code/homebrew-backlot/releases/latest).

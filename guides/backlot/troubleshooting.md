@@ -8,10 +8,6 @@
 4. For dated fringes, the board's dates decide how much of the fringe is charged, so fixing the Calendar can fix the fringe math.
 5. Actuals and final costs set by hand are the same in every alternative: switching alternatives changes budget figures, never what was spent.
 
-## An older version reports missing tools
-
-If script import asks for a Python reader or PDF export asks for Chrome, update Backlot. The Mac app includes Final Draft, Fountain and PDF script import, tagged FDX export, actor sides and PDF output. Gorilla workbooks, budget XML and schedule XML exports remain separate and are disabled when unavailable.
-
 ## A project will not create
 
 If **Create** is disabled, enter a title. Leave **Advanced** closed unless you need company details, budget files or a custom project file. Backlot asks where to save the project if you haven’t picked a folder yet.
