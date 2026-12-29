@@ -26,7 +26,8 @@ Export production book writes every report into one dated folder. Keep it for yo
 
 | Export | Format |
 | --- | --- |
-| Gorilla budget, stripboard and day out of days | Excel workbooks (.xlsx) |
+| Budget for Gorilla | Excel workbook (.xlsx) that Gorilla's budget import opens |
+| Stripboard and day out of days | Excel workbooks (.xlsx) |
 | Budget and schedule | XML |
 | Breakdown for Movie Magic Scheduling | Scheduling export (.sex) |
 | Written file and payroll | Transactions CSV, payroll timecard CSV (hours from each day report's [crew in and out](day-reports.md#crew-in-and-out)) |
@@ -36,6 +37,13 @@ Use these exports when a line producer or accountant works in other software.
 **Movie Magic does not open the XML files.** Movie Magic Budgeting can save a budget as XML but cannot open one, and Movie Magic Scheduling opens its own files and imports scripts. Use the XML when another program or person asks for the figures in that format. Backlot can also read its own schedule XML back in. To get a breakdown into Movie Magic Scheduling, use the [scheduling export](how-do-i.md#get-a-breakdown-into-movie-magic-scheduling).
 
 The Gorilla and XML exports need a separate budget tool that does not come with Backlot. In a standard install their buttons are disabled; see [Gorilla or XML export is disabled](troubleshooting.md#gorilla-or-xml-export-is-disabled). The scheduling export and the transactions and payroll timecard CSVs need nothing extra.
+
+### Get a breakdown into Gorilla
+
+1. In Breakdown, choose **Script > Save a tagged copy…** and pick the Final Draft script. Backlot saves a tagged copy beside it.
+2. In Gorilla, import that copy as a Final Draft screenplay.
+
+Each element arrives with its category and scene. The script comes in too, which the scheduling export (.sex) leaves out. If a scene never mentions an element, Backlot tags it on another word in that scene. That means the highlighted word in Final Draft may not match the element’s name.
 
 ## Script imports and the Cold Open handoff
 

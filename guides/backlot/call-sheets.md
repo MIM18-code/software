@@ -62,7 +62,7 @@ Only someone with that person's link can open the page. The link carries a long 
 
 When they tap "Got it", the site also records the issue, the time and the phone's browser name for that link.
 
-While Backlot is open, it checks now and then for shoot days more than 30 days past. For the issues this Mac sent for those days, it saves any confirmations, then removes the pages and confirmation records. A day already more than 90 days past is left to the confirm site. Publishing a page starts the confirm site's periodic cleanup, which removes pages last published more than 60 days ago. When you send a correction, each earlier page shows only a notice that the sheet was replaced, without the earlier sheet's names, times or phone numbers.
+While Backlot is open, it checks now and then for shoot days more than 30 days past. For the issues this Mac sent for those days, it saves any confirmations, then removes the pages and confirmation records. Pages you send or bring back after the shoot stay online for 30 days from when they last went up. Otherwise, Backlot leaves a day already more than 90 days past to the confirm site. Publishing a page starts the confirm site's periodic cleanup, which removes pages last published more than 60 days ago. When you send a correction, each earlier page shows only a notice that the sheet was replaced, without the earlier sheet's names, times or phone numbers.
 
 ## Corrections
 

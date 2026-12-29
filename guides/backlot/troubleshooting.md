@@ -54,7 +54,7 @@ Backlot's own message names the cause. The common ones:
 
 1. "Backlot couldn't reach Dana Ruiz's Mac…": the host's Backlot must be open on the project with Sharing on, the Mac awake, and both Macs on the same Wi-Fi or both on Tailscale. On a different network, install Tailscale on both and ask for a new invite.
 2. macOS asked about incoming connections and the host chose Deny: allow Backlot in System Settings > Network > Firewall, then turn Sharing off and on.
-3. "This invite was already used or has expired": an invite works once, within 72 hours. Ask for a new one. If you did not use it, tell the host, who should revoke any device they do not recognize.
+3. "This invite was already used or cancelled, or has expired": an invite works once, within 72 hours, unless the host revokes it first. Ask for a new one. If you did not use it, tell the host, who should revoke any device they do not recognize.
 4. The two device codes differ: the host revokes the person and sends a new invite.
 5. "Dana Ruiz's Mac is busy issuing or importing. Try again in a moment.": the host's Mac is rendering or importing. Try again.
 6. "Backlot can't store sharing keys securely on this Mac because the Keychain isn't available": sharing and joining need the macOS Keychain on that Mac.

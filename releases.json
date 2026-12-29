@@ -12,15 +12,15 @@
     "sums": "https://github.com/MIM18-code/cold-open/releases/download/v0.1.0-beta.50/SHA256SUMS"
   },
   "backlot": {
-    "version": "0.8.0 beta 6",
+    "version": "0.8.0 beta 7",
     "size": "130 MB",
-    "dmg": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.6/Backlot-0.8.0-beta.6.dmg",
-    "dmg_file": "Backlot-0.8.0-beta.6.dmg",
-    "sha256": "2ff88ab5678c4ce744de1774ff690cde5e21fec309e56bd14b8cbdd06147f88a",
-    "release": "https://github.com/MIM18-code/homebrew-backlot/releases/tag/v0.8.0-beta.6",
-    "source": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.6/Backlot-0.8.0-beta.6-source.tar.gz",
+    "dmg": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.7/Backlot-0.8.0-beta.7.dmg",
+    "dmg_file": "Backlot-0.8.0-beta.7.dmg",
+    "sha256": "77a105370d0c3feb8816bc0510c0aa8eda10a887b93960be789a625f790cd84b",
+    "release": "https://github.com/MIM18-code/homebrew-backlot/releases/tag/v0.8.0-beta.7",
+    "source": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.7/Backlot-0.8.0-beta.7-source.tar.gz",
     "source_note": "3.0 MB",
-    "sums": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.6/SHA256SUMS"
+    "sums": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.7/SHA256SUMS"
   },
   "dumptruck": {
     "version": "0.8.3 beta",
