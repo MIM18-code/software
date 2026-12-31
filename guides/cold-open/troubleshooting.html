@@ -3,7 +3,7 @@
 <body><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="index.html"><img src="mindinmotion-logo.png" alt="" width="30" height="30">Cold Open user guide</a><a href="https://mindinmotionsoftware.com/#cold-open">Get Cold Open</a><a href="https://mindinmotionsoftware.com/downloads/ColdOpen-user-guide.zip" download>Download complete guide</a></header><div class="layout"><nav aria-label="Guide pages"><details><summary>Guide pages</summary><ul><li><a href="index.html">Guide home</a></li><li><a href="ai.html">Ask and AI setup</a></li><li><a href="backlot.html">Handoff to Backlot</a></li><li><a href="breakdown.html">Breakdown tagging</a></li><li><a href="co-writing.html">Co-writing</a></li><li><a href="dictation.html">Format Draft and dictation</a></li><li><a href="exports.html">Exports: PDF, FDX, Fountain, Movie Magic, delivery PDFs and actor sides</a></li><li><a href="getting-started.html">Getting started with Cold Open</a></li><li><a href="how-do-i.html">How do I…?</a></li><li><a href="phone.html">Phone Companion</a></li><li><a href="reports.html">Reports and sides</a></li><li><a href="scenes-and-views.html">Scenes, the navigator, and views</a></li><li><a href="script-notes.html">Notes, bookmarks, cuts and alternate lines</a></li><li><a href="settings.html">Settings</a></li><li><a href="table-read.html">Table Read and voice packs</a></li><li><a href="title-page-and-revisions.html">Title page, revisions, and locked scene numbers</a></li><li><a aria-current="page" href="troubleshooting.html">Troubleshooting</a></li><li><a href="writing.html">Writing and formatting</a></li><li><a href="videos/index.html">Video walkthroughs</a></li></ul></details></nav><main id="content"><h1 id="troubleshooting">Troubleshooting</h1>
 <h2 id="where-to-look-first">Where to look first</h2>
 <ol>
-<li><strong>Tools &gt; Recent Errors…</strong> lists the last 50 errors from this session. Open it to read a message after it disappears.</li>
+<li><strong>Help &gt; Recent Errors…</strong> lists the last 50 errors from this session. Open it to read a message after it disappears.</li>
 <li>Check the status bar or the top of the panel for the feature you’re using. You can retry failed operations there.</li>
 <li><strong>Tools &gt; Command Palette…</strong> lists each command and explains why it is unavailable.</li>
 </ol>
@@ -18,8 +18,8 @@
 <h2 id="format-draft-says-it-has-no-model">Format Draft says it has no model</h2>
 <p>Format Draft uses your selected AI model when <strong>Settings &gt; AI &gt; Format with</strong> is set to &quot;My selected AI model&quot; and a cloud provider is ready. Otherwise (or when set to &quot;Only a model on this Mac&quot;), it uses the local Ollama model:</p>
 <ol>
-<li>Open Local Formatting Model… from the Command Palette (or Settings &gt; AI under Formatting on this Mac).</li>
-<li>Choose Set up formatting on this Mac… and confirm Download Model.</li>
+<li>Open Local Formatting Model… from the Command Palette (or Settings &gt; AI).</li>
+<li>Set <strong>Format with</strong> to <strong>Only a model on this Mac</strong>. Choose Set up formatting on this Mac… and confirm Download Model.</li>
 <li>Wait for the download to finish (about 3.1 GB for the model alone). Optionally expand <strong>Versions</strong> and choose <strong>Keep and use</strong> to lock that version.</li>
 <li>A broken or partial download resumes rather than restarting; <strong>Pause download</strong> stops Cold Open&#39;s download and keeps what already finished.</li>
 </ol>
@@ -73,16 +73,16 @@
 <p>Typing in a scene that a co-writer moves at that moment normally goes along with the scene. It stays where the scene was if its exact place is gone or the script is read-only.</p>
 <ol>
 <li>Production &gt; Scene Move Conflicts….</li>
-<li>Cut the flagged text and paste it into the moved scene. Cold Open never deletes it for you. If a co-writer used an older version of Cold Open, check the original location as well. Older files can lack the information needed to flag the text.</li>
+<li>Cut the flagged text and paste it into the moved scene. Cold Open never deletes it.</li>
 </ol>
 <h2 id="two-writers-moved-the-same-scene">Two writers moved the same scene</h2>
 <p>If both copies still match and Cold Open can verify the moves, the scene stays in the first of the two positions. You can move it again. If the copies differ, Cold Open keeps both.</p>
 <ol>
 <li>Choose Production &gt; Scene Move Conflicts… to compare them.</li>
-<li>Choose Show first copy or Show second copy to edit that version. Copy across any changes you want before removing a scene.</li>
+<li>Choose Show first copy or Show second copy to edit that version. Copy across any changes you want before removing one.</li>
+<li>Choose Keep first copy only or Keep second copy only to remove the other one. If the other copy has words this one doesn&#39;t, Cold Open shows them and asks first. Undo brings the copy back.</li>
 <li>If you want both scenes, choose Keep both to clear the notice.</li>
 </ol>
-<p>Update Cold Open on both Macs before moving scenes together. An older version can leave words or formatting behind.</p>
 <h2 id="an-fdx-export-refuses-to-run">An FDX export refuses to run</h2>
 <p>A script note is detached from the text it was pinned to. Select the text it belongs to, choose Reattach on the note in the Notes panel, and export again. Cold Open blocks the export instead of saving a changed note.</p>
 <h2 id="the-script-couldn39t-be-saved">The script couldn&#39;t be saved</h2>

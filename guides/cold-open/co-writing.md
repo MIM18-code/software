@@ -70,7 +70,7 @@ Choose **File > Sync Through Folder** to share a Cold Open file through a synced
 
 ## Invites and leaving
 
-Use the copy buttons in the Co-writing panel (or Copy Editing Invite and Copy Read-only Invite in the Command Palette) to re-copy invites. A regular read-only invite includes planning material such as notes and pictures. Stop sharing ends a session hosted on your Mac. On a team relay, Leave session disconnects your Mac. Other writers can keep working and the existing invites can still be used. To return to that session, join with an invite you copied earlier. Sharing again starts a new session.
+Use the copy buttons in the Co-writing panel (or Copy Editing Invite and Copy Read-only Invite in the Command Palette) to re-copy invites. A regular read-only invite includes planning material such as notes and pictures. Stop sharing ends a session hosted on your Mac. Your co-writers keep the script open, and **Co-writing ended** stays in their status bar so they know new changes are no longer shared. On a team relay, Leave session disconnects your Mac. Other writers can keep working, and existing invites still work. To return to that session, join with an invite you copied earlier. Sharing again starts a new session.
 
 ## Let Backlot follow the script
 

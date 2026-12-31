@@ -15,7 +15,7 @@ Tools > Reports… opens the report window with ten reports:
 9. Tags by scene: every breakdown tag where it appears.
 10. Tags by tag: every breakdown tag with occurrence counts, scenes and pages.
 
-A header line summarizes: "3 pages, 6 scenes, 355 words". Export CSV…, Export text… and Print / PDF… export what the report shows. The visible columns, column widths, sort and print layout all match what the view is showing. Closing the window keeps your tab, sort and filters for this script, and a **Return to report** button in the status bar brings you back. Clicking a row jumps to that spot in the script.
+The header shows a summary, like "3 pages, 6 scenes, 355 words". Export CSV…, Export text… and Print / PDF… match what is on screen, including visible columns, column widths, sort order and print layout. Closing the window keeps your tab, sort and filters for this script. Clicking a row jumps to that spot in the script, and **Return to report** in the status bar brings you back.
 
 Report presets save your columns, filters and print layout. Choose Letter or A4, portrait or landscape, and either Table with repeated headings or Speech / reading layout.
 

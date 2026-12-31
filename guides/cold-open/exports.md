@@ -6,7 +6,7 @@ Use the File menu to import, print or export a script. See [Export from Terminal
 
 Choose **Tools > Check Script Format** to find incomplete scene headings, unfinished transitions, dialogue without a character cue and cues without lines. The Proofread panel shows the first issue in Write. Choose **Show** to jump to another one, **Accept** to apply a suggested fix or **Ignore** to keep the line as written. **All suggestions** brings back the other proofreading checks.
 
-Cold Open also checks before you print or export a script. If it finds a problem, **Review in Script** takes you to the line. **Print Anyway** or **Export Anyway** keeps your wording. **Cancel** leaves the preview open. Sides and revised pages only flag lines you selected. Movie Magic checks scene headings.
+Cold Open also checks before you print or export a script. If it finds a problem, **Review in Script** takes you to the line. **Print Anyway** or **Export Anyway** keeps your wording and doesn't ask about those lines again while the script is open. **Cancel** leaves the preview open. Sides and revised pages only flag lines you selected. The Movie Magic Scheduling export checks scene headings.
 
 To skip the automatic check, uncheck **Check script format before printing or exporting** in **Settings > Printing**. You can still run it from Tools. Saving your draft never runs this check.
 
@@ -82,9 +82,9 @@ File > Actor Sides PDF… opens the scene picker. File > Watermarked PDF… star
 For shoot-day sides, check the approved draft in [Backlot](backlot.md), then open Call sheets and choose Make sides.
 
 1. For actor sides, choose a speaking character or check scene numbers. Scenes you added them to without a line in the [Characters panel](scenes-and-views.md) are checked too and say "No lines". To switch to Final Draft or Fountain with those scenes selected, click **Export editable sides…**.
-2. Optionally set Recipient, Watermark, Header and Footer. Fields available in header and footer: `{title}`, `{date}`, `{page}`, `{pages}`, `{recipient}`, `{source}`. Page counts refer to the delivery itself; `{source}` references the original draft.
+2. Type a **Recipient** to print "For" and the name across each page, or type your own **Watermark**. The name stays with this script. Your other choices carry over to the next one. You can also set **Header** and **Footer** using these fields: `{title}`, `{date}`, `{page}`, `{pages}`, `{recipient}`, `{source}`. `{page}` and `{pages}` count the exported pages; `{source}` is the script page number.
 3. Optionally check **Bold the character's lines** to bold the actor's own speeches in sides.
-4. Choose **Use recipient's name** to fill in the watermark and footer, or **Reset** to clear them, then choose **Export PDF…**.
+4. Choose **Use recipient's name** to put the name in the Watermark box and the date in the footer, or **Reset** to clear them, then choose **Export PDF…**.
 
 Source page positions and scene numbers are preserved, and excluded material is omitted rather than covered up. For a full draft with its title page and production revision controls, use the normal Export PDF….
 
@@ -191,4 +191,4 @@ The `review` command omits private notes and new words it can no longer locate. 
 
 ## Video walkthrough
 
-[Export for Movie Magic Scheduling](videos/movie-magic-export.mp4) · [Captions](videos/movie-magic-export.srt). See [video notes and draft narration](videos/index.md).
+[Export for Movie Magic Scheduling](videos/movie-magic-export.mp4) · [Captions](videos/movie-magic-export.srt). See [all videos](videos/index.md).

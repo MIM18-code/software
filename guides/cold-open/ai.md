@@ -20,7 +20,7 @@ Open Settings > AI (Cold Open > Settings…, `⌘,`):
 
 ## Guided setup
 
-Choose Tools > Set Up AI…, or Set up AI… in Settings > AI. This sheet also opens when an AI request needs a local model that is not ready.
+Choose Tools > Set Up AI…, or Set up AI… beside Provider in Settings > AI. It also opens when you choose an AI action before a provider is ready.
 
 ![The guided AI setup sheet](images/ai-setup.png)
 
@@ -28,7 +28,7 @@ Choose Tools > Set Up AI…, or Set up AI… in Settings > AI. This sheet also o
 - **Set up local AI** installs or starts Ollama and downloads a writing model if needed. Allow about 4 GB. If Ollama is already running, choose **Download writing model** or **Use AI on this Mac**.
 - **Add an API key in Settings…** opens Settings > AI. Choose your provider and enter your key there.
 
-Choose **Done** when the provider is ready. Ask and breakdown suggestions retry the pending request automatically.
+Choose **Done** when the provider is ready. The action you chose then runs.
 
 Closing setup leaves a download running. **Pause** keeps completed files. Choose **Resume model download** to continue.
 
@@ -84,4 +84,4 @@ Cold Open’s built-in AI features send script text to the provider you choose i
 
 ## Video walkthrough
 
-[AI setup options](videos/ai-setup.mp4) · [Captions](videos/ai-setup.srt). See [video notes and draft narration](videos/index.md).
+[Set up AI](videos/ai-setup.mp4) · [Captions](videos/ai-setup.srt). See [all videos](videos/index.md).

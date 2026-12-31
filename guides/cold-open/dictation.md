@@ -15,6 +15,8 @@ The same command is the **Format Draft** button in the toolbar.
 
 Without a selection, only the current paragraph is formatted. To preview each manual formatting result, turn on "Always show Format Draft's changes before applying them" in Settings > AI. It is off by default. Uncertain results, wording changes, styled text, and held Auto-format takes always show a preview regardless of the setting. Other results apply directly as one undoable edit.
 
+You can keep writing somewhere else while it works. Your cursor stays where you are. When it finishes, a message appears with a **Show** or **Review** button. If you edit that passage first, Cold Open keeps your version.
+
 If Auto-format held a take for review, pressing `⌘⇧Return` or choosing **Format Draft** (with the passage selected, inside it, or from the blank line right below it) opens that held result immediately without running the model again.
 
 ## Automatic formatting for Wispr Flow
@@ -42,8 +44,8 @@ Speech-to-text always runs on-device (on your Mac for Dictate, or on your iPhone
 
 The model on your Mac runs through Ollama. No microphone is needed. To set it up:
 
-1. Try Format Draft. If the default formatter is missing, its setup opens. You can also open **Local Formatting Model…** in the Command Palette, or go to **Settings > AI** under **Formatting on this Mac**.
-2. Choose Set up formatting on this Mac… and confirm Download Model. Cold Open can install and start Ollama for you; allow about 4 GB for the download.
+1. Try Format Draft. If the default formatter is missing, its setup opens. You can also open **Local Formatting Model…** in the Command Palette, or go to **Settings > AI**.
+2. Set **Format with** to **Only a model on this Mac**. Choose Set up formatting on this Mac… and confirm Download Model. Cold Open can install and start Ollama for you; allow about 4 GB for the download.
 3. Wait for the download to finish. The model is `qwen3.5:4b` (about 3.1 GB on disk). This is a one-time download stored separately from Cold Open.
 4. Optional: expand **Versions** and choose **Keep and use** so a newer download never replaces that version without your say.
 
@@ -53,7 +55,7 @@ To use a different local model or server, open Settings > AI > Use another model
 
 Tools > Start/Stop Dictation (`⌘⇧D`) starts and stops recording. Talk through the scene in order. No voice commands are needed. What you get is draft text on the page, in the sequence you spoke.
 
-Each take continues at the end of the script, even if you left the cursor earlier in the page. Stop recording and a take that passes the formatting checks formats cleanly right onto the page in the main editor. The cursor stays after the new text, ready for the next take or more typing. Undo removes one take at a time.
+Each take continues at the end of the script, even if you left the cursor earlier in the page. When you stop recording, a take that passes the formatting checks goes straight onto the page. The cursor stays after the new text, ready for the next take or more typing. If you have started typing somewhere else by then, your cursor stays where you are and **Show** takes you to the new text. If the script ends with an End of Act line, the take goes just above it. Undo removes one take at a time.
 
 To replace existing text, highlight it before starting dictation. The Dictate panel shows the take for review and offers **Replace selected text**. Moving the cursor afterward does not change what will be replaced. If you edit the highlighted passage before applying the take, Cold Open keeps the take for review and refuses to replace your newer work.
 
@@ -83,4 +85,4 @@ The Dictate panel also accepts a pasted transcript. Paste it, choose Format, the
 
 ## Video walkthrough
 
-[Format a transcript and set up dictation](videos/format-draft-dictation.mp4) · [Captions](videos/format-draft-dictation.srt). See [video notes and draft narration](videos/index.md).
+[Format a draft](videos/format-draft-dictation.mp4) · [Captions](videos/format-draft-dictation.srt). See [all videos](videos/index.md).

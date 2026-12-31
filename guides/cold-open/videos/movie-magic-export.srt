@@ -1,27 +1,23 @@
 1
-00:00:00,000 --> 00:00:09,000
-Review the sample screenplay before exporting.
+00:00:00,000 --> 00:00:02,937
+Open the script you want to schedule.
 
 2
-00:00:10,003 --> 00:00:19,003
-Breakdown tags can accompany scene data in the export.
+00:00:02,937 --> 00:00:10,126
+Open Breakdown to see props, wardrobe and other tags underlined in the script.
 
 3
-00:00:20,014 --> 00:00:29,014
-Export Movie Magic Scheduling creates a .sex file.
+00:00:10,126 --> 00:00:13,833
+Choose File > Export Movie Magic Scheduling (.sex)…
 
 4
-00:00:30,025 --> 00:00:39,025
-Choose a destination and save the export.
+00:00:13,833 --> 00:00:16,435
+Choose where to save the file.
 
 5
-00:00:40,128 --> 00:00:49,128
-Keep a .screenplay master alongside exchange files.
+00:00:16,435 --> 00:00:21,680
+Import that file into Movie Magic Scheduling. The scenes and tags come with it.
 
 6
-00:00:50,133 --> 00:00:59,133
-Final Draft export is another way to exchange a tagged script.
-
-7
-00:01:00,238 --> 00:01:09,238
-Import the resulting file in your scheduling application.
+00:00:21,680 --> 00:00:27,202
+Keep your Cold Open file as the master. The export leaves out your notes and drafts.

@@ -46,7 +46,7 @@ Use the Production menu for revisions:
 
 Also in the Production menu:
 
-- Lock Pages and Unlock Pages freeze page breaks so a locked page never reflows. Locked numbers such as 12A keep the script stable across rewrites.
+- Lock Pages freezes page breaks so a locked page never reflows, and Unlock Pages turns locks off. Unlock Pages asks first, because it renumbers the pages in order and Undo can't bring the locks back. Locked numbers such as 12A keep the script stable across rewrites.
 - Lock Scene Numbers protects the published numbers. If you delete a numbered scene, an OMITTED heading keeps its number. If you delete only the text and leave the empty heading, the heading keeps the number for the scene you write there.
 - Omit Scene replaces a scene with OMITTED and keeps its text. The scene is gray in the scene lists and has no length. The Locations report and Statistics leave it out. Restore Omitted Scene brings it back.
 
@@ -55,7 +55,7 @@ Also in the Production menu:
 Two dialogs under Production help when two writers edit the same script at once:
 
 1. Production > Scene Number Conflicts… reviews scenes that ended up with the same number, and reports when every number is already unique.
-2. Production > Scene Move Conflicts… lets you compare two versions of a scene after simultaneous moves. It also lists typing left behind when the other writer moved or omitted the scene. What you type in a scene while someone moves it normally goes along with the scene. If the exact spot is gone (for example, the other writer also deleted the word before it), or the other writer omitted the scene, your words stay where the scene was. You get a notice and can cut and paste them. Cold Open never deletes your words.
+2. Production > Scene Move Conflicts… lets you compare two versions of a scene after simultaneous moves, with the lines that differ marked. Keep one copy or both. It also lists text left behind when the other writer moved or omitted the scene. What you type in a scene while someone moves it normally goes along with the scene. If the exact spot is gone (for example, the other writer also deleted the word before it), or the other writer omitted the scene, your words stay where the scene was. You get a notice and can cut and paste them. Cold Open never deletes your words.
 
 If you both move the same scene, Cold Open keeps one copy when it can verify that the two versions match. Otherwise you can compare them in Scene Move Conflicts. If you quit while offline, reopen the saved Cold Open file on the Mac where you made the edits. Each draft keeps a record of your cuts, formatting and line types so those edits can follow a scene when you reconnect. Only the Cold Open profile that saved the draft can use that record.
 

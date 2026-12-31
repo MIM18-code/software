@@ -1,27 +1,23 @@
 1
-00:00:00,000 --> 00:00:09,000
-Open Set up AI from the Tools menu.
+00:00:00,000 --> 00:00:02,603
+Choose Tools > Set Up AI…
 
 2
-00:00:10,336 --> 00:00:19,336
-Choose between a ChatGPT plan and AI on this Mac.
+00:00:02,603 --> 00:00:06,806
+Sign in with ChatGPT uses the ChatGPT plan you already have.
 
 3
-00:00:20,641 --> 00:00:29,641
-Cold Open can set up a local runtime and writing model.
+00:00:06,806 --> 00:00:12,329
+Set up local AI installs Ollama and a free model that runs on your Mac (about 4 GB).
 
 4
-00:00:30,947 --> 00:00:39,947
-Allow about 4 GB if the local tools need to be downloaded.
+00:00:12,329 --> 00:00:16,642
+To use Claude, OpenAI or Gemini, add your API key in Settings.
 
 5
-00:00:41,253 --> 00:00:50,253
-Close setup and open AI settings for additional providers.
+00:00:16,642 --> 00:00:21,133
+Pick the provider, then paste your key.
 
 6
-00:00:51,732 --> 00:01:00,732
-Advanced settings contain the local connection options.
-
-7
-00:01:02,038 --> 00:01:11,038
-Close settings, then open Ask to use the assistant.
+00:00:21,133 --> 00:00:26,988
+Once AI is set up, choose Tools > Ask About the Script and type a question.

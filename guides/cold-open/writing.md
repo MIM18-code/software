@@ -23,11 +23,11 @@ Every paragraph in a screenplay has an element type. The Format menu and the too
 
 Other elements have no shortcut and appear under Format > More Elements: New Act, End of Act, Section, Synopsis, Note.
 
-Choose Character with `⌘3`, or press Tab in an empty Action paragraph. Type the character's name, then press Return once to start Dialogue.
+Choose Character (`⌘3`), or press Tab on an empty Action line. Type the character's name, then press Return once to start Dialogue. To start a Parenthetical, type `(` on an empty Dialogue line or press Tab.
 
 Return advances to the next element in screenplay order. You can change what follows each element in Settings > Writing under "What Return starts next". Bold `⌘B`, italic `⌘I` and underline `⌘U` work as usual.
 
-SmartType suggests character names, locations, transitions and times of day while you type. When what you typed is already a complete name, Return keeps it. Use the arrow keys to pick a longer one. You can add or exclude entries per project in Settings > Spelling & SmartType.
+SmartType suggests character names, locations, transitions and times of day while you type. Return accepts a name, a time of day or a transition and starts the next line. After INT., EXT. or a location, Return stays on the line so you can finish the heading. Tab accepts any suggestion and stays on the line. When what you typed is already a complete name, Return keeps it. Use the arrow keys to pick a longer one. You can add or exclude entries per project in Settings > Spelling & SmartType.
 
 ## Dual dialogue and acts
 
@@ -100,4 +100,4 @@ Script > Rename Character… lists every character with its speech count and the
 - View > Focus Mode (`⌘⇧F`) hides both sidebars; Escape brings them back.
 - View > Typewriter Mode keeps the line you type near the center of the window.
 - Click a gold marker in the script to read or edit an inline note. Moving the cursor away folds the note so the lines wrap as they will in print. Continuous view leaves notes open.
-- View > Zoom > Zoom In (`⌘=`), Zoom Out (`⌘-`), Actual Size (`⌘⌥0`), Fit Width. Fixed percentages stay fixed when a sidebar opens. Fit Width trims the empty margins first. If the text still needs more room, you can scroll sideways.
+- View > Zoom > Zoom In (`⌘=`), Zoom Out (`⌘-`), Actual Size (`⌘⌥0`), Fit Width. These work in Write, and the line you're on stays where it is. A fixed zoom percentage stays the same when a sidebar opens. Fit Width trims the empty margins first. If the text still needs more room, you can scroll sideways.

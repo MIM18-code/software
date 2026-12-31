@@ -20,7 +20,9 @@ Breakdown tags mark cast, props, wardrobe and other production elements in the s
 
 Open View > Right Sidebar > Breakdown or Tools > Suggest Breakdown Tags. The panel lists speaking roles from the current scene’s character cues.
 
-Choose **Suggest for this scene** to request tags from your [AI provider](ai.md). **Suggest for every scene** requires ChatGPT or an API key. Check the tags you want, then click **Tag selected**.
+If you haven't set up AI yet, choose **Set up AI…**, then **Suggest for this scene** to get tag suggestions from your [AI provider](ai.md). **Suggest for every scene** requires ChatGPT or an API key. Check the tags you want, then choose **Tag N suggestions**. To tag words you selected in the script instead, choose **Tag Selected Text…**.
+
+Untagged suggestions and your edits to them stay with the scene until you close the script. A request keeps running if you move to another scene.
 
 ## Review
 
@@ -34,4 +36,4 @@ Tags export in `.fdx` files in Final Draft's tag form. They are what [the Backlo
 
 ## Video walkthrough
 
-[Tag text and review a Backlot handoff](videos/breakdown-to-backlot.mp4) · [Captions](videos/breakdown-to-backlot.srt). See [video notes and draft narration](videos/index.md).
+[Tag a prop and send a draft to Backlot](videos/breakdown-to-backlot.mp4) · [Captions](videos/breakdown-to-backlot.srt). See [all videos](videos/index.md).

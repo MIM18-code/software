@@ -52,4 +52,4 @@ Keep exporting from the same Cold Open file (`.screenplay`). It is the one forma
 
 ## Video walkthrough
 
-[Tag text and review a Backlot handoff](videos/breakdown-to-backlot.mp4) · [Captions](videos/breakdown-to-backlot.srt). See [video notes and draft narration](videos/index.md).
+[Tag a prop and send a draft to Backlot](videos/breakdown-to-backlot.mp4) · [Captions](videos/breakdown-to-backlot.srt). See [all videos](videos/index.md).

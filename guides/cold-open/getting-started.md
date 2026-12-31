@@ -52,12 +52,13 @@ To check right away, choose Cold Open > Check for Updates…. To stop the daily 
 4. Press Return once. The new paragraph is Action. Type a line of action.
 5. Press Return, then Tab on the blank action line. Type the speaker's name, `DANA`.
 6. Press Return once. The paragraph becomes Dialogue. Type the speech.
-7. Repeat with any element from the Format menu or the element picker in the top toolbar: Scene Heading `⌘1`, Action `⌘2`, Character `⌘3`, Parenthetical `⌘4`, Dialogue `⌘5`, Transition `⌘6`, Shot `⌘7`, General `⌘0`.
-8. Click **Save script…** or press `⌘S`. Name the file and choose where to keep it.
+7. Start the next scene on a blank action line: type `INT.` or `EXT.` and a space, and the line becomes a scene heading. To keep it as action, press `⌘Z` once.
+8. Repeat with any element from the Format menu or the element picker in the top toolbar: Scene Heading `⌘1`, Action `⌘2`, Character `⌘3`, Parenthetical `⌘4`, Dialogue `⌘5`, Transition `⌘6`, Shot `⌘7`, General `⌘0`.
+9. Click **Save script…** or press `⌘S`. Name the file and choose where to keep it.
 
 The tips above the page follow your first scene through the first line of dialogue. Click **Hide tips** to turn them off. Turn them on again in Settings > Writing.
 
-**Local backup only** means Cold Open has a recovery copy on this Mac. **Backup pending** means your latest edits still need a recovery copy. Click the message to save your work to a file. To have Cold Open update a saved Cold Open file (`.screenplay`) every 30 seconds, turn on autosave in Settings > Saving & History.
+A dot beside the script name means you have unsaved changes. Cold Open also keeps a recovery copy of them on this Mac. Rest the pointer on the Save button to see when it was last made. To update a saved `.screenplay` file every 30 seconds, turn on autosave in Settings > Saving & History.
 
 A Cold Open file (`.screenplay`) keeps the storyboard, notes, revision colors, tags, scene number locks, structure points and the link to Draft History on this Mac. The older versions stay on this Mac when you copy the file.
 
@@ -97,4 +98,4 @@ Every page in this guide:
 
 ## Video walkthrough
 
-[Editor and views](videos/getting-started.mp4) · [Captions](videos/getting-started.srt). See [video notes and draft narration](videos/index.md).
+[Write, save and look around](videos/getting-started.mp4) · [Captions](videos/getting-started.srt). See [all videos](videos/index.md).

@@ -1,8 +1,8 @@
 # Table Read and voice packs
 
-Tools > Table Read (`⌘⇧L`) opens the Listen panel and reads the script aloud with distinct voices per character.
+Tools > Table Read (`⌘⇧L`) opens the Table Read panel, which reads the script aloud with distinct voices per character.
 
-![Listen panel](images/panel-tableRead.png)
+![Table Read panel](images/panel-tableRead.png)
 
 ## Voice engines
 
@@ -13,11 +13,11 @@ The Voice engine list shows the engines and their tiers. Cold Open checks what i
 | Quick Read | Phonon or Kokoro | Download an optional local voice pack. |
 | Local presets | Ming | Download an optional local voice pack. |
 | Performance | Qwen3-TTS Base | Download a compatible local voice pack. |
-| Built in | Apple Premium and Enhanced voices | Install voices in System Settings > Accessibility > Spoken Content > System Voice > Manage Voices if none are installed. |
+| Apple | Apple Premium and Enhanced voices | Install voices in System Settings > Accessibility > Spoken Content > System Voice > Manage Voices if none are installed. |
 
 Quick Read also needs a download; it is not preinstalled. Downloadable voice packs need Apple silicon and macOS 15 or later. Settings > Dictation & Voices shows each pack's size, memory requirement and license before you download it.
 
-Choose Manage voice packs… to install a pack. You can cancel and resume a download; Cold Open verifies the files automatically. If a pack is installed but not loaded, choose Load voice engine. Play becomes available when the engine is ready. Nothing downloads without your request.
+Choose **Download voice** in the Table Read panel. When the download finishes, the voice loads and the playback controls appear. To use a different voice engine, open **Other voices** first. You can cancel and resume a download; Cold Open verifies the files automatically. After restarting Cold Open, choose **Load voice engine** to use a downloaded voice again. Choose **Manage voice packs…** to install or remove voice packs. Nothing downloads unless you ask for it.
 
 Settings > Dictation & Voices > Clear saved speech deletes cached audio for all scripts. It keeps voice packs and exported audio files.
 
@@ -38,7 +38,7 @@ The Cast section lists the speaking characters. **What to read aloud** controls 
 1. Choose a voice per character with Choose voice and audition it with the play button beside it.
 2. Choose Recast to give the character a different voice right away. To compare options first, open Audition N voices and choose Use beside the one you want.
 3. Choose Lock to protect a choice from automatic recasting.
-4. Choose Install Voice Design… (then Design a voice… once installed) to create a custom voice for that role.
+4. Choose Design a voice… to create a custom voice for that role. It needs the VoiceDesign pack: choose Manage voice packs…, then More voices.
 
 ## Save and export
 
@@ -51,8 +51,8 @@ A `.fountain` or `.fdx` file does not store the table read. The panel offers:
 
 ## Read along on the phone
 
-The Listen panel works together with [Phone Companion](phone.md): received notes attach to the line being heard.
+Table Read works with [Phone Companion](phone.md): incoming notes attach to the line being read.
 
 ## Video walkthrough
 
-[Table-read setup and controls](videos/table-read.mp4) · [Captions](videos/table-read.srt). See [video notes and draft narration](videos/index.md).
+[Table Read](videos/table-read.mp4) · [Captions](videos/table-read.srt). See [all videos](videos/index.md).

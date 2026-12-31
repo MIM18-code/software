@@ -12,6 +12,7 @@
 <li>Review the result. If a preview opens, choose Apply formatting or Keep original.</li>
 </ol>
 <p>Without a selection, only the current paragraph is formatted. To preview each manual formatting result, turn on &quot;Always show Format Draft&#39;s changes before applying them&quot; in Settings &gt; AI. It is off by default. Uncertain results, wording changes, styled text, and held Auto-format takes always show a preview regardless of the setting. Other results apply directly as one undoable edit.</p>
+<p>You can keep writing somewhere else while it works. Your cursor stays where you are. When it finishes, a message appears with a <strong>Show</strong> or <strong>Review</strong> button. If you edit that passage first, Cold Open keeps your version.</p>
 <p>If Auto-format held a take for review, pressing <code>⌘⇧Return</code> or choosing <strong>Format Draft</strong> (with the passage selected, inside it, or from the blank line right below it) opens that held result immediately without running the model again.</p>
 <h2 id="automatic-formatting-for-wispr-flow">Automatic formatting for Wispr Flow</h2>
 <p>Turn on <strong>Auto-format</strong> beside Format Draft, or turn on &quot;Auto-format text I dictate or paste&quot; in Settings &gt; AI. Wispr Flow&#39;s completed dictation and plain-text paste from other apps then format automatically. The option is off until you enable it.</p>
@@ -29,15 +30,15 @@
 <p>Speech-to-text always runs on-device (on your Mac for Dictate, or on your iPhone before it sends text to your Mac for formatting). Settings &gt; AI shows which model will format the next take, and each take says &quot;Formatted with ChatGPT&quot; or &quot;Formatted on this Mac&quot;. The same checks run on every result, whichever model wrote it. If the selected provider fails during a take (you signed out, hit a usage limit, or lost the connection), Cold Open says so and keeps your text. It does not switch to the local model partway through.</p>
 <p>The model on your Mac runs through Ollama. No microphone is needed. To set it up:</p>
 <ol>
-<li>Try Format Draft. If the default formatter is missing, its setup opens. You can also open <strong>Local Formatting Model…</strong> in the Command Palette, or go to <strong>Settings &gt; AI</strong> under <strong>Formatting on this Mac</strong>.</li>
-<li>Choose Set up formatting on this Mac… and confirm Download Model. Cold Open can install and start Ollama for you; allow about 4 GB for the download.</li>
+<li>Try Format Draft. If the default formatter is missing, its setup opens. You can also open <strong>Local Formatting Model…</strong> in the Command Palette, or go to <strong>Settings &gt; AI</strong>.</li>
+<li>Set <strong>Format with</strong> to <strong>Only a model on this Mac</strong>. Choose Set up formatting on this Mac… and confirm Download Model. Cold Open can install and start Ollama for you; allow about 4 GB for the download.</li>
 <li>Wait for the download to finish. The model is <code>qwen3.5:4b</code> (about 3.1 GB on disk). This is a one-time download stored separately from Cold Open.</li>
 <li>Optional: expand <strong>Versions</strong> and choose <strong>Keep and use</strong> so a newer download never replaces that version without your say.</li>
 </ol>
 <p>To use a different local model or server, open Settings &gt; AI &gt; Use another model or server. Model server can be Ollama or an OpenAI-compatible server such as LM Studio, on this Mac only.</p>
 <h2 id="dictation">Dictation</h2>
 <p>Tools &gt; Start/Stop Dictation (<code>⌘⇧D</code>) starts and stops recording. Talk through the scene in order. No voice commands are needed. What you get is draft text on the page, in the sequence you spoke.</p>
-<p>Each take continues at the end of the script, even if you left the cursor earlier in the page. Stop recording and a take that passes the formatting checks formats cleanly right onto the page in the main editor. The cursor stays after the new text, ready for the next take or more typing. Undo removes one take at a time.</p>
+<p>Each take continues at the end of the script, even if you left the cursor earlier in the page. When you stop recording, a take that passes the formatting checks goes straight onto the page. The cursor stays after the new text, ready for the next take or more typing. If you have started typing somewhere else by then, your cursor stays where you are and <strong>Show</strong> takes you to the new text. If the script ends with an End of Act line, the take goes just above it. Undo removes one take at a time.</p>
 <p>To replace existing text, highlight it before starting dictation. The Dictate panel shows the take for review and offers <strong>Replace selected text</strong>. Moving the cursor afterward does not change what will be replaced. If you edit the highlighted passage before applying the take, Cold Open keeps the take for review and refuses to replace your newer work.</p>
 <p>Dictated passages format cleanly right onto the page without inserting review notes. Missing times of day are inferred from context, and speech with no named speaker uses <code>UNKNOWN</code>. Spoken edit commands, replacements, and takes where the formatter dropped, added, or reordered words open the Dictate panel for review. Insert or discard the current take before formatting another transcript. You can type the next transcript while a take is pending; Cold Open keeps that text in its box.</p>
 <p><img src="images/panel-dictation.png" alt="The Dictate panel"></p>
@@ -59,5 +60,5 @@
 <li>Wispr Flow, if you use it, bills under its own plan; Cold Open only receives its text.</li>
 </ul>
 <h2 id="video-walkthrough">Video walkthrough</h2>
-<p><a href="videos/format-draft-dictation.mp4">Format a transcript and set up dictation</a> · <a href="videos/format-draft-dictation.srt">Captions</a>. See <a href="videos/index.html">video notes and draft narration</a>.</p>
+<p><a href="videos/format-draft-dictation.mp4">Format a draft</a> · <a href="videos/format-draft-dictation.srt">Captions</a>. See <a href="videos/index.html">all videos</a>.</p>
 <footer>MindInMotion LLC. Beta software; the guide identifies differences between released and newer screens. <a href="LICENSE.txt">Guide license</a>.</footer></main></div></body></html>

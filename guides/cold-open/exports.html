@@ -4,7 +4,7 @@
 <p>Use the File menu to import, print or export a script. See <a href="#export-from-terminal">Export from Terminal</a> for batch jobs.</p>
 <h2 id="check-the-script-before-sending-it">Check the script before sending it</h2>
 <p>Choose <strong>Tools &gt; Check Script Format</strong> to find incomplete scene headings, unfinished transitions, dialogue without a character cue and cues without lines. The Proofread panel shows the first issue in Write. Choose <strong>Show</strong> to jump to another one, <strong>Accept</strong> to apply a suggested fix or <strong>Ignore</strong> to keep the line as written. <strong>All suggestions</strong> brings back the other proofreading checks.</p>
-<p>Cold Open also checks before you print or export a script. If it finds a problem, <strong>Review in Script</strong> takes you to the line. <strong>Print Anyway</strong> or <strong>Export Anyway</strong> keeps your wording. <strong>Cancel</strong> leaves the preview open. Sides and revised pages only flag lines you selected. Movie Magic checks scene headings.</p>
+<p>Cold Open also checks before you print or export a script. If it finds a problem, <strong>Review in Script</strong> takes you to the line. <strong>Print Anyway</strong> or <strong>Export Anyway</strong> keeps your wording and doesn&#39;t ask about those lines again while the script is open. <strong>Cancel</strong> leaves the preview open. Sides and revised pages only flag lines you selected. The Movie Magic Scheduling export checks scene headings.</p>
 <p>To skip the automatic check, uncheck <strong>Check script format before printing or exporting</strong> in <strong>Settings &gt; Printing</strong>. You can still run it from Tools. Saving your draft never runs this check.</p>
 <h2 id="exchange-formats">Exchange formats</h2>
 <table>
@@ -82,9 +82,9 @@
 <p>For shoot-day sides, check the approved draft in <a href="backlot.html">Backlot</a>, then open Call sheets and choose Make sides.</p>
 <ol>
 <li>For actor sides, choose a speaking character or check scene numbers. Scenes you added them to without a line in the <a href="scenes-and-views.html">Characters panel</a> are checked too and say &quot;No lines&quot;. To switch to Final Draft or Fountain with those scenes selected, click <strong>Export editable sides…</strong>.</li>
-<li>Optionally set Recipient, Watermark, Header and Footer. Fields available in header and footer: <code>{title}</code>, <code>{date}</code>, <code>{page}</code>, <code>{pages}</code>, <code>{recipient}</code>, <code>{source}</code>. Page counts refer to the delivery itself; <code>{source}</code> references the original draft.</li>
+<li>Type a <strong>Recipient</strong> to print &quot;For&quot; and the name across each page, or type your own <strong>Watermark</strong>. The name stays with this script. Your other choices carry over to the next one. You can also set <strong>Header</strong> and <strong>Footer</strong> using these fields: <code>{title}</code>, <code>{date}</code>, <code>{page}</code>, <code>{pages}</code>, <code>{recipient}</code>, <code>{source}</code>. <code>{page}</code> and <code>{pages}</code> count the exported pages; <code>{source}</code> is the script page number.</li>
 <li>Optionally check <strong>Bold the character&#39;s lines</strong> to bold the actor&#39;s own speeches in sides.</li>
-<li>Choose <strong>Use recipient&#39;s name</strong> to fill in the watermark and footer, or <strong>Reset</strong> to clear them, then choose <strong>Export PDF…</strong>.</li>
+<li>Choose <strong>Use recipient&#39;s name</strong> to put the name in the Watermark box and the date in the footer, or <strong>Reset</strong> to clear them, then choose <strong>Export PDF…</strong>.</li>
 </ol>
 <p>Source page positions and scene numbers are preserved, and excluded material is omitted rather than covered up. For a full draft with its title page and production revision controls, use the normal Export PDF….</p>
 <p>Checking <strong>Fit scenes on fewer pages</strong> repaginates the sides into a compact booklet while keeping original scene and page references so the actor can find their place in the shooting script.</p>
@@ -151,5 +151,5 @@ cold-open outline draft.screenplay --plan move.json --out rearranged.screenplay
 <li>If you’ve updated the breakdown in Backlot, open <strong>Reports</strong> there and export <strong>Scheduling export (.sex)</strong>. Movie Magic Scheduling needs the <code>.sex</code> file. The Schedule XML option is for other tools.</li>
 </ol>
 <h2 id="video-walkthrough">Video walkthrough</h2>
-<p><a href="videos/movie-magic-export.mp4">Export for Movie Magic Scheduling</a> · <a href="videos/movie-magic-export.srt">Captions</a>. See <a href="videos/index.html">video notes and draft narration</a>.</p>
+<p><a href="videos/movie-magic-export.mp4">Export for Movie Magic Scheduling</a> · <a href="videos/movie-magic-export.srt">Captions</a>. See <a href="videos/index.html">all videos</a>.</p>
 <footer>MindInMotion LLC. Beta software; the guide identifies differences between released and newer screens. <a href="LICENSE.txt">Guide license</a>.</footer></main></div></body></html>

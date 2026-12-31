@@ -6,9 +6,10 @@ The left sidebar lists your scenes and your characters. Six more views let you w
 
 View > Left Sidebar > Scenes toggles it; View > Toggle Left Sidebar (`⌘⌥S`) hides and shows the whole sidebar. In a blank new script, the sidebar lists your recent scripts. The Scenes and Characters tabs appear when you start writing.
 
-The list shows every scene with its number, its length in page eighths, and totals ("6 scenes · 2 1/8 pp"). Selecting a scene jumps the editor to it.
+The list shows every scene with its number, its length in page eighths, and totals ("6 scenes · 2 1/8 pp"). Click a scene to go to it. Start typing, or press Return on a scene, to write in the script.
 
-- Reorder by dragging, or open **⋯** at the bottom of the list and choose **Move Scene Earlier** or **Move Scene Later**. From the keyboard, focus a scene and press `⌥↑` or `⌥↓`.
+- Reorder by dragging, or click a scene and press `⌥↑` or `⌥↓`.
+- Right-click a scene to move it, rewrite it in a new window, omit it or restore it. **⋯** at the bottom of the list has the same choices for the current scene.
 - View > Previous Scene (`⌘⌥Up`) and Next Scene (`⌘⌥Down`) walk scene to scene.
 - Edit > Select Current Scene (`⌘⇧A`) selects the whole current scene.
 - Script > Go to Scene… (`⌘⇧J`) opens the same list as a picker.
@@ -58,7 +59,7 @@ The cursor lands at the end of your new text. One Undo (`⌘Z`) in the script re
 
 The scene keeps its number, synopsis and standalone notes. Tags and inline notes on words you replace go with those words. Notes pinned to deleted text may need to be [reattached](script-notes.md#when-a-passage-is-deleted).
 
-**Save Rewrite** (`⌘S`) saves a separate file. Close the rewrite without applying to leave the original alone. You can keep editing other scenes while the rewrite is open. If someone edits the same scene or you close the original script, Cold Open keeps the rewrite open so you can copy or save it separately.
+**Save Rewrite** (`⌘S`) saves a separate file. Close the rewrite without applying it to leave the original unchanged. You can keep editing other scenes while the rewrite is open. If the original scene changes, nothing is replaced until you check it. Review Rewrite shows the current scene with the changed lines marked so you can decide whether to replace it. If you close the original script, the rewrite stays open so you can copy or save it separately.
 
 ## Scene operations
 
@@ -71,7 +72,7 @@ Script > Duplicate, Move, Split or Merge Scene… opens the Edit Scene dialog wi
 
 Numbered or page-locked drafts are refused. Split needs the cursor placed in the script first.
 
-To start a new scene right from the script page, highlight text inside a scene and click **New scene here** above the selection (or choose Script > New Scene at Selection). Cold Open inserts a blank scene heading right before the selection with your cursor ready to type, keeping your words and attached notes intact. One Undo restores the original scene.
+To start a new scene right from the script page, highlight text inside a scene and click **New scene here** in the margin beside it (or choose Script > New Scene at Selection). In a narrow margin the button is a plus sign. Cold Open inserts a blank scene heading right before the selection with your cursor ready to type, keeping your words and attached notes intact. One Undo restores the original scene.
 
 ## The views
 
@@ -91,7 +92,9 @@ Choose a view in the middle of the title bar. In a narrow window, choose **Plan*
 
 Cards and Outline open on the scene your cursor is in, marked with a thin line at its edge. If the cursor is still in that scene the next time you open them, they stay where you left them. Until you close the script, Outline also remembers which sections are collapsed, and Story Map and Beats keep their zoom and position.
 
-In Cards and Outline, drag a scene to move it, or focus its card or heading and press `⌥` with an arrow key.
+In Cards and Outline, the arrow keys go from scene to scene. Drag a scene to move it, or press `⌥` with an arrow key.
+
+In Outline, **Add section** puts a new section before the scene your cursor is in. If a section already starts there, or you’re in the last scene of an outline with sections, it goes at the end.
 
 In Cards and Outline, scenes without a synopsis show their opening in gray until you type one: the action, or the first lines of dialogue when a scene has no action. To color a scene, point at it or move the keyboard focus to it and use the circle beside its heading. When an AI provider is ready in Settings > AI, each card offers **Summarize** (or **⋯ > Rewrite synopsis** once a synopsis exists), and the bar above the cards offers **Summarize all cards** to fill cards without a synopsis while keeping any synopsis you already wrote. Every synopsis is one Undo step.
 
@@ -116,7 +119,7 @@ Choose a different plan above the cards, or use the expand button to return to t
 ## Storyboard
 
 1. Put the cursor in a scene, open **Storyboard** and click **New shot**. Pick the framing and write what the camera sees.
-2. Choose **Draw** to sketch the shot. **Undo stroke** takes back the last stroke. **Use drawing** saves the picture. You can also choose **Add picture…** to import a JPEG, PNG or WebP up to 20 MB. Cold Open keeps a smaller copy with the script. Everyone you co-write with can see it.
+2. Choose **Draw** to sketch the shot. **Undo stroke** takes back the last stroke. **Use drawing** saves the picture. You can also choose **Add picture…**, or drag a file onto the shot, to use a JPEG, PNG or WebP picture up to 20 MB. Cold Open keeps a smaller copy with the script. Everyone you co-write with can see it.
 3. Use the arrows to move the shot within its scene. Choose another scene below the picture to move the shot there. If you cut a scene, its pictures stay at the end under **Scene removed** until you reassign them or bring back the scene.
 4. Choose **Export storyboard PDF…** for a separate document you can print. A regular script PDF leaves out the storyboard.
 
@@ -134,7 +137,7 @@ A structure point marks where a beat should land, for example "end of act one". 
 
 Under the scenes, each character has a row with a mark for every scene they are in. A tall mark means they speak there; a thin one means they are in the scene without a line. Rows start with whoever speaks most, and **Show all** adds the rest.
 
-Pages counts the pages of the scenes they are in. Gap is the longest run of pages between two scenes where they speak. Point at a mark to see the scene and the number of speeches, and click it to go there. From the keyboard, Tab to the chart, move between marks with the arrow keys and press Return.
+Pages counts the pages of the scenes they are in. Gap is the longest run of pages between two scenes where they speak. A narrow window shows only Gap. Point at a mark to see the scene and the number of speeches, and click it to go there. From the keyboard, Tab to the chart, move between marks with the arrow keys and press Return.
 
 ### What a file leaves out
 

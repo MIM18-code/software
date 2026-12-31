@@ -2,7 +2,7 @@
 
 ## Where to look first
 
-1. **Tools > Recent Errors…** lists the last 50 errors from this session. Open it to read a message after it disappears.
+1. **Help > Recent Errors…** lists the last 50 errors from this session. Open it to read a message after it disappears.
 2. Check the status bar or the top of the panel for the feature you’re using. You can retry failed operations there.
 3. **Tools > Command Palette…** lists each command and explains why it is unavailable.
 
@@ -19,8 +19,8 @@ Apart from draft formatting, which follows Format with under Settings > AI, noth
 
 Format Draft uses your selected AI model when **Settings > AI > Format with** is set to "My selected AI model" and a cloud provider is ready. Otherwise (or when set to "Only a model on this Mac"), it uses the local Ollama model:
 
-1. Open Local Formatting Model… from the Command Palette (or Settings > AI under Formatting on this Mac).
-2. Choose Set up formatting on this Mac… and confirm Download Model.
+1. Open Local Formatting Model… from the Command Palette (or Settings > AI).
+2. Set **Format with** to **Only a model on this Mac**. Choose Set up formatting on this Mac… and confirm Download Model.
 3. Wait for the download to finish (about 3.1 GB for the model alone). Optionally expand **Versions** and choose **Keep and use** to lock that version.
 4. A broken or partial download resumes rather than restarting; **Pause download** stops Cold Open's download and keeps what already finished.
 
@@ -76,17 +76,16 @@ Format Draft for pasted text needs no microphone, only a ready formatter (your s
 Typing in a scene that a co-writer moves at that moment normally goes along with the scene. It stays where the scene was if its exact place is gone or the script is read-only.
 
 1. Production > Scene Move Conflicts….
-2. Cut the flagged text and paste it into the moved scene. Cold Open never deletes it for you. If a co-writer used an older version of Cold Open, check the original location as well. Older files can lack the information needed to flag the text.
+2. Cut the flagged text and paste it into the moved scene. Cold Open never deletes it.
 
 ## Two writers moved the same scene
 
 If both copies still match and Cold Open can verify the moves, the scene stays in the first of the two positions. You can move it again. If the copies differ, Cold Open keeps both.
 
 1. Choose Production > Scene Move Conflicts… to compare them.
-2. Choose Show first copy or Show second copy to edit that version. Copy across any changes you want before removing a scene.
-3. If you want both scenes, choose Keep both to clear the notice.
-
-Update Cold Open on both Macs before moving scenes together. An older version can leave words or formatting behind.
+2. Choose Show first copy or Show second copy to edit that version. Copy across any changes you want before removing one.
+3. Choose Keep first copy only or Keep second copy only to remove the other one. If the other copy has words this one doesn't, Cold Open shows them and asks first. Undo brings the copy back.
+4. If you want both scenes, choose Keep both to clear the notice.
 
 ## An FDX export refuses to run
 

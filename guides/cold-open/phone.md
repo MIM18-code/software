@@ -10,6 +10,7 @@ Tools > Phone Companion opens the Phone panel.
 2. Open Tools > Phone Companion and check that **Connect through** shows **Home network**. You can skip **Use from anywhere** on the same Wi-Fi.
 3. Choose Start phone pairing….
 4. In Cold Open on the iPhone, tap **Pair** at the top left (or swipe left), then tap **Scan code** and point at the QR code on the Mac. Or choose **Copy app pairing code** on the Mac and **Paste a pairing code** on the phone.
+5. The Phone panel says **iPhone connected**. Choose **Show pairing code** if you need the code again.
 
 A pairing made this way works only while the iPhone is on the same network as the Mac, which usually means your home Wi-Fi. To keep working after you leave the house, pair through Tailscale instead (next section). That pairing works at home too.
 
@@ -34,7 +35,7 @@ Set up Tailscale on both devices before you leave the Mac. In Phone Companion, o
 3. **Turn on MagicDNS.** Choose Open Tailscale's DNS page in the panel. On that page, turn on MagicDNS if it is off. It gives the Mac a name the iPhone can find.
 4. **Turn on HTTPS.** On the same page, find HTTPS Certificates and choose Enable HTTPS. Cold Open uses it to encrypt the link. When you pair, Cold Open gets a certificate for the Mac, and certificates are listed in a public record along with the Mac's Tailscale name. If the name says more than you'd like, such as your full name, rename the Mac on Tailscale's Machines page before you pair.
 5. **Install Tailscale on the iPhone.** On the pairing screen, tap **Connect away from home**, then **Get Tailscale**. Sign in with the same account as the Mac and allow the VPN configuration when prompted.
-6. **Pair through Tailscale.** In the Phone panel, choose Tailscale under Connect through, check Remember this iPhone, choose Start phone pairing…, and confirm with Start Private-Network Link. Scan the QR code in Cold Open on the iPhone. If the panel is showing a pairing code and no Connect through, choose Pair another iPhone (or Stop phone link, for a one-off pairing) to bring it back. The list checks off this step once the iPhone has connected.
+6. **Pair through Tailscale.** In the Phone panel, choose Tailscale under Connect through, check Remember this iPhone, choose Start phone pairing…, and confirm with Start Pairing. Scan the QR code in Cold Open on the iPhone. If the panel shows a pairing code instead of **Connect through**, choose **Pair another iPhone** (or **Stop phone link** for a one-off pairing) to show **Connect through** again. The list checks off this step once the iPhone has connected.
 
 An iPhone you already paired at home has to be paired again this way, because a home pairing only ever reaches the Mac on its own network. Do it at home, after everything you wrote has reached the Mac: what is still waiting belongs to the old pairing and is not sent through the new one. On the iPhone, open the script, tap **Status** at the top right and check that nothing says Pending. Then choose Disconnect and pair again, confirm Disconnect, and scan the new code.
 
@@ -45,13 +46,13 @@ When you leave:
 - Keep Tailscale on in the iPhone.
 - If the iPhone can't reach the Mac, what you write waits on the phone and sends when it reaches the Mac again.
 
-The last, optional item on the list is an iCloud Drive folder. Choose it in the Mac's Phone panel, then choose the same folder on the iPhone: open the script, tap **Status**, then tap **Choose iCloud Drive fallback folder**. When the iPhone can't reach the Mac, it saves what you write to that folder. Once iCloud has synced the file to the Mac, it lands in the Review inbox.
+The last, optional item on the list is an iCloud Drive folder. Choose it in the Mac's Phone panel, under **Remembered iPhones and Review inbox**, then choose the same folder on the iPhone: open the script, tap **Status**, then tap **Choose iCloud Drive fallback folder**. When the iPhone can't reach the Mac, it saves what you write to that folder. Once iCloud has synced the file to the Mac, it lands in the Review inbox.
 
 ## Notes and the Review inbox
 
 **Notes.** Notes sent from the iPhone do not need a script line and skip review on an editable script. They file straight into Notes, pinned to their passage if you picked one (or unattached if that passage changed). On a read-only script, notes wait in the Review inbox instead.
 
-**Review inbox.** Writing, dictation and scene suggestions arrive in the Review inbox with their attached passage so nothing changes in the script without your review.
+**Review inbox.** Writing, dictation and scene suggestions arrive in the Review inbox linked to their passage, so nothing changes in the script until you review it. When something arrives, the Mac shows a message with a **Review** button, and the status bar counts what is waiting. The inbox sits at the top of the Phone panel until it is empty.
 
 1. On the iPhone, pick a script line to write or dictate, or send a scene suggestion after the Mac's current scene or at the end of the script.
 2. On the Mac, accept each item (Accept draft, Save to Cuts for review, or Accept scene) or remove it (Ignore draft or Discard inbox item).

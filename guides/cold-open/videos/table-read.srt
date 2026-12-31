@@ -1,27 +1,19 @@
 1
-00:00:00,000 --> 00:00:09,000
-Open the Listen panel for a table read.
+00:00:00,000 --> 00:00:03,316
+Click Table Read.
 
 2
-00:00:10,025 --> 00:00:19,025
-Choose a reading mode and range.
+00:00:03,316 --> 00:00:07,407
+The first time, click Download voice. It runs on your Mac.
 
 3
-00:00:20,130 --> 00:00:29,130
-Quick Read uses an optional local voice pack. Set up a voice engine before playing.
+00:00:07,407 --> 00:00:12,551
+Choose what to read: the whole script, one scene or only the dialogue.
 
 4
-00:00:30,234 --> 00:00:39,234
-Review the character voice assignments.
+00:00:12,551 --> 00:00:16,472
+Each character gets a voice, and you can pick another.
 
 5
-00:00:40,240 --> 00:00:49,240
-Adjust playback speed and pauses to suit the read.
-
-6
-00:00:50,245 --> 00:00:59,245
-Use Play to start the chosen range.
-
-7
-00:01:00,350 --> 00:01:09,350
-The panel also offers options to save or export the read.
+00:00:16,472 --> 00:00:27,090
+Click Play. The script follows along as Cold Open reads.

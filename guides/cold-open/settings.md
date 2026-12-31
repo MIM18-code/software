@@ -20,7 +20,7 @@ Several sections also open directly from the menus or Command Palette: Tools > T
 
 ## Change a shortcut
 
-Open Settings > Shortcuts, or Tools > Keyboard Shortcuts… (`⌘/`). Both show the same list.
+Open Settings > Shortcuts, or Help > Keyboard Shortcuts… (`⌘/`). Both show the same list.
 
 1. Find the command. Search by its name or by the keys, such as `⌘⇧D`.
 2. Click its keys, or press Return on them. A command without a shortcut shows Add when you point at it.
@@ -30,6 +30,8 @@ Use Command or Control in the combination. Single letters and Option with a lett
 
 Reset appears beside a shortcut you changed. Reset all… restores every default. **Element keys** switches the element shortcuts between Final Draft's and WriterDuet's numbers and leaves your other shortcuts alone. Export… saves your shortcuts to a file, and Import… reads one on another Mac.
 
+Tab changes the element while you write. To leave the page from the keyboard, press `⌘⌥2` for the Scenes list, then Shift+Tab to reach the toolbar and title bar. `⌘⌥3` goes to the right sidebar and `⌘⌥1` returns to the script.
+
 ## Command Palette
 
-Open Tools > Command Palette… (`⌘K` or `⌘⇧P`) and type what you want to do. Try “save PDF”, “import Fountain”, “pair iPhone”, “make actor sides” or “send to Backlot”. Press Return to run the selected command. If a command is unavailable, select it to see why.
+Open Tools > Command Palette… (`⌘K` or `⌘⇧P`) and type what you want to do. Try “save PDF”, “import Fountain”, “pair iPhone”, “make actor sides” or “send to Backlot”. Press Return to run the selected command. If a command is unavailable, select it to see why. If no command matches, press Return to find the words in your script.

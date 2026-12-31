@@ -44,8 +44,8 @@ For Format Draft and dictation, choose the model separately under Settings > AI 
 
 ## Get Table Read set up
 
-1. Tools > Table Read (Listen panel).
-2. Choose Manage voice packs… and download a local voice pack (see sizes in [Table Read](table-read.md)). Local voice packs need Apple silicon and macOS 15 or later.
+1. Open Tools > Table Read.
+2. Choose Download voice (or Other voices for a different engine; see [Table Read](table-read.md)). Local voice packs need Apple silicon and macOS 15 or later.
 3. Assign a voice per character, Recast until you like them, Lock the ones you want to keep.
 4. Press Play. Choose Export audio… to save a WAV file.
 

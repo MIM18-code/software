@@ -18,7 +18,7 @@ For a quick thought, press `⌘⇧M` (**Tools > Quick Note**) anywhere. A small 
 
 Notes are in script order, with general notes at the end. The note at the cursor is highlighted, and its passage is marked on the page. Click a note to go to its passage. From the keyboard, use `↑` and `↓` to move through the list and Return to go to the passage.
 
-Point at a note, or select it, for its buttons: Go to, Edit, Reply, Resolve and Delete. Notes that came from Final Draft, and notes you pin with **New note**, can be edited or deleted but have no replies.
+Point at or select a note to see its buttons: Go to, Edit, Reply, Resolve and Delete. Notes that came from Final Draft, and notes you pin with **New note**, can be edited or deleted but have no replies. A reply has its own Edit and Delete.
 
 The row under the filter field shows one kind at a time: All, On the page, General, and Cuts, Bookmarks or Alternates once you have some. Resolved notes are hidden until you choose **Show resolved**.
 
@@ -35,7 +35,7 @@ A note whose passage was deleted moves to the top of the list. Select the text i
 
 ## What each file keeps
 
-Notes pinned with **New note** go into Final Draft files as script notes, and notes from Final Draft come back unchanged. Quick notes, general notes, replies, bookmarks, cuts and beats stay in the Cold Open file (`.screenplay`). The panel tells you when the open file will leave some of them out. [Alternate dialogue](#alternate-dialogue) also goes into Final Draft files. Notes never print.
+Notes pinned with **New note** go into Final Draft files as script notes, and notes from Final Draft come back unchanged. Quick notes, general notes, replies, bookmarks, cuts and beats stay in the Cold Open file (`.screenplay`). When a Final Draft file will leave some of them out, the panel marks each one **Not in Final Draft**. [Alternate dialogue](#alternate-dialogue) also goes into Final Draft files. Notes never print.
 
 ## Alternate dialogue
 
@@ -51,13 +51,13 @@ If Cold Open cannot interpret a group of takes, it keeps the original FDX data a
 
 Click **Brainstorm** to the left of **Write**. Type an idea or press **Dictate** to start the microphone. If you opened an FDX or Fountain file, choose **Save a Cold Open copy…** to keep the notes with the script.
 
-Press `⌘↵` or Done to finish the note and start the next one. Your open notes are listed under the box, where you can edit, resolve, reply to or remove them. Brainstorm notes aren't attached to a line in the script, and they also appear in the Notes panel under General.
+Press `⌘↵` or Done to finish the note and start the next one. Your open notes are listed under the box, where you can edit, resolve, reply to or remove them. **Show resolved** lists the resolved ones too. Brainstorm notes aren't attached to a line in the script, and they also appear in the Notes panel under General.
 
 **Make beat** starts a beat with the note's words and keeps the note, which then shows a **Beat** link to it. See [Beats](scenes-and-views.md#beats).
 
 ## Since last time
 
-When notes arrive while you're away, from the iPhone or a co-writer, the status bar shows how many are new. Click it, or choose Tools > Notes Since Last Time, to see them in a tray where you can resolve a note, pin it to the passage at the cursor, or dismiss it.
+When notes arrive from an iPhone or a co-writer while you're away, the status bar shows how many are new. Click it, or choose Tools > Notes Since Last Time, to see them in a tray where you can resolve a note, pin it to the passage at the cursor, or dismiss it. Press Escape to close it.
 
 ## Editing one character’s dialogue
 
