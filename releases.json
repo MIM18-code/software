@@ -31,23 +31,23 @@
     "release": "https://github.com/MIM18-code/dumptruck/releases/tag/v0.8.4-beta"
   },
   "lacquer": {
-    "version": "0.5.0 beta",
+    "version": "0.6.0 beta",
     "size": "28 MB",
-    "dmg": "https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/Lacquer-0.5.0-arm64.dmg",
-    "dmg_file": "Lacquer-0.5.0-arm64.dmg",
-    "sha256": "9becac0d935e49c57c8b3bf6d7a512a25c058a4613f89c7d164a7744439f07bb",
-    "release": "https://github.com/MIM18-code/lacquer/releases/tag/v0.5.0-beta",
-    "source": "https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/Lacquer-0.5.0-source.tar.gz",
+    "dmg": "https://github.com/MIM18-code/lacquer/releases/download/v0.6.0-beta/Lacquer-0.6.0-arm64.dmg",
+    "dmg_file": "Lacquer-0.6.0-arm64.dmg",
+    "sha256": "2ec45b75bd1e7dc5c8c39d6336de71c75ae78c24e97bbaa1d50ca43401750e85",
+    "release": "https://github.com/MIM18-code/lacquer/releases/tag/v0.6.0-beta",
+    "source": "https://github.com/MIM18-code/lacquer/releases/download/v0.6.0-beta/Lacquer-0.6.0-source.tar.gz",
     "source_note": "25 MB",
-    "sums": "https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/SHA256SUMS"
+    "sums": "https://github.com/MIM18-code/lacquer/releases/download/v0.6.0-beta/SHA256SUMS"
   },
   "writers-block": {
-    "version": "0.3.2 beta",
-    "size": "166 MB",
-    "dmg": "https://github.com/MIM18-code/writers-block-releases/releases/download/v0.3.2-beta/WritersBlock-0.3.2-arm64.dmg",
-    "dmg_file": "WritersBlock-0.3.2-arm64.dmg",
-    "sha256": "f5b8d771db1db6a9cccebb1aa25a9829987c5f312fe7891194395dd06900ca93",
-    "release": "https://github.com/MIM18-code/writers-block-releases/releases/tag/v0.3.2-beta",
-    "sums": "https://github.com/MIM18-code/writers-block-releases/releases/download/v0.3.2-beta/SHA256SUMS"
+    "version": "0.4.0 beta",
+    "size": "167 MB",
+    "dmg": "https://github.com/MIM18-code/writers-block-releases/releases/download/v0.4.0-beta/WritersBlock-0.4.0-arm64.dmg",
+    "dmg_file": "WritersBlock-0.4.0-arm64.dmg",
+    "sha256": "510dc8f5d1dfb81d4337ce5496ae404370e0c374e31dff163b78fb4bc13e2f4e",
+    "release": "https://github.com/MIM18-code/writers-block-releases/releases/tag/v0.4.0-beta",
+    "sums": "https://github.com/MIM18-code/writers-block-releases/releases/download/v0.4.0-beta/SHA256SUMS"
   }
 }

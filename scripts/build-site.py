@@ -99,6 +99,7 @@ APPS = {
             ("Record, open or paste", "Dictate from Final Draft, or use the Writers Block workspace to record a take, open an audio file, or paste text from another dictation app."),
             ("Any writing app", "From the workspace you can copy the scene, send it to any open writing app, or export Fountain, FDX or plain text."),
             ("Where it runs", "One model transcribes your recording and another, running in Ollama, formats it, both on your Mac. On first launch, Writers Block helps you install Ollama and download the two models, about 6 GB in all."),
+            ("Command line", "The <code>writers-block</code> command transcribes an audio file, formats and edits takes and exports scripts from Terminal, so a script or an AI agent can do it too. The release notes show how to set it up."),
         ],
         "clips": [
             ("format", "Formatting a pasted transcript with the local model"),
@@ -224,7 +225,8 @@ APPS = {
             ("Disc size", "Pick BD-25 or BD-50 and Lacquer sets the video bitrate from the running time. A bar shows what takes up the room. If the film won't fit, it says so before it starts encoding."),
             ("Subtitles", "Add an .srt and viewers can turn the subtitles on and off."),
             ("HDR and older footage", "Lacquer tonemaps HDR masters to standard Rec.709, converts color on SD footage, and deinterlaces interlaced sources before scaling."),
-            ("Queue and job log", "Queue several films and leave them running. The Mac stays awake, and you get a notification when they're done. The queue is still there if you quit and come back. Each job writes a log with every command it ran, so you can trace a problem disc. You can also run the same encodes from Terminal."),
+            ("Queue and job log", "Queue several films and leave them running. The Mac stays awake, and you get a notification when they're done. The queue is still there if you quit and come back. Each job writes a log with every command it ran, so you can trace a problem disc."),
+            ("Command line", "The <code>lacquer</code> command checks films, makes discs, previews menus and burns from Terminal, so a script or an AI agent can do it too. Burning asks you to name the burner and confirm. The release notes show how to set it up."),
         ],
         "clips": [
             ("disc", "Adding a menu and starting the encode, in version 0.3"),

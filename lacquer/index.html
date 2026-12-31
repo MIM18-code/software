@@ -17,7 +17,7 @@
 <link rel="preload" href="../assets/fonts/libre-franklin-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css?v=69563281">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "MindInMotion", "url": "https://mindinmotionsoftware.com/", "logo": "https://mindinmotionsoftware.com/assets/mindinmotion-logo.png"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Lacquer", "description": "Lacquer is a free, open-source Blu-ray authoring app for Mac. Turn a ProRes or H.264 master into a Blu-ray disc, ISO or BDMV folder with menus.", "url": "https://mindinmotionsoftware.com/lacquer/", "applicationCategory": "MultimediaApplication", "operatingSystem": "macOS 13 Ventura or later (Apple Silicon)", "softwareVersion": "0.5.0 beta", "downloadUrl": "https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/Lacquer-0.5.0-arm64.dmg", "license": "https://spdx.org/licenses/GPL-3.0-only.html", "image": "https://mindinmotionsoftware.com/assets/lacquer-512.png", "screenshot": "https://mindinmotionsoftware.com/assets/shots/lacquer-1600.webp", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "MindInMotion", "url": "https://mindinmotionsoftware.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Lacquer", "description": "Lacquer is a free, open-source Blu-ray authoring app for Mac. Turn a ProRes or H.264 master into a Blu-ray disc, ISO or BDMV folder with menus.", "url": "https://mindinmotionsoftware.com/lacquer/", "applicationCategory": "MultimediaApplication", "operatingSystem": "macOS 13 Ventura or later (Apple Silicon)", "softwareVersion": "0.6.0 beta", "downloadUrl": "https://github.com/MIM18-code/lacquer/releases/download/v0.6.0-beta/Lacquer-0.6.0-arm64.dmg", "license": "https://spdx.org/licenses/GPL-3.0-only.html", "image": "https://mindinmotionsoftware.com/assets/lacquer-512.png", "screenshot": "https://mindinmotionsoftware.com/assets/shots/lacquer-1600.webp", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "MindInMotion", "url": "https://mindinmotionsoftware.com/"}}</script>
 </head>
 <body>
 <header class="masthead">
@@ -35,10 +35,10 @@
     <div>
       <p class="lede">Lacquer is for filmmakers who need a Blu-ray of the finished film for a festival, a buyer or a duplicator. Give it the ProRes, DNxHR, H.264 or HEVC master you exported and it makes the disc, with a menu and extras if you want them. It sets the bitrate to fill the disc and warns you before it starts if anything is off.</p>
       <div class="actions">
-        <a class="button" data-app="lacquer" data-href="dmg" href="https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/Lacquer-0.5.0-arm64.dmg">Download <small><span data-app="lacquer" data-field="size">28 MB</span></small></a>
+        <a class="button" data-app="lacquer" data-href="dmg" href="https://github.com/MIM18-code/lacquer/releases/download/v0.6.0-beta/Lacquer-0.6.0-arm64.dmg">Download <small><span data-app="lacquer" data-field="size">28 MB</span></small></a>
         
       </div>
-      <p class="fineprint">Version <span data-app="lacquer" data-field="version">0.5.0 beta</span>. macOS 13 Ventura or later, Apple Silicon. Free, GPL-3.0. <a href="#install">Other ways to install</a></p>
+      <p class="fineprint">Version <span data-app="lacquer" data-field="version">0.6.0 beta</span>. macOS 13 Ventura or later, Apple Silicon. Free, GPL-3.0. <a href="#install">Other ways to install</a></p>
     </div>
   </header>
   <figure class="shot"><img src="../assets/shots/lacquer-1600.webp" srcset="../assets/shots/lacquer-800.webp 800w, ../assets/shots/lacquer-1600.webp 1600w" sizes="(max-width: 1280px) 94vw, 1200px" width="1600" height="1025" alt="Lacquer&#x27;s Menu tab: films listed on the left, a menu preview over a film still in the middle, and six menu styles with color choices on the right." fetchpriority="high"></figure>
@@ -56,7 +56,8 @@
         <div><dt>Disc size</dt><dd>Pick BD-25 or BD-50 and Lacquer sets the video bitrate from the running time. A bar shows what takes up the room. If the film won't fit, it says so before it starts encoding.</dd></div>
         <div><dt>Subtitles</dt><dd>Add an .srt and viewers can turn the subtitles on and off.</dd></div>
         <div><dt>HDR and older footage</dt><dd>Lacquer tonemaps HDR masters to standard Rec.709, converts color on SD footage, and deinterlaces interlaced sources before scaling.</dd></div>
-        <div><dt>Queue and job log</dt><dd>Queue several films and leave them running. The Mac stays awake, and you get a notification when they're done. The queue is still there if you quit and come back. Each job writes a log with every command it ran, so you can trace a problem disc. You can also run the same encodes from Terminal.</dd></div>
+        <div><dt>Queue and job log</dt><dd>Queue several films and leave them running. The Mac stays awake, and you get a notification when they're done. The queue is still there if you quit and come back. Each job writes a log with every command it ran, so you can trace a problem disc.</dd></div>
+        <div><dt>Command line</dt><dd>The <code>lacquer</code> command checks films, makes discs, previews menus and burns from Terminal, so a script or an AI agent can do it too. Burning asks you to name the burner and confirm. The release notes show how to set it up.</dd></div>
       </dl>
     </section>
     <section aria-labelledby="clips-title">
@@ -89,15 +90,15 @@
       <h2 id="install-title">Install</h2>
       <div>
       <p>Open the disk image and drag Lacquer to Applications. Needs an Apple Silicon Mac with macOS 13 Ventura or later. FFmpeg and tsMuxeR are built in, so there&#x27;s nothing else to install.</p>
-      <p class="actions"><a class="button" data-app="lacquer" data-href="dmg" href="https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/Lacquer-0.5.0-arm64.dmg">Download <small><span data-app="lacquer" data-field="size">28 MB</span></small></a></p>
+      <p class="actions"><a class="button" data-app="lacquer" data-href="dmg" href="https://github.com/MIM18-code/lacquer/releases/download/v0.6.0-beta/Lacquer-0.6.0-arm64.dmg">Download <small><span data-app="lacquer" data-field="size">28 MB</span></small></a></p>
       <details class="tech">
         <summary>Source code and checksums</summary>
         <ul class="links">
-          <li><a data-app="lacquer" data-href="source" href="https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/Lacquer-0.5.0-source.tar.gz">Source code</a><span class="aside">GPL-3.0, 25 MB</span></li>
-          <li><a data-app="lacquer" data-href="sums" href="https://github.com/MIM18-code/lacquer/releases/download/v0.5.0-beta/SHA256SUMS">SHA-256 checksums</a><span class="aside">App release files</span></li>
-          <li><a data-app="lacquer" data-href="release" href="https://github.com/MIM18-code/lacquer/releases/tag/v0.5.0-beta">Release notes</a><span class="aside">On GitHub</span></li>
+          <li><a data-app="lacquer" data-href="source" href="https://github.com/MIM18-code/lacquer/releases/download/v0.6.0-beta/Lacquer-0.6.0-source.tar.gz">Source code</a><span class="aside">GPL-3.0, 25 MB</span></li>
+          <li><a data-app="lacquer" data-href="sums" href="https://github.com/MIM18-code/lacquer/releases/download/v0.6.0-beta/SHA256SUMS">SHA-256 checksums</a><span class="aside">App release files</span></li>
+          <li><a data-app="lacquer" data-href="release" href="https://github.com/MIM18-code/lacquer/releases/tag/v0.6.0-beta">Release notes</a><span class="aside">On GitHub</span></li>
         </ul>
-        <p class="hash" data-app="lacquer" data-field="sha" data-file="Lacquer-0.5.0-arm64.dmg">DMG SHA-256: 9becac0d935e49c57c8b3bf6d7a512a25c058a4613f89c7d164a7744439f07bb</p>
+        <p class="hash" data-app="lacquer" data-field="sha" data-file="Lacquer-0.6.0-arm64.dmg">DMG SHA-256: 2ec45b75bd1e7dc5c8c39d6336de71c75ae78c24e97bbaa1d50ca43401750e85</p>
       </details>
       </div>
     </section>
