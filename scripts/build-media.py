@@ -9,8 +9,8 @@ the guide screenshots and recordings under guides/ and writes:
     assets/shots/<app>-<name>-1440.webp and -720.webp
     assets/video/<app>-<name>.mp4 and a poster .webp beside it
 
-The guide recordings hold each step for about nine seconds. The clips here
-play at twice that speed, which still leaves time to read each caption.
+Backlot's guide recordings hold each step for about nine seconds, so their
+clips play at twice that speed. Cold Open's are already brisk and play as they are.
 Needs Pillow and ffmpeg.
 """
 import pathlib
@@ -38,15 +38,15 @@ STILLS = [
     ("backlot", "dood", "guides/backlot/images/dood.png"),
 ]
 
-# (app, output name, source recording, second to take the poster from)
+# (app, output name, source recording, second to take the poster from, speed)
 CLIPS = [
-    ("cold-open", "editor", "guides/cold-open/videos/getting-started.mp4", 44),
-    ("cold-open", "dictation", "guides/cold-open/videos/format-draft-dictation.mp4", 40),
-    ("cold-open", "breakdown", "guides/cold-open/videos/breakdown-to-backlot.mp4", 30),
-    ("cold-open", "movie-magic", "guides/cold-open/videos/movie-magic-export.mp4", 30),
-    ("backlot", "import", "guides/backlot/videos/import-tagged-script.mp4", 30),
-    ("backlot", "schedule", "guides/backlot/videos/building-a-schedule.mp4", 24),
-    ("backlot", "call-sheets", "guides/backlot/videos/call-sheets.mp4", 32),
+    ("cold-open", "editor", "guides/cold-open/videos/getting-started.mp4", 20, 1),
+    ("cold-open", "dictation", "guides/cold-open/videos/format-draft-dictation.mp4", 16, 1),
+    ("cold-open", "breakdown", "guides/cold-open/videos/breakdown-to-backlot.mp4", 12, 1),
+    ("cold-open", "movie-magic", "guides/cold-open/videos/movie-magic-export.mp4", 10, 1),
+    ("backlot", "import", "guides/backlot/videos/import-tagged-script.mp4", 30, 2),
+    ("backlot", "schedule", "guides/backlot/videos/building-a-schedule.mp4", 24, 2),
+    ("backlot", "call-sheets", "guides/backlot/videos/call-sheets.mp4", 32, 2),
 ]
 
 
@@ -58,11 +58,11 @@ def still(app, name, source):
         out.save(SHOTS / f"{stem}-{width}.webp", quality=82, method=6)
 
 
-def clip(app, name, source, poster_at):
+def clip(app, name, source, poster_at, speed):
     out = VIDEO / f"{app}-{name}.mp4"
     subprocess.run([
         "ffmpeg", "-v", "error", "-y", "-i", str(ROOT / source),
-        "-vf", "setpts=PTS/2,fps=12,scale=1280:-2", "-an",
+        "-vf", f"setpts=PTS/{speed},fps={24 // speed},scale=1280:-2", "-an",
         "-c:v", "libx264", "-preset", "slow", "-crf", "25", "-pix_fmt", "yuv420p",
         "-movflags", "+faststart", str(out)], check=True)
     png = VIDEO / f"{app}-{name}.png"

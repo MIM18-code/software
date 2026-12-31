@@ -34,7 +34,9 @@ for (const app of apps) {
         const slug = path.basename(video, '.mp4');
         const srt = readFileSync(video.replace(/\.mp4$/, '.srt'), 'utf8');
         writeFileSync(video.replace(/\.mp4$/, '.vtt'), 'WEBVTT\n\n' + srt.replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, '$1.$2').replace(/\{\\an\d\}/g, ''));
-        const title = readFileSync(video.replace(/\.mp4$/, '.narration-draft.txt'), 'utf8').split('\n')[0].replace(/\.$/, '');
+        // The walkthrough's name in the table above the players.
+        const title = source.split('\n').find(row => row.includes(`(${slug}.mp4)`))?.match(/\[([^\]]+)\]/)?.[1];
+        if (!title) throw new Error(`${app.name}: videos/index.md has no row for ${slug}.mp4`);
         const transcript = srt.trim().split(/\n\s*\n/).map(cue => `<p>${escape(cue.split('\n').slice(2).join(' ').replace(/\{\\an\d\}/g, ''))}</p>`).join('');
         return `<section class="walkthrough"><h3>${escape(title)}</h3><video controls playsinline preload="metadata" aria-label="${escape(title)}"><source src="${escape(slug)}.mp4" type="video/mp4"><track kind="captions" src="${escape(slug)}.vtt" srclang="en" label="English">Download the video using the links above.</video><p>Captions are visible in the video. <a href="${escape(slug)}.mp4" download>Download video</a></p><details><summary>Read the captions</summary>${transcript}</details></section>`;
       }).join('');

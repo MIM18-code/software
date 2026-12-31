@@ -53,9 +53,9 @@ APPS = {
             ("AI Apps", 'You can <a href="../guides/cold-open/ai.html#connect-another-ai-app-on-your-mac">connect an AI app</a> to one open script. Approve access in Cold Open and review each suggested change before you apply it.'),
         ],
         "clips": [
-            ("guides/cold-open/videos/cowriting-tailscale", "Co-writing from different locations with Tailscale (48 seconds)"),
-            ("editor", "The editor, scene list and outline"),
-            ("dictation", "Formatting a dictated transcript"),
+            ("guides/cold-open/videos/cowriting-tailscale", "Co-writing remotely with Tailscale (48 seconds)"),
+            ("editor", "Writing two scenes, saving the script and opening Cards"),
+            ("dictation", "Turning rough text into a formatted scene"),
             ("breakdown", "Tagging a prop and sending the draft to Backlot"),
             ("movie-magic", "Exporting for Movie Magic Scheduling"),
         ],
@@ -400,7 +400,7 @@ def clips_section(slug, root):
     hint = ""
     if "guide" in app:
         guide = app["guide"][0].rsplit("/", 1)[0] + "/videos/index.html"
-        hint = f'\n      <p class="hint"><a href="{root}{guide}">Full-length versions are in the user guide.</a></p>'
+        hint = f'\n      <p class="hint"><a href="{root}{guide}">More videos are in the user guide.</a></p>'
     return f"""<section{" class=\"media\"" if len(figures) > 1 else ""} aria-labelledby="clips-title">
       <h2 id="clips-title">See it work</h2>{hint}
       <div class="clips{" one" if len(figures) == 1 else ""}">
