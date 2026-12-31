@@ -23,12 +23,12 @@
     "sums": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.10/SHA256SUMS"
   },
   "dumptruck": {
-    "version": "0.8.4 beta",
+    "version": "0.8.5 beta",
     "size": "122 MB",
-    "dmg": "https://github.com/MIM18-code/dumptruck/releases/download/v0.8.4-beta/Dumptruck-0.8.4-beta-arm64.dmg",
-    "dmg_file": "Dumptruck-0.8.4-beta-arm64.dmg",
-    "sha256": "b9b69a50d6c8a45eba189daf461c72495ded13054f90566ea54f0d918976d445",
-    "release": "https://github.com/MIM18-code/dumptruck/releases/tag/v0.8.4-beta"
+    "dmg": "https://github.com/MIM18-code/dumptruck/releases/download/v0.8.5-beta/Dumptruck-0.8.5-beta-arm64.dmg",
+    "dmg_file": "Dumptruck-0.8.5-beta-arm64.dmg",
+    "sha256": "5ea3e0fd3d4d757223798363cb0f288b94e65690b7764dff7a67985a264e3faa",
+    "release": "https://github.com/MIM18-code/dumptruck/releases/tag/v0.8.5-beta"
   },
   "lacquer": {
     "version": "0.6.0 beta",
