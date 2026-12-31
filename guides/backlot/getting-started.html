@@ -12,7 +12,9 @@
 <li>Open Applications, then double-click Backlot. If macOS asks whether to open an app downloaded from the Internet, click Open.</li>
 </ol>
 <p>If the app will not open, download a fresh DMG from that page and copy it again. If it still fails, report the exact message with your Mac model and macOS version on the <a href="https://github.com/MIM18-code/homebrew-backlot/issues">public Backlot issue tracker</a>. You do not need to change security settings to follow this guide.</p>
-<p>The app does not update itself. To update without Terminal, repeat these steps with the newer DMG and choose Replace when Finder asks about the existing app.</p>
+<h3 id="updating">Updating</h3>
+<p>Backlot tells you when a newer version is out, and you install it. It checks GitHub about once a day and sends nothing about you or your project. When there is a newer version, a notice at the top of the window names it. Click <strong>Download</strong> to open the download page in your browser, or <strong>Skip this version</strong> to hide the notice until the next one. To check yourself, choose <strong>Backlot &gt; Check for Updates…</strong>.</p>
+<p>To update without Terminal, quit Backlot, repeat the steps above with the newer DMG and choose Replace when Finder asks about the existing app.</p>
 <h2 id="your-first-launch">Your first launch</h2>
 <p><img src="images/first-run-home.png" alt="Projects on a fresh installation, with no recent projects"></p>
 <p>Projects is the starting screen. On a new installation, Recent says &quot;Nothing opened yet&quot;. Create a project or open one to start. To see what a working production looks like first, choose <strong>Open the sample</strong>. It is a made-up short film, and the copy is yours to change.</p>
@@ -169,7 +171,7 @@
 brew trust MIM18-code/backlot
 brew install --cask backlot
 </code></pre>
-<p>Homebrew requires <a href="https://docs.brew.sh/Tap-Trust">explicit trust for third-party taps</a>. To update, run <code>brew upgrade --cask backlot</code>.</p>
+<p>Homebrew requires <a href="https://docs.brew.sh/Tap-Trust">explicit trust for third-party taps</a>. To update, quit Backlot and run <code>brew upgrade --cask backlot</code>.</p>
 <h2 id="video-walkthrough">Video walkthrough</h2>
 <p><a href="videos/getting-started.mp4">First launch and an empty practice project</a> · <a href="videos/getting-started.srt">Captions</a>. See <a href="videos/index.html">video notes and draft narration</a>.</p>
 <footer>MindInMotion LLC. Beta software; the guide identifies differences between released and newer screens. <a href="LICENSE.txt">Guide license</a>.</footer></main></div></body></html>

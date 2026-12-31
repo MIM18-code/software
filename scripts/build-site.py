@@ -150,10 +150,11 @@ APPS = {
         ]),
         "install_note": "Open the disk image and drag Backlot to Applications. You need an Apple silicon Mac with macOS 13 Ventura or later. To update, back up the whole project folder first. Install this version on each Mac or use Homebrew.",
         "brew": "backlot",
-        "brew_note": "The second line tells Homebrew to trust this tap, which it asks for once. Update later with <code>brew upgrade --cask backlot</code>.",
+        "brew_note": "The second line tells Homebrew to trust this tap, which it asks for once. To update later, quit Backlot and run <code>brew upgrade --cask backlot</code>.",
         "guide": ("guides/backlot/index.html", "downloads/Backlot-user-guide.zip"),
         "faq": [
             ("Is Backlot free?", "Yes. It is free and open source under GPL-3.0, and it needs no account."),
+            ("How do I update Backlot?", "Download the newest version from this page, quit Backlot and replace the copy in Applications. From 0.8.0 beta 9 on, Backlot checks GitHub about once a day and tells you when a newer version is out, and you can choose Check for Updates… in the Backlot menu. It never installs anything on its own."),
             ("Can I look around before I start?", "On the start screen, choose “Open the sample” to try a 15-scene short film with a breakdown, schedule and budget. You can edit your copy."),
             ("Where is my project stored?", "The project file, attachments, issued PDFs, change history and backups share one folder on your Mac. Back up the whole folder. To share it, open “Copies and backups” and choose “Send a copy…”"),
             ("Can it read my script?", "Yes. It imports Final Draft and Fountain, reads breakdown tags from a tagged .fdx, takes drafts sent from Cold Open, and shows what changed when a revised draft comes in."),

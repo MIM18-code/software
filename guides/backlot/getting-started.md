@@ -14,7 +14,11 @@ Backlot requires an Apple silicon Mac running macOS 13 or later.
 
 If the app will not open, download a fresh DMG from that page and copy it again. If it still fails, report the exact message with your Mac model and macOS version on the [public Backlot issue tracker](https://github.com/MIM18-code/homebrew-backlot/issues). You do not need to change security settings to follow this guide.
 
-The app does not update itself. To update without Terminal, repeat these steps with the newer DMG and choose Replace when Finder asks about the existing app.
+### Updating
+
+Backlot tells you when a newer version is out, and you install it. It checks GitHub about once a day and sends nothing about you or your project. When there is a newer version, a notice at the top of the window names it. Click **Download** to open the download page in your browser, or **Skip this version** to hide the notice until the next one. To check yourself, choose **Backlot > Check for Updates…**.
+
+To update without Terminal, quit Backlot, repeat the steps above with the newer DMG and choose Replace when Finder asks about the existing app.
 
 ## Your first launch
 
@@ -118,7 +122,7 @@ brew trust MIM18-code/backlot
 brew install --cask backlot
 ```
 
-Homebrew requires [explicit trust for third-party taps](https://docs.brew.sh/Tap-Trust). To update, run `brew upgrade --cask backlot`.
+Homebrew requires [explicit trust for third-party taps](https://docs.brew.sh/Tap-Trust). To update, quit Backlot and run `brew upgrade --cask backlot`.
 
 ## Video walkthrough
 

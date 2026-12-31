@@ -8,6 +8,10 @@
 4. For dated fringes, the board's dates decide how much of the fringe is charged, so fixing the Calendar can fix the fringe math.
 5. Actuals and final costs set by hand are the same in every alternative: switching alternatives changes budget figures, never what was spent.
 
+## A project is open in an older Backlot
+
+An AI app such as Codex or Claude can keep an older Backlot running after you update. When you open the project, Backlot takes it over from the older version. If it has to stop that version first, it asks you, and your saved work is kept. Restart the AI app if it can't reach Backlot afterward.
+
 ## A project will not create
 
 If **Create** is disabled, enter a title. Leave **Advanced** closed unless you need company details, budget files or a custom project file. Backlot asks where to save the project if you haven’t picked a folder yet.
