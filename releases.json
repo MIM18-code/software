@@ -12,15 +12,15 @@
     "sums": "https://github.com/MIM18-code/cold-open/releases/download/v0.1.0-beta.52/SHA256SUMS"
   },
   "backlot": {
-    "version": "0.8.0 beta 11",
-    "size": "132 MB",
-    "dmg": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.11/Backlot-0.8.0-beta.11.dmg",
-    "dmg_file": "Backlot-0.8.0-beta.11.dmg",
-    "sha256": "0172324586e22ac6487cbcd9192c3e7ef1b02591f5ace60d645cc185f6a5da44",
-    "release": "https://github.com/MIM18-code/homebrew-backlot/releases/tag/v0.8.0-beta.11",
-    "source": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.11/Backlot-0.8.0-beta.11-source.tar.gz",
+    "version": "0.8.0 beta 12",
+    "size": "133 MB",
+    "dmg": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.12/Backlot-0.8.0-beta.12.dmg",
+    "dmg_file": "Backlot-0.8.0-beta.12.dmg",
+    "sha256": "0fb9edacbac60b25b4c60f62615f6d5b268683ec32e89241c315f2b6577c41f4",
+    "release": "https://github.com/MIM18-code/homebrew-backlot/releases/tag/v0.8.0-beta.12",
+    "source": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.12/Backlot-0.8.0-beta.12-source.tar.gz",
     "source_note": "3.1 MB",
-    "sums": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.11/SHA256SUMS"
+    "sums": "https://github.com/MIM18-code/homebrew-backlot/releases/download/v0.8.0-beta.12/SHA256SUMS"
   },
   "dumptruck": {
     "version": "0.8.5 beta",

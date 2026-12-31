@@ -61,7 +61,9 @@ Confirm the import when the preview matches your decisions. Backlot marks change
 3. When the writer pauses, Backlot lists what an import would change: new, missing, moved, renumbered or retitled scenes, text edits, length changes as small as 1/8 page, cast, and breakdown tags. Each change names its shoot days and whether a call sheet has been issued.
 4. Choose **Review changes** to check a copy of the script as it stood when you clicked. You decide which changes to import. The writer can keep working.
 
-Backlot cannot edit the writer’s script. If the writer stops sharing, you can still review the last copy Backlot received.
+Backlot cannot edit the writer’s script. If the writer stops sharing, you can still review the last copy Backlot received, unless part of it was missing.
+
+If Breakdown says that part of the live script hasn’t arrived, an edit is still on its way from a writer’s Mac. **Review changes** turns back on when it arrives. If it doesn’t, ask the writers to check that they’re connected in Cold Open.
 
 ### Save a live draft for review
 
