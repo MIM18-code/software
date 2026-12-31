@@ -49,7 +49,7 @@ APPS = {
             ("iPhone companion", 'Read the live script on your phone and send notes back to your Mac. The <a href="../guides/cold-open/phone.html">pairing guide</a> covers home Wi-Fi and working away from home.'),
             ("Reports and breakdown", "Tag cast, props and wardrobe in the script. Send the draft to Backlot, export a breakdown for Movie Magic Scheduling or save reports as PDFs and spreadsheets."),
             ("Dictation", "Download the speech engine once to dictate offline. Select a passage and choose Format Draft to turn a transcript into scene headings, action and dialogue."),
-            ("Table read", "Assign a voice to each character, adjust the pace and export a WAV. Use the voices on your Mac or download voice packs on macOS 15 or later."),
+            ("Table Read", "Assign a voice to each character, adjust the pace and export a WAV. Use the voices on your Mac or download voice packs on macOS 15 or later."),
             ("AI Apps", 'You can <a href="../guides/cold-open/ai.html#connect-another-ai-app-on-your-mac">connect an AI app</a> to one open script. Approve access in Cold Open and review each suggested change before you apply it.'),
         ],
         "clips": [
