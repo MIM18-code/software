@@ -100,7 +100,7 @@ For a breakdown you started before Backlot had this mark, choose **Script > Mark
 
 ## Reorder, split and number scenes
 
-The **Scene** menu moves a scene in the script, splits it, omits it or deletes it. You can also drag a scene in the list. **Script > Scene numbering…** locks the numbers, renumbers scenes or letters the ones added since the lock.
+The **Scene** menu moves a scene in the script, splits it, omits it or deletes it. A cut scene is listed under **omitted** below the scenes, where **Restore** puts it back. If another scene has its number by then, Backlot asks for a new one. To delete a scene that is on the board, unschedule its strip first. You can also drag a scene in the list. **Script > Scene numbering…** locks the numbers, renumbers scenes or letters the ones added since the lock.
 
 Page eighths are counted from the scenes: Backlot writes two and five eighths as 2 5/8, the same as paper stripboards.
 

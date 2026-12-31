@@ -27,6 +27,6 @@ Choose **Open cast time sheet** or **Save cast time sheet** in **Report options*
 
 ## Save and send
 
-The page beside the form is the report as it will print. Choose **Save PDF** to save it, or **Send** to email it to the producers. If you change a report after sending it, Backlot says whose last copy is out of date, even if you change the report back after sending a correction. Choose **Send** again and pick the correction to send them the current one, marked corrected. People who share an email address get one copy between them.
+The page beside the form is the report as it will print. Choose **Save PDF** to save it, or **Send** to email it. You pick who gets it and see their names before it goes. If you change a report after sending it, Backlot says whose last copy is out of date, even if you change the report back after sending a correction. Choose **Send** again and pick the correction to send them the current one, marked corrected. People who share an email address get one copy between them.
 
 The cost report in [Reports](reports-and-exports.md) tracks financial figures; enter spending separately in Costs.

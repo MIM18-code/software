@@ -38,7 +38,9 @@ Backlot works out sunrise and sunset on your Mac from the date and the location'
 
 Sides are the script pages for that day's scenes. The **Sides** section lists the scene numbers and the source Backlot will read. **Choose script** attaches a file for reading. If the script changed, review the new pages with **Import script** in Breakdown before making sides. When Backlot reports changes from a live Cold Open session, choose **Review changes** in Breakdown.
 
-Choose **Make sides** for your day to save a PDF. If the attached pages differ from the last import, choose **Cancel** to review them or **Make sides anyway** to print the attached draft. If someone edits those pages again before you confirm, check the latest pages and try again. To include sides when emailing the issued sheet, select **Attach sides** under Distribute.
+Choose **Make sides** for your day to save a PDF. It works before and after you issue the sheet. Once the call sheet is issued, the sides keep the scenes on that issue even if the board changes later. The file and its pages name the issue. Backlot reads each scene from the currently attached script, so import new pages in Breakdown and make the sides again. If a scene on the issue is no longer in the script, Backlot names it. Draft a correction for that day.
+
+If the attached pages differ from the last import, choose **Cancel** to review them or **Make sides anyway** to print the attached draft. If someone edits those pages again before you confirm, check the latest pages and try again. To include sides when emailing the issued sheet, select **Attach sides** under Distribute.
 
 To mark sides with each person's name, check **A copy for each person, marked with their name** and pick the people. The cast working that day are selected for you. Backlot saves one PDF for each person in a folder beside the call sheets, with their name across every page. Sides attached to the call sheet email are the unmarked copy.
 
@@ -48,7 +50,7 @@ When you ask an agent to make sides, it checks each scene against the last impor
 
 Issue a call sheet, then send it by email, as a text message, or as a phone-friendly published page. The Distribute list shows everyone on the sheet, one row per person. Switch between **Email** and **Text**, select who to send to and choose **Send**. Recipients confirm receipt from their copy, and you can remind anyone who has not confirmed.
 
-Confirmation links need a confirmation site you have set up and its shared secret (see [Setup and AI providers](setup-and-ai.md#email-and-confirmation-links)); without them, save the issued PDF and attach it yourself in your mail app. Backlot cannot email the PDF without those links.
+Confirmation links need a confirmation site you have set up and its shared secret (see [Setup and AI providers](setup-and-ai.md#email-and-confirmation-links)); without them, choose **Reveal issued PDF in Finder** under **Sheet options** and attach the file yourself in your mail app. Backlot cannot email the PDF without those links.
 
 ## What the phone page uploads
 
@@ -68,7 +70,7 @@ While Backlot is open, it checks now and then for shoot days more than 30 days p
 
 ## Corrections
 
-To change an issued sheet, issue a correction. Backlot marks the change inside the corrected sheet; the original stays as issued. Then choose Distribute for the new issue and send it to the recipients. Issuing alone does not notify them.
+To change an issued sheet, choose **Correct**, edit the new draft and issue it. While a correction is drafted, the button on the issued sheet reads **Open correction** and takes you to it. Backlot marks the change inside the corrected sheet; the original stays as issued. Then choose Distribute for the new issue and send it to the recipients. Issuing alone does not notify them. When a day has more than one issue, Distribute sends the issue you have open.
 
 ## Delivery history
 

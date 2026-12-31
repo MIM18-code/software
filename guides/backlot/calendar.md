@@ -13,7 +13,9 @@ The Calendar (`⌘3`) gives the board dates. It opens on this month while the sh
 
 Each shoot day shows its number, its unit if it is not the main unit, its first set and pages, and its first location and call time. `+1` means there is one more set or location. A red number counts the day's cast conflicts, and a pushpin means the day is pinned to that date. Point at a day to see all its details. Click it to open it on the Stripboard.
 
-Days off and holidays are shaded. A working day inside the shoot with nothing on it says No shoot. The column on the left counts the shoot days and pages of each week.
+Days off and holidays are shaded. A working day inside the shoot with nothing on it says No shoot. In a month with shoot weeks, the left column totals each week's shoot days and pages.
+
+If a move or a pinned date puts a day earlier than one before it on the board, a line above the calendar names both days. The Stripboard shows the same line.
 
 ## Moving days from the keyboard
 

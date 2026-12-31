@@ -85,7 +85,7 @@ With AI on this Mac, Backlot can write a one-line synopsis in the background for
 
 In-app call-sheet email needs an email service and a configured confirmation site. You do not need either one to start using Backlot.
 
-To send a sheet without that setup, save the issued PDF and attach it in your usual mail app. Backlot's distribution panel has no attachment-only email mode. See [Call sheets](call-sheets.md).
+To send a sheet without that setup, choose **Reveal issued PDF in Finder** under **Sheet options** on the issued sheet and attach the file in your usual mail app. Backlot's distribution panel has no attachment-only email mode. See [Call sheets](call-sheets.md).
 
 ## Technical configuration reference
 

@@ -32,11 +32,11 @@ Sharing stays on for that project. When you open the same project in Backlot aga
 1. In the Sharing panel, type the person's name under "Their name".
 2. Choose their Access: "Can edit" or "Can view". The panel explains what each level allows. Both can see everything in the project, including the budget, pay rates, cast deals, contact details, incident reports and attached files such as signed forms. Backlot has no access level that hides any of it, so only invite people who should see all of it.
 3. Choose Create invite.
-4. Choose Copy invite and send the text to that person yourself, by Messages or email.
+4. Choose Copy invite and send the text to that person yourself, in Messages or by email.
 
-The invite works once, on the first device that uses it, and expires in 72 hours. Backlot shows it once. After you leave the panel, you cannot read it again, so create a new one if you lose it. Until it is used, the person's row says "Invite not used yet" and when it expires. Choose Revoke… on that row to cancel it.
+The invite works once, on the first device that uses it, and expires in 72 hours. Backlot shows it once. After you leave the panel, you cannot read it again, so create a new one if you lose it. Until it is used, the person's row says "Invite not used yet" and when it expires. Choose Cancel invite… on that row to cancel it.
 
-Each person you have invited has a row with the access menu, Rename… and Revoke…. Under each Can edit person is a "Can send to crew" checkbox, covered below.
+Each person who has joined has a row with the access menu, Rename… and Revoke…. Under each Can edit person is a "Can send to crew" checkbox, covered below.
 
 ## Join a shared project (guest)
 
@@ -46,7 +46,7 @@ Each person you have invited has a row with the access menu, Rename… and Revok
 
 The top bar shows "Shared by Dana Ruiz · Can edit" where the project switcher normally sits. Click it to see your device code.
 
-Later, open the project again from Home, under "Shared with you". The card reads "Lantern Road · from Dana Ruiz".
+Later, open the project again from Home, under "Shared with you". The card reads "Lantern Road, from Dana Ruiz".
 
 ### Compare the codes
 
@@ -78,7 +78,7 @@ You need Can edit and "Can send to crew". If sending is off, the Send, Remind an
 
 The email goes out from Dana's mail account, run by Dana's Mac. Phone pages go to Dana's confirm site. Texts are different: choose Text, then Open in Messages or Text each person. Messages opens on your own Mac and the texts come from your own number. The confirm says so.
 
-Daily reports work the same way. Choose Send… on the day report, pick "Producers and department heads" or "Everyone with an email", and confirm.
+Daily reports work the same way. Choose Send… on the day report, pick "Producers, production, directors and managers" or "Everyone with an email", check the names below, and confirm.
 
 You can stop a send with Stop. Backlot asks "Stop after the current email? 16 people won't get it until someone sends again." Choose Stop Sending, or Keep Sending to carry on. The email already going out still finishes, and the rest stay unsent so you can send them later.
 
@@ -94,7 +94,7 @@ Dana can also stop your send. Then you see "Dana Ruiz stopped your send of the D
 
 ## When the host's Mac goes away
 
-If the host's Mac sleeps, the host quits Backlot, opens another project or turns sharing off, your window keeps what it last showed, read-only. A strip across the top says why, for example "Dana Ruiz's Mac went to sleep. Showing “Lantern Road” as of 18:04. Changes are off until it wakes." Backlot keeps trying and picks up when the host is back. Do not retype changes in the meantime. They will not save.
+If the host's Mac sleeps, the host quits Backlot, opens another project or turns sharing off, your window keeps what it last showed, read-only. A strip across the top says why, for example "Dana Ruiz's Mac went to sleep. Showing “Lantern Road” as of 6:04 PM. Changes are off until it wakes." Backlot keeps trying and picks up when the host is back. Do not retype changes in the meantime. They will not save.
 
 A change that was being saved when the connection dropped shows "The connection to Dana Ruiz's Mac dropped while saving “Move scene 12”. It may or may not have saved." Choose Retry. Backlot does not save it twice if it already landed.
 

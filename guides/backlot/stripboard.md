@@ -37,6 +37,8 @@ Scenes that are not on the board wait in the panel on the left. The Unscheduled 
 5. Enter opens the scene inspector; Esc closes it. Press Enter again to move into the inspector, and press Esc from there to return to the strip.
 6. Pressing Enter on an unscheduled scene adds it to the end of the board and moves to the next one, so you can schedule a run of scenes with Enter alone.
 
+To name a day, click Add a label on its day break and type a name, or choose Add a label in its Day menu. When space is tight on the board, a warning replaces the label. Click the day break to read the label in the day's panel.
+
 Backlot warns when a cast member is double-booked across units. The day break shows the conflict or conflict count, and the day's panel lists each one.
 
 ## Move a whole day
@@ -69,7 +71,7 @@ Sort board groups scenes by location, set and time of day against a page target.
 
 The Board menu at the top of the view shows the active board and lets you switch, add, rename or delete boards. Sheets, schedule, DOOD and call sheets all read the active board. The shoot start, the work week, days off, Sort board, Strip colors and Import schedule are in the same menu.
 
-Unit, call times, meals and company moves for one day are in the Day menu on its day break. Click the date on a day break to pin that day to a date.
+Unit, call times, meals and company moves for one day are in the Day menu on its day break. Click the date on a day break to pin that day to a date. In Day details, type a time as `7:00 AM` or `19:00`. Where the location changes between two scenes, the Day menu offers to add a company move banner unless one for that move is already there.
 
 ## Video walkthrough
 

@@ -55,7 +55,9 @@ Review `left` for any skipped rows or cells. A line with a quantity and two unre
 
 An alternative is a full second plan. Making one copies lines and rates, never money spent. Every alternative shows the same actuals, so switching changes only the plan. Use one to compare a five-day and a six-day shoot.
 
-Choose **Budget tools** > **New alternative…** to make the first. After that, the name beside the Budget title says which budget is open. Choose that name to see every alternative with its total and its difference from the main budget. From that menu you can open, rename or remove one. The main budget is the one you started with. While an alternative is open, a bar under the title gives the difference in total, and the topsheet and the lines show it row by row.
+Choose **Budget tools** > **New alternative…** to make the first. After that, the name beside the Budget title says which budget is open. Choose that name to see every alternative with its total and its difference from the main budget. From that menu you can open, rename or remove one. The main budget is the one you started with. While an alternative is open, a bar under the title gives the difference in total, and the topsheet and the lines show it row by row. Its name is also beside the total on Home and at the top of the window.
+
+To keep a copy of the numbers as they are now, choose **Budget tools** > **Snapshot…** and name it. Compare it with the budget later in **Reports > Budget comparison**.
 
 If a project saved in an older version had separate actuals per alternative, Backlot keeps the active budget's actual when the alternatives disagreed, and the line's notes record what the others had.
 
@@ -65,7 +67,7 @@ The topsheet gives every account its budget, actual, committed, cost to complete
 
 - **Actual** is what has been spent. **Committed** is what approved purchase orders hold until they are billed or paid.
 - **To complete** is what is still to be spent after those two. **Final cost** is the three together, and **variance** is the budget less the final cost. A variance in red is over budget.
-- Backlot expects a line to cost its budget, or what is already spent and committed when that is more. If you know better, choose the line's final cost, enter what is left to spend or the final cost, and give the reason. The figure gets a mark, the reason shows when you point at it, and the printed cost report lists it. **Use the forecast** goes back to Backlot's own figure.
+- Backlot expects a line to cost its budget, or what is already spent and committed when that is more. If you have a better number, choose the line's final cost, enter what is left to spend or the final cost, and give a reason. Backlot saves it when you move on. If the amount or reason is missing, Backlot asks before closing the line's details or opening another alternative. The figure gets a mark, the reason shows when you point at it, and the printed cost report lists it. **Use the forecast** goes back to Backlot's own figure.
 - Type an actual on a budget line when there is no invoice for it. It counts for that line's account, once for the project, in every alternative. In an alternative without that line, the actual still counts toward the account, on a row marked "not in this alternative". Clear it from that row's menu.
 - A posted purchase order, invoice or receipt on the line replaces a typed actual with what was posted, credits included.
 - A posted credit alone reduces the typed actual: type $500.00, post a $50.00 refund, and the line shows $450.00.
@@ -85,7 +87,7 @@ To approve or pay several at once, select them, or check the box in the heading 
 2. When the vendor's bill for that PO arrives, either choose Pay on the PO, which moves the amount from committed to spent, or enter the bill with New invoice and choose the PO under Bills PO. A linked invoice counts as spent and takes its amount off the PO's commitment, so the charge counts once. An invoice with no PO chosen is added on top of the PO, so the charge counts twice.
 3. For a charge that had no PO, use New invoice and leave Bills PO at No PO. Backlot adds an invoice as received, which counts as spent at once; choose Pay when you pay it.
 4. Void a PO, invoice or credit to keep it in the journal and remove its effect on the totals.
-5. For petty cash, issue an envelope to a contact and reconcile it later.
+5. For petty cash, issue an envelope to a contact and reconcile it later. Each receipt goes on a budget line, so its account needs at least one line.
 
 ## Which board am I looking at
 

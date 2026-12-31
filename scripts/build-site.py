@@ -120,11 +120,11 @@ APPS = {
         "description": "Backlot is a free, open-source production office for Mac: breakdowns, stripboards, budgets, cost tracking, day out of days, call sheets and daily reports.",
         "what": "Free film budgeting, breakdown and scheduling for Mac",
         "tagline": "Budgets, breakdowns, schedules and call sheets for a film shoot.",
-        "summary": "Import a Final Draft, Fountain or Cold Open script. Tag what each scene needs, build a shooting schedule and see which days each actor works. Track spending against the budget.",
+        "summary": "Import a Final Draft, Fountain, PDF or Cold Open script. Tag what each scene needs, build a shooting schedule and see which days each actor works. Track spending against the budget.",
         "shot_alt": "Backlot's stripboard: colored scene strips for interior and exterior scenes, split by black end-of-day bars, with the first three shoot days in view.",
         "lede": "Break down a script, arrange the shoot on a stripboard and print the day’s call sheet. The schedule, budget and reports live in one folder on your Mac. Backlot keeps automatic backups.",
         "features": [
-            ("Script breakdown", "Import a Final Draft or Fountain script, or send one over from Cold Open. Work through a breakdown sheet with the script beside it. Select words and press a letter to tag them. When a revised draft comes in, Backlot shows what changed before it touches anything and marks changed scenes in revision colors."),
+            ("Script breakdown", "Import a Final Draft, Fountain or PDF script, or send one over from Cold Open. Work through a breakdown sheet with the script beside it. Select words and press a letter to tag them. When a revised draft comes in, Backlot shows what changed before it touches anything and marks changed scenes in revision colors."),
             ("Stripboard and calendar", "Drag scenes into shoot days on a board colored the way paper stripboards are. Choose Sort board to preview a shooting order grouped by location, set and time of day. Backlot adds up scene time estimates by day and flags days over your page target. The calendar gives each day its date."),
             ("Budget and costs", "Budget lines take rates, fringes and globals such as shoot days, and the budget warns when those disagree with the board. Paste lines from a spreadsheet, or import a whole budget from Excel or CSV. Keep budget alternatives to compare. Post purchase orders, invoices and petty cash to see committed, spent and variance on every line."),
             ("Cast, crew and the DOOD", "People holds cast, crew, vendors and locations, with deal memos and employment dates. The day out of days comes from the board, the calendar and those records, with work days and holds for each cast member."),
@@ -158,7 +158,7 @@ APPS = {
             ("How do I update Backlot?", "Download the newest version from this page, quit Backlot and replace the copy in Applications. From 0.8.0 beta 9 on, Backlot checks GitHub about once a day and tells you when a newer version is out, and you can choose Check for Updates… in the Backlot menu. It never installs anything on its own."),
             ("Can I look around before I start?", "On the start screen, choose “Open the sample” to try a 15-scene short film with a breakdown, schedule and budget. You can edit your copy."),
             ("Where is my project stored?", "The project file, attachments, issued PDFs, change history and backups share one folder on your Mac. Back up the whole folder. To share it, open “Copies and backups” and choose “Send a copy…”"),
-            ("Can it read my script?", "Yes. It imports Final Draft and Fountain, reads breakdown tags from a tagged .fdx, takes drafts sent from Cold Open, and shows what changed when a revised draft comes in."),
+            ("Can it read my script?", "Yes. It imports Final Draft, Fountain and PDF scripts, reads breakdown tags from a tagged .fdx, and takes drafts sent from Cold Open. When a revised draft comes in, it shows what changed."),
         ],
     },
     "dumptruck": {

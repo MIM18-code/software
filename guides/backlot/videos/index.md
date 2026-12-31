@@ -1,6 +1,6 @@
 # Video walkthroughs
 
-These are screen recordings of Backlot 0.8.0 beta 10 in light mode at 1440x900. Each H.264 MP4 has burned captions and no audio, and the SRT has the same captions separately. The narration files are macOS `say` drafts, timed to the captions, for reviewing the wording before a final voice recording.
+These are screen recordings of Backlot 0.8.0 beta 11 in light mode at 1440x900. Each H.264 MP4 has burned captions and no audio, and the SRT has the same captions separately. The narration files are macOS `say` drafts, timed to the captions, for reviewing the wording before a final voice recording.
 
 | Walkthrough | Video | Captions | Draft narration |
 | --- | --- | --- | --- |

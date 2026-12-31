@@ -35,7 +35,7 @@ Backlot cannot save a budget that Movie Magic Budgeting opens. That program open
 1. Calendar `⌘3`: confirm tomorrow's date is on the board.
 2. People `⌘7`: check cast contacts are linked to characters (that is what fills the cast block).
 3. Call sheets `⌘8`: draft, set call times and department calls, Issue.
-4. With delivery configured, distribute by email, text or the published page; watch confirmations and remind the quiet ones. Without confirmation pages, save the issued PDF and attach it manually in your mail app.
+4. With delivery configured, distribute by email, text or the published page; watch confirmations and remind the quiet ones. Without confirmation pages, choose **Reveal issued PDF in Finder** under **Sheet options** and attach the file in your mail app.
 5. After wrap, file the day report and enter costs.
 
 ## Follow a script that is being written
@@ -54,7 +54,7 @@ Backlot cannot save a budget that Movie Magic Budgeting opens. That program open
 
 1. Open the project and choose File > Share Project…. Type your name, choose Save name, and turn on Share this project.
 2. Type their name under "Their name", pick Can edit or Can view, and choose Create invite. Both can see everything in the project, the budget included.
-3. Choose Copy invite and send it to them by Messages or email. It works once and expires in 72 hours.
+3. Choose Copy invite and send it to them in Messages or by email. It works once and expires in 72 hours.
 4. They choose File > Join Shared Project…, paste it, and choose Join. Keep Backlot open and your Mac awake while they work.
 
 ## Join a project someone shared with me

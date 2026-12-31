@@ -20,13 +20,19 @@ If a folder with the same name already exists, your form stays open. Click **Cre
 
 To reopen the existing project instead, click **Cancel** and choose it under Recent, or use **Open project…** to select its folder.
 
+## You moved a project's folder
+
+If you move or rename the folder of an open project, Backlot can't save changes to it. On Home, choose **Find it…** beside the project and pick the folder where it is now.
+
+If you put the folder back where it was, saving starts again. If the notice stays, choose **Open again** beside the project on Home.
+
 ## Reports will not save as PDF
 
 PDF output is built into the Mac app. Keep the project open, retry Save PDF or Issue, and report the exact message if it fails. An issue that fails to produce its PDF remains a draft. Only a separately launched background service still needs Chrome. The Mac app does not.
 
 ## Script import fails
 
-Backlot previews a script before importing scenes. If you cancel the preview during project creation, the new project stays open. Choose **Review attached script** in Breakdown to try again. If the file cannot be read, keep the original and use **Script > Import script…** in Breakdown to choose another copy. If a valid file fails to import, report it.
+Backlot previews a script before importing scenes. If you cancel the preview during project creation, the new project stays open. Choose **Review attached script** in Breakdown to try again. If the file cannot be read, keep the original and use **Script > Import script…** in Breakdown to choose another copy. If Backlot says a Final Draft file is damaged, open it in Final Draft, save a new copy and import that. If a valid file fails to import, report it.
 
 For a [PDF script](script-import-and-revisions.md#import-a-pdf), try selecting the text on each page Backlot flagged. If a page shows dialogue or action you can’t select, run text recognition (OCR) and import that copy. If headings are missing, ask the writer for a Final Draft or Fountain file.
 
@@ -44,7 +50,7 @@ Gorilla workbooks, budget XML and schedule XML need a separate export tool that 
 
 ## Email is refused
 
-In-app call-sheet email needs a configured email service and confirmation site. If they have not been set up for this installation, save the issued PDF and attach it manually in your own mail app. The [delivery setup notes](setup-and-ai.md#email-and-confirmation-links) explain the difference.
+In-app call-sheet email needs a configured email service and confirmation site. If they have not been set up for this installation, choose **Reveal issued PDF in Finder** under **Sheet options** on the issued sheet and attach the file in your own mail app. The [delivery setup notes](setup-and-ai.md#email-and-confirmation-links) explain the difference.
 
 ## An AI assist answers with the wrong provider
 
@@ -56,7 +62,7 @@ Backlot's own message names the cause. The common ones:
 
 1. "Backlot couldn't reach Dana Ruiz's Mac…": the host's Backlot must be open on the project with Sharing on, the Mac awake, and both Macs on the same Wi-Fi or both on Tailscale. On a different network, install Tailscale on both and ask for a new invite.
 2. macOS asked about incoming connections and the host chose Deny: allow Backlot in System Settings > Network > Firewall, then turn Sharing off and on.
-3. "This invite was already used or cancelled, or has expired": an invite works once, within 72 hours, unless the host revokes it first. Ask for a new one. If you did not use it, tell the host, who should revoke any device they do not recognize.
+3. "This invite was already used or cancelled, or has expired": an invite works once, within 72 hours, unless the host revokes it first. If you already joined with it on this Mac, open the project under Shared with you on Home. Otherwise ask for a new one. If you did not use it, tell the host, who should revoke any device they do not recognize.
 4. The two device codes differ: the host revokes the person and sends a new invite.
 5. "Dana Ruiz's Mac is busy issuing or importing. Try again in a moment.": the host's Mac is rendering or importing. Try again.
 6. "Backlot can't store sharing keys securely on this Mac because the Keychain isn't available": sharing and joining need the macOS Keychain on that Mac.

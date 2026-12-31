@@ -1,9 +1,9 @@
 1
-00:00:00,000 --> 00:00:05,121
+00:00:00,001 --> 00:00:05,121
 Call sheets lists every shoot day and its status.
 
 2
-00:00:05,200 --> 00:00:10,323
+00:00:05,201 --> 00:00:10,323
 Choose a day to open its sheet. The page beside it is what prints.
 
 3
@@ -19,9 +19,9 @@ The scenes, cast and locations come from the board.
 Scroll down for crew and department calls.
 
 6
-00:00:26,009 --> 00:00:31,132
+00:00:26,009 --> 00:00:31,129
 Page shows the sheet by itself.
 
 7
-00:00:31,211 --> 00:00:36,334
+00:00:31,210 --> 00:00:36,332
 Issue PDF locks a numbered copy. Nothing goes out until you send it.

@@ -15,10 +15,13 @@
 <p>If <strong>Create</strong> is disabled, enter a title. Leave <strong>Advanced</strong> closed unless you need company details, budget files or a custom project file. Backlot asks where to save the project if you haven’t picked a folder yet.</p>
 <p>If a folder with the same name already exists, your form stays open. Click <strong>Create</strong> again to accept the suggested folder name, or use <strong>Choose folder</strong> to save elsewhere. A custom project file in Advanced overrides the suggested folder. Clear that field to return to the automatic folder name.</p>
 <p>To reopen the existing project instead, click <strong>Cancel</strong> and choose it under Recent, or use <strong>Open project…</strong> to select its folder.</p>
+<h2 id="you-moved-a-project39s-folder">You moved a project&#39;s folder</h2>
+<p>If you move or rename the folder of an open project, Backlot can&#39;t save changes to it. On Home, choose <strong>Find it…</strong> beside the project and pick the folder where it is now.</p>
+<p>If you put the folder back where it was, saving starts again. If the notice stays, choose <strong>Open again</strong> beside the project on Home.</p>
 <h2 id="reports-will-not-save-as-pdf">Reports will not save as PDF</h2>
 <p>PDF output is built into the Mac app. Keep the project open, retry Save PDF or Issue, and report the exact message if it fails. An issue that fails to produce its PDF remains a draft. Only a separately launched background service still needs Chrome. The Mac app does not.</p>
 <h2 id="script-import-fails">Script import fails</h2>
-<p>Backlot previews a script before importing scenes. If you cancel the preview during project creation, the new project stays open. Choose <strong>Review attached script</strong> in Breakdown to try again. If the file cannot be read, keep the original and use <strong>Script &gt; Import script…</strong> in Breakdown to choose another copy. If a valid file fails to import, report it.</p>
+<p>Backlot previews a script before importing scenes. If you cancel the preview during project creation, the new project stays open. Choose <strong>Review attached script</strong> in Breakdown to try again. If the file cannot be read, keep the original and use <strong>Script &gt; Import script…</strong> in Breakdown to choose another copy. If Backlot says a Final Draft file is damaged, open it in Final Draft, save a new copy and import that. If a valid file fails to import, report it.</p>
 <p>For a <a href="script-import-and-revisions.html#import-a-pdf">PDF script</a>, try selecting the text on each page Backlot flagged. If a page shows dialogue or action you can’t select, run text recognition (OCR) and import that copy. If headings are missing, ask the writer for a Final Draft or Fountain file.</p>
 <p>If an older app reports a missing screenwriting bridge or Python interpreter, update Backlot. You do not need to install any developer code to import scripts.</p>
 <h2 id="gorilla-or-xml-export-is-disabled">Gorilla or XML export is disabled</h2>
@@ -30,7 +33,7 @@
 <li>A delivery with unknown outcome must be resolved first, by design, so retrying cannot send twice.</li>
 </ol>
 <h2 id="email-is-refused">Email is refused</h2>
-<p>In-app call-sheet email needs a configured email service and confirmation site. If they have not been set up for this installation, save the issued PDF and attach it manually in your own mail app. The <a href="setup-and-ai.html#email-and-confirmation-links">delivery setup notes</a> explain the difference.</p>
+<p>In-app call-sheet email needs a configured email service and confirmation site. If they have not been set up for this installation, choose <strong>Reveal issued PDF in Finder</strong> under <strong>Sheet options</strong> on the issued sheet and attach the file in your own mail app. The <a href="setup-and-ai.html#email-and-confirmation-links">delivery setup notes</a> explain the difference.</p>
 <h2 id="an-ai-assist-answers-with-the-wrong-provider">An AI assist answers with the wrong provider</h2>
 <p>Backlot uses only the AI provider you pick and never switches on its own. Open the AI settings from the AI button in the top bar and check the active provider; every response names the provider that answered.</p>
 <h2 id="sharing-problems">Sharing problems</h2>
@@ -38,7 +41,7 @@
 <ol>
 <li>&quot;Backlot couldn&#39;t reach Dana Ruiz&#39;s Mac…&quot;: the host&#39;s Backlot must be open on the project with Sharing on, the Mac awake, and both Macs on the same Wi-Fi or both on Tailscale. On a different network, install Tailscale on both and ask for a new invite.</li>
 <li>macOS asked about incoming connections and the host chose Deny: allow Backlot in System Settings &gt; Network &gt; Firewall, then turn Sharing off and on.</li>
-<li>&quot;This invite was already used or cancelled, or has expired&quot;: an invite works once, within 72 hours, unless the host revokes it first. Ask for a new one. If you did not use it, tell the host, who should revoke any device they do not recognize.</li>
+<li>&quot;This invite was already used or cancelled, or has expired&quot;: an invite works once, within 72 hours, unless the host revokes it first. If you already joined with it on this Mac, open the project under Shared with you on Home. Otherwise ask for a new one. If you did not use it, tell the host, who should revoke any device they do not recognize.</li>
 <li>The two device codes differ: the host revokes the person and sends a new invite.</li>
 <li>&quot;Dana Ruiz&#39;s Mac is busy issuing or importing. Try again in a moment.&quot;: the host&#39;s Mac is rendering or importing. Try again.</li>
 <li>&quot;Backlot can&#39;t store sharing keys securely on this Mac because the Keychain isn&#39;t available&quot;: sharing and joining need the macOS Keychain on that Mac.</li>

@@ -43,7 +43,7 @@ Backlot asks you to confirm before it sorts, renumbers or re-imports a draft.
 2. Backlot saves one `.backlot` file holding the project, its history, attachments, saved call sheets and reports, then offers Mail, Messages or AirDrop.
 3. The other person opens the `.backlot` file with Backlot.
 
-When they send it back and you double-click it, Backlot recognizes the project and offers to replace your copy. Your own copy is saved first, as a `.backlot` file in the project's backups folder; files you keep in the project folder stay where they are.
+When they send it back and you double-click it, Backlot recognizes the project and offers to replace your copy. Your own copy is saved first, as a `.backlot` file in the project's backups folder; files you keep in the project folder stay where they are. If you were sharing the project, sharing is off afterwards. Turn it on again in Share.
 
 To work in one project together instead of passing copies, see [Sharing a project](sharing.md).
 

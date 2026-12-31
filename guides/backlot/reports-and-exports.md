@@ -32,7 +32,7 @@ What each department needs ready, and when. Choose one department, such as Props
 
 ## Export production book
 
-Export production book writes every report into one dated folder. Keep it for your records, or give it to a producer or bond company.
+Export production book writes every report into one dated folder. Purchase orders, petty cash envelopes, deal memos, call sheets and day reports each get their own file, named by vendor, holder, character or day. Keep it for your records, or give it to a producer or bond company.
 
 ## Interchange exports
 
@@ -49,6 +49,8 @@ Type `payroll` to find the timecard CSV or `Gorilla` for workbooks. Choose **Sho
 | Ledger and payroll | Transactions CSV and timecard CSV (hours from each day report's [crew in and out](day-reports.md#crew-in-and-out)) |
 
 **Movie Magic does not open the XML files.** Movie Magic Budgeting can save a budget as XML but cannot open one, and Movie Magic Scheduling opens its own files and imports scripts. Use the XML when another program or person asks for the figures in that format. Backlot can also read its own schedule XML back in. To get a breakdown into Movie Magic Scheduling, use the [scheduling export](how-do-i.md#get-a-breakdown-into-movie-magic-scheduling).
+
+The transactions CSV starts with vendor, account, line, and the amount and tax in dollars. Credits are negative. Record IDs and amounts in cents come last, for other software.
 
 The Gorilla and XML exports need a separate budget tool that does not come with Backlot. In a standard install their buttons are disabled; see [Gorilla or XML export is disabled](troubleshooting.md#gorilla-or-xml-export-is-disabled). The scheduling export and the transactions and payroll timecard CSVs need nothing extra.
 
