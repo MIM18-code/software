@@ -1,7 +1,7 @@
-Open Call sheets to see every shoot day and where its sheet stands.
+Call sheets lists every shoot day and its status.
 Choose a day to open its sheet. The page beside it is what prints.
-Type the calls any way you like: 645 or 6:45a.
+Type 645a in General call and it becomes 6:45 AM.
 The scenes, cast and locations come from the board.
-Further down, choose the crew and the calls for each department.
-Page shows the whole sheet.
-Issue PDF locks a numbered copy. Nobody is sent anything until you send it.
+Scroll down for crew and department calls.
+Page shows the sheet by itself.
+Issue PDF locks a numbered copy. Nothing goes out until you send it.

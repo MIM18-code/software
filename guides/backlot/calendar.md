@@ -5,7 +5,7 @@
 The Calendar (`⌘3`) gives the board dates. It opens on this month while the show is shooting, and on the month shooting starts the rest of the time.
 
 1. Arrange the scenes and day breaks on the Stripboard.
-2. In Calendar, set Production start. Shoot days now appear on dates.
+2. In Calendar, set Shoot start. Shoot days now appear on their dates.
 3. Drag a shoot day to another calendar date to pin it there. Its menu has Change date, and Pin or Unpin.
 4. Choose US federal under Holidays to show those holidays while planning.
 
@@ -21,7 +21,7 @@ With a shoot day selected, the arrow keys move between shoot days, or up and dow
 
 ## Moving a run of days
 
-When the shoot slips, open the menu of the first day that moves and choose Change dates from here. Pick later or earlier and the number of working days. That day and every day after it in the same unit move together, keep their order and skip days off. If they move ahead of the start date, the start date goes with them and the other units keep their dates. One undo puts them all back.
+When the shoot slips, open the menu of the first day that moves and choose Change dates from here. Pick later or earlier and the number of working days. That day and every day after it in the same unit move together, keep their order and skip days off. If they move ahead of the shoot start, the shoot start goes with them and the other units keep their dates. One undo puts them all back.
 
 A later day pinned to its own date would not follow, so Backlot names it and moves nothing until you unpin it. The same command is in the panel on the right of the Stripboard when a day is selected.
 

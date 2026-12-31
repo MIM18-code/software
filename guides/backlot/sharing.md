@@ -18,7 +18,7 @@ Sharing is not the same as Send a Copy. Send a Copy hands someone a separate fil
 1. Open the project in Backlot.
 2. Choose File > Share Project…, or click Share in the top bar.
 3. Type your name in "Your name" and choose Save name. Guests see it, and it appears in History next to your changes.
-4. Turn on Sharing. The line reads "Sharing is on". The top bar now shows "Shared · nobody connected". Click it to reopen the panel.
+4. Turn on Share this project. The top bar now shows "Shared · nobody connected". Click it to reopen the panel.
 5. macOS may ask whether Backlot can accept incoming connections. Choose Allow. If you choose Deny, no one can connect.
 
 "Keep this Mac awake while sharing" is checked by default. Closing the lid still puts the Mac to sleep, and guests lose the connection until it wakes.
@@ -31,8 +31,8 @@ Sharing stays on for that project. When you open the same project in Backlot aga
 
 1. In the Sharing panel, type the person's name under "Their name".
 2. Choose their Access: "Can edit" or "Can view". The panel explains what each level allows. Both can see everything in the project, including the budget, pay rates, cast deals, contact details, incident reports and attached files such as signed forms. Backlot has no access level that hides any of it, so only invite people who should see all of it.
-3. Choose Create Invite.
-4. Choose Copy Invite and send the text to that person yourself, by Messages or email.
+3. Choose Create invite.
+4. Choose Copy invite and send the text to that person yourself, by Messages or email.
 
 The invite works once, on the first device that uses it, and expires in 72 hours. Backlot shows it once. After you leave the panel, you cannot read it again, so create a new one if you lose it. Until it is used, the person's row says "Invite not used yet" and when it expires. Choose Revoke… on that row to cancel it.
 

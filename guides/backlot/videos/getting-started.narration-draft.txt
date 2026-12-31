@@ -1,9 +1,10 @@
 Backlot opens on Projects. Choose New project to start.
 Enter a title.
-Choose the folder that will hold the project.
+Choose a folder for the project.
 Create opens an empty Stripboard.
-Choose Import script and pick a Final Draft or Fountain file.
-Check the scenes, lengths and cast before anything is added.
+Choose Import script and pick a Final Draft, Fountain or PDF script.
+Check the scenes, lengths and cast. Nothing is added yet.
+Uncheck this to import the scenes without the cast.
 Confirm import adds them to the project.
 In Breakdown, each scene has its script beside it.
-Importing a script and making PDFs need no other app. AI is optional.
+You don’t need another app to import scripts or make PDFs. AI is optional.

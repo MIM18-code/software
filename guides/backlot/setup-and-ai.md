@@ -55,7 +55,7 @@ Pick one provider. Backlot does not silently switch between your local model, pl
 
 ## Guided AI setup
 
-Click the AI pill at the top, then Set up AI…. The sheet also appears when an AI assist needs setup.
+Click Set up AI at the top. If that button names a provider instead, click it, then choose Set up AI…. The sheet also appears when an AI assist needs setup. Click Use an API key… in the sheet to open the other providers.
 
 ![Backlot AI setup choices](images/ai-setup.png)
 

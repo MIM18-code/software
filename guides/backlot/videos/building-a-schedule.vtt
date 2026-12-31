@@ -1,29 +1,29 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:06.769
-Import a script, and its scenes wait under Unscheduled.
+00:00:00.000 --> 00:00:07.089
+Import a script, and its scenes appear under Unscheduled.
 
 2
-00:00:06.849 --> 00:00:11.973
+00:00:07.168 --> 00:00:12.291
 Start with scene 1 puts the first strip on the board.
 
 3
-00:00:12.053 --> 00:00:18.434
+00:00:12.371 --> 00:00:19.114
 Press Enter on a scene to add it after the last strip.
 
 4
-00:00:18.515 --> 00:00:23.638
-A day break ends the shoot day.
+00:00:19.193 --> 00:00:24.315
+Day break adds a day bar to the board.
 
 5
-00:00:23.718 --> 00:00:28.841
+00:00:24.396 --> 00:00:29.518
 The bar adds up the day’s scenes, cast and pages.
 
 6
-00:00:28.920 --> 00:00:35.112
-In Calendar, set a production start to date the days.
+00:00:29.599 --> 00:00:36.155
+In Calendar, set Shoot start to fill in the dates.
 
 7
-00:00:35.192 --> 00:00:40.314
-Day out of days shows who works on each day.
+00:00:36.235 --> 00:00:41.359
+DOOD fills in from the schedule.

@@ -110,7 +110,7 @@ Click the view name in the left sidebar. Keyboard shortcuts are optional.
 | Call sheets | Daily calls and instructions | ⌘8 |
 | Day reports | What happened on the shoot day | ⌘9 |
 
-Photos, Reports and History are further down the sidebar. The appearance button switches Light, Dark and Match macOS. The AI pill at the top opens AI settings when you choose to use them.
+Photos, Reports and History are further down the sidebar. The appearance button switches Light, Dark and Match macOS. The **?** button under it opens the user guide and the keyboard shortcuts. The AI button at the top reads Set up AI until a provider is ready, then shows which one is in use. AI is optional.
 
 ## Homebrew alternative
 

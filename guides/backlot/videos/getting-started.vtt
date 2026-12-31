@@ -10,28 +10,32 @@ Enter a title.
 
 3
 00:00:10.403 --> 00:00:15.525
-Choose the folder that will hold the project.
+Choose a folder for the project.
 
 4
-00:00:15.605 --> 00:00:20.725
+00:00:15.605 --> 00:00:20.727
 Create opens an empty Stripboard.
 
 5
 00:00:20.806 --> 00:00:25.928
-Choose Import script and pick a Final Draft or Fountain file.
+Choose Import script and pick a Final Draft, Fountain or PDF script.
 
 6
-00:00:26.009 --> 00:00:31.129
-Check the scenes, lengths and cast before anything is added.
+00:00:26.007 --> 00:00:31.129
+Check the scenes, lengths and cast. Nothing is added yet.
 
 7
 00:00:31.210 --> 00:00:36.332
-Confirm import adds them to the project.
+Uncheck this to import the scenes without the cast.
 
 8
-00:00:36.411 --> 00:00:41.531
-In Breakdown, each scene has its script beside it.
+00:00:36.411 --> 00:00:41.533
+Confirm import adds them to the project.
 
 9
-00:00:41.612 --> 00:00:46.731
-Importing a script and making PDFs need no other app. AI is optional.
+00:00:41.613 --> 00:00:46.735
+In Breakdown, each scene has its script beside it.
+
+10
+00:00:46.816 --> 00:00:51.939
+You don’t need another app to import scripts or make PDFs. AI is optional.

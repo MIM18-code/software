@@ -67,7 +67,7 @@ Sort board groups scenes by location, set and time of day against a page target.
 
 ## Boards and units
 
-The Board menu at the top of the view shows the active board and lets you switch, add, rename or delete boards. Sheets, schedule, DOOD and call sheets all read the active board. The start date, the work week, days off, Sort board, Strip colors and Import schedule are in the same menu.
+The Board menu at the top of the view shows the active board and lets you switch, add, rename or delete boards. Sheets, schedule, DOOD and call sheets all read the active board. The shoot start, the work week, days off, Sort board, Strip colors and Import schedule are in the same menu.
 
 Unit, call times, meals and company moves for one day are in the Day menu on its day break. Click the date on a day break to pin that day to a date.
 

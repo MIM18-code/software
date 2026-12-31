@@ -7,7 +7,7 @@ Short recipes for common jobs in Backlot.
 1. Create a project or open the project you want to schedule.
 2. Open Breakdown (`⌘1`), choose **Script > Import script…** and select the tagged `.fdx` from Cold Open. Check the changes and choose **Confirm import**.
 3. Stripboard `⌘2`: arrange the order, insert day breaks, run Sort board once as a draft.
-4. Calendar `⌘3`: set Production start to place shoot days. Drag a day within the calendar, or choose Change date, to pin a different date.
+4. Calendar `⌘3`: set Shoot start to place shoot days. Drag a day within the calendar, or choose Change date, to pin a different date.
 
 ## Get a breakdown into Movie Magic Scheduling
 
@@ -52,9 +52,9 @@ Backlot cannot save a budget that Movie Magic Budgeting opens. That program open
 
 ## Let someone work in my project from their Mac
 
-1. Open the project and choose File > Share Project…. Type your name, choose Save name, and turn on Sharing.
-2. Type their name under "Their name", pick Can edit or Can view, and choose Create Invite. Both can see everything in the project, the budget included.
-3. Choose Copy Invite and send it to them by Messages or email. It works once and expires in 72 hours.
+1. Open the project and choose File > Share Project…. Type your name, choose Save name, and turn on Share this project.
+2. Type their name under "Their name", pick Can edit or Can view, and choose Create invite. Both can see everything in the project, the budget included.
+3. Choose Copy invite and send it to them by Messages or email. It works once and expires in 72 hours.
 4. They choose File > Join Shared Project…, paste it, and choose Join. Keep Backlot open and your Mac awake while they work.
 
 ## Join a project someone shared with me
