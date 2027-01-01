@@ -74,6 +74,22 @@ Nothing is discarded without a preview. One Undo restores the original draft.
 
 File > Open Reference Script… opens another script in the Reference right panel, read-only, to read and copy from while you write. You can also drop an `.fdx`, `.fountain`, `.screenplay`, `.spmd` or `.txt` file on the panel. Jump to a scene from the menu at the top. Copied text pastes into your script with its element types. Cold Open never saves the reference file. Choose another… swaps it, Close puts it away, and the panel's edge drags wider.
 
+## Spelling and grammar
+
+Cold Open checks spelling and grammar as you write. It works offline right away, with no AI or account. Misspellings get a red wavy underline, and grammar mistakes get a green one.
+
+- Right-click an underlined word to pick a correction, ignore it, or choose **Learn Spelling** to add it to your Mac's dictionary. **Ignore All** skips the word in this script only.
+- Tools > Check Spelling and Grammar opens the Proofread panel at the first suggestion, and Next Proofreading Suggestion (`⌘;`) steps through the rest. **Change all** fixes a repeated misspelling across the script, and one Undo reverts them all.
+- Character names and locations are not marked as misspellings.
+- In dialogue, slang and bad grammar are left alone. Only mistakes an audience can't hear are marked, such as *their* for *they're*.
+- To look up a word or find a synonym, select it, right-click and choose **Look Up**.
+
+![The Proofread panel](images/panel-proofread.png)
+
+The Proofread panel also lists repeated words, spacing and punctuation mistakes, missing capitals, misspelled character names and script structure problems. Turn any check on or off in Settings > Spelling & SmartType.
+
+For a closer read, use [Check with AI](ai.md#check-with-ai).
+
 ## Rhyming dictionary
 
 Tools > Find Rhymes for Word (or the Rhymes right panel) searches an offline rhyming dictionary built into the app. Nothing goes to the network.

@@ -1,6 +1,6 @@
 # Ask and AI setup
 
-Cold Open can answer questions about your script, proofread as you write and suggest how to finish a sentence. You choose whether to apply suggestions from Ask, proofreading and sentence completion.
+Cold Open can answer questions about your script, check it for mistakes and suggest how to finish a sentence. You choose whether to apply suggestions from Ask, proofreading and sentence completion.
 
 If you choose a cloud provider, Dictate, Format Draft, Auto-format and iPhone dictation use it by default. To keep formatting on your Mac, choose Settings > AI > Format with > **Only a model on this Mac**.
 
@@ -20,7 +20,7 @@ Open Settings > AI (Cold Open > Settings…, `⌘,`):
 
 ## Guided setup
 
-Choose Tools > Set Up AI…, or Set up AI… beside Provider in Settings > AI. It also opens when you choose an AI action before a provider is ready.
+Choose Tools > Set Up AI…, or Set up AI… beside Provider in Settings > AI. Set Up AI also opens when you use an AI feature before AI is ready.
 
 ![The guided AI setup sheet](images/ai-setup.png)
 
@@ -28,7 +28,7 @@ Choose Tools > Set Up AI…, or Set up AI… beside Provider in Settings > AI. I
 - **Set up local AI** installs or starts Ollama and downloads a writing model if needed. Allow about 4 GB. If Ollama is already running, choose **Download writing model** or **Use AI on this Mac**.
 - **Add an API key in Settings…** opens Settings > AI. Choose your provider and enter your key there.
 
-Choose **Done** when the provider is ready. The action you chose then runs.
+If you started from an AI feature, it runs as soon as AI is ready, including after you add a key in Settings. Choose **Done** to close setup.
 
 Closing setup leaves a download running. **Pause** keeps completed files. Choose **Resume model download** to continue.
 
@@ -42,11 +42,19 @@ Tools > Ask About the Script opens the Ask panel. It searches the text and looks
 
 Tools > Notes on This Scene, Tools > Summarize This Scene, and Tools > Find Continuity Issues run those checks directly from the menu.
 
-## Proofreading
+## Check with AI
 
-The Proofread panel (View > Right Sidebar > Proofread) checks as you write and only suggests. Nothing changes until you accept.
+Cold Open checks [spelling and grammar](writing.md#spelling-and-grammar) as you write, without AI. **Check with AI** in the Proofread panel reads the scene or the whole script and catches more. Nothing changes until you accept a suggestion.
 
-Its checks, each switchable in Settings > Spelling & SmartType: character names, script structure, punctuation, spacing, repeated words, capitals and spelling. Tools > Check Scene with AI and Check Script with AI run a full pass on demand; Tools > Next Proofreading Suggestion (`⌘;`) walks the results. With AI on this Mac, that pass looks for typos only, because small local models report continuity problems that aren't there. ChatGPT or an API key also checks continuity.
+| With | What it looks for |
+| --- | --- |
+| No AI | Misspellings, common grammar mistakes and the other issues in the Proofread panel |
+| AI on this Mac | More misspellings and grammar mistakes, such as a verb that doesn't match a subject earlier in the sentence |
+| ChatGPT or an API key | Misspellings, grammar mistakes and continuity slips, such as a prop or time of day that contradicts an earlier line |
+
+The Proofread panel shows which AI you're using and what it checks. **Change** opens Settings > AI.
+
+AI on this Mac reads a few lines at a time, so a whole script can take a while. Suggestions appear as it goes, and **Stop** keeps the ones found so far. If it stops answering, choose **Restart AI** to start it again and continue. Continuity needs ChatGPT or an API key because it has to read many pages at once, which AI on this Mac doesn't do well.
 
 ## Sentence completion
 

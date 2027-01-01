@@ -11,7 +11,7 @@ Writing with someone else? [Watch two writers connect](co-writing.md#in-another-
 | Page | Read it to |
 | --- | --- |
 | [Getting started](getting-started.md) | Install (DMG or Homebrew), first launch, and a five-minute first project. |
-| [Writing and formatting](writing.md) | Elements, keyboard flow, SmartType, templates, paste formatting, reference script, rhymes, find and replace, tabs. |
+| [Writing and formatting](writing.md) | Elements, keyboard flow, SmartType, spelling and grammar, templates, paste formatting, reference script, rhymes, find and replace, tabs. |
 | [Format Draft and dictation](dictation.md) | Turn rough text into screenplay elements, choose which model formats, dictate. |
 | [Scenes, the navigator, and views](scenes-and-views.md) | Reorder scenes, the Characters panel, scene operations, Cards, Outline, Story Map, Beats, Brainstorm, Storyboard. |
 | [Title page, revisions, and locked scene numbers](title-page-and-revisions.md) | Title pages, colored revisions, locked pages and numbers, omissions, draft history. |
@@ -20,7 +20,7 @@ Writing with someone else? [Watch two writers connect](co-writing.md#in-another-
 | [Breakdown tagging](breakdown.md) | Tag cast, props, wardrobe and more; suggestions; tag review. |
 | [Exports](exports.md) | PDF, FDX, Fountain, Movie Magic `.sex`, delivery PDFs with watermarks, actor sides, and exports from Terminal. |
 | [Table Read and voice packs](table-read.md) | Read the script aloud, download voices, cast and lock voices, export audio. |
-| [Ask and AI setup](ai.md) | Ollama, ChatGPT plan or an API key; Ask, proofread, complete sentences. |
+| [Ask and AI setup](ai.md) | Ollama, ChatGPT plan or an API key; Ask, Check with AI, complete sentences. |
 | [Co-writing](co-writing.md) | Share a live draft on one network, over Tailscale, or through your own relay. |
 | [Phone Companion](phone.md) | Pair an iPhone, review its notes and takes. |
 | [Handoff to Backlot](backlot.md) | Send the script and tags into production. |

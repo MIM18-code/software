@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ask and AI setup · Cold Open</title><link rel="icon" type="image/png" href="mindinmotion-logo.png"><link rel="stylesheet" href="guide.css"></head>
 <body><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="index.html"><img src="mindinmotion-logo.png" alt="" width="30" height="30">Cold Open user guide</a><a href="https://mindinmotionsoftware.com/#cold-open">Get Cold Open</a><a href="https://mindinmotionsoftware.com/downloads/ColdOpen-user-guide.zip" download>Download complete guide</a></header><div class="layout"><nav aria-label="Guide pages"><details><summary>Guide pages</summary><ul><li><a href="index.html">Guide home</a></li><li><a aria-current="page" href="ai.html">Ask and AI setup</a></li><li><a href="backlot.html">Handoff to Backlot</a></li><li><a href="breakdown.html">Breakdown tagging</a></li><li><a href="co-writing.html">Co-writing</a></li><li><a href="dictation.html">Format Draft and dictation</a></li><li><a href="exports.html">Exports: PDF, FDX, Fountain, Movie Magic, delivery PDFs and actor sides</a></li><li><a href="getting-started.html">Getting started with Cold Open</a></li><li><a href="how-do-i.html">How do I…?</a></li><li><a href="phone.html">Phone Companion</a></li><li><a href="reports.html">Reports and sides</a></li><li><a href="scenes-and-views.html">Scenes, the navigator, and views</a></li><li><a href="script-notes.html">Notes, bookmarks, cuts and alternate lines</a></li><li><a href="settings.html">Settings</a></li><li><a href="table-read.html">Table Read and voice packs</a></li><li><a href="title-page-and-revisions.html">Title page, revisions, and locked scene numbers</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li><li><a href="writing.html">Writing and formatting</a></li><li><a href="videos/index.html">Video walkthroughs</a></li></ul></details></nav><main id="content"><h1 id="ask-and-ai-setup">Ask and AI setup</h1>
-<p>Cold Open can answer questions about your script, proofread as you write and suggest how to finish a sentence. You choose whether to apply suggestions from Ask, proofreading and sentence completion.</p>
+<p>Cold Open can answer questions about your script, check it for mistakes and suggest how to finish a sentence. You choose whether to apply suggestions from Ask, proofreading and sentence completion.</p>
 <p>If you choose a cloud provider, Dictate, Format Draft, Auto-format and iPhone dictation use it by default. To keep formatting on your Mac, choose Settings &gt; AI &gt; Format with &gt; <strong>Only a model on this Mac</strong>.</p>
 <p>Auto-format is off by default. When you turn it on, Cold Open sends incoming text to the selected formatter and applies the result automatically. Opening the Phone panel formats plain iPhone dictation and scene suggestions. You review them in the inbox before adding them to the script.</p>
 <h2 id="choose-a-provider">Choose a provider</h2>
@@ -41,23 +41,44 @@
 </tr>
 </tbody></table>
 <h2 id="guided-setup">Guided setup</h2>
-<p>Choose Tools &gt; Set Up AI…, or Set up AI… beside Provider in Settings &gt; AI. It also opens when you choose an AI action before a provider is ready.</p>
+<p>Choose Tools &gt; Set Up AI…, or Set up AI… beside Provider in Settings &gt; AI. Set Up AI also opens when you use an AI feature before AI is ready.</p>
 <p><img src="images/ai-setup.png" alt="The guided AI setup sheet"></p>
 <ul>
 <li><strong>Sign in with ChatGPT</strong> opens your browser. If you’re already signed in, choose <strong>Use ChatGPT</strong>. Eligible requests count toward your plan once you enable plan usage.</li>
 <li><strong>Set up local AI</strong> installs or starts Ollama and downloads a writing model if needed. Allow about 4 GB. If Ollama is already running, choose <strong>Download writing model</strong> or <strong>Use AI on this Mac</strong>.</li>
 <li><strong>Add an API key in Settings…</strong> opens Settings &gt; AI. Choose your provider and enter your key there.</li>
 </ul>
-<p>Choose <strong>Done</strong> when the provider is ready. The action you chose then runs.</p>
+<p>If you started from an AI feature, it runs as soon as AI is ready, including after you add a key in Settings. Choose <strong>Done</strong> to close setup.</p>
 <p>Closing setup leaves a download running. <strong>Pause</strong> keeps completed files. Choose <strong>Resume model download</strong> to continue.</p>
 <p>To change the local model or server address, open Settings &gt; AI &gt; Advanced. <strong>Test connection</strong> checks whether the provider responds. Individual requests can still fail or hit your plan’s usage limit.</p>
 <p><img src="images/settings-ai.png" alt="AI settings"></p>
 <h2 id="ask-about-the-script">Ask about the script</h2>
 <p>Tools &gt; Ask About the Script opens the Ask panel. It searches the text and looks up scenes and characters as it needs them. A note under each answer shows what it used. Quick prompts handle common jobs: Notes on this scene, Summarize this scene, and Find continuity issues (needs ChatGPT or an API key).</p>
 <p>Tools &gt; Notes on This Scene, Tools &gt; Summarize This Scene, and Tools &gt; Find Continuity Issues run those checks directly from the menu.</p>
-<h2 id="proofreading">Proofreading</h2>
-<p>The Proofread panel (View &gt; Right Sidebar &gt; Proofread) checks as you write and only suggests. Nothing changes until you accept.</p>
-<p>Its checks, each switchable in Settings &gt; Spelling &amp; SmartType: character names, script structure, punctuation, spacing, repeated words, capitals and spelling. Tools &gt; Check Scene with AI and Check Script with AI run a full pass on demand; Tools &gt; Next Proofreading Suggestion (<code>⌘;</code>) walks the results. With AI on this Mac, that pass looks for typos only, because small local models report continuity problems that aren&#39;t there. ChatGPT or an API key also checks continuity.</p>
+<h2 id="check-with-ai">Check with AI</h2>
+<p>Cold Open checks <a href="writing.html#spelling-and-grammar">spelling and grammar</a> as you write, without AI. <strong>Check with AI</strong> in the Proofread panel reads the scene or the whole script and catches more. Nothing changes until you accept a suggestion.</p>
+<table>
+<thead>
+<tr>
+<th>With</th>
+<th>What it looks for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>No AI</td>
+<td>Misspellings, common grammar mistakes and the other issues in the Proofread panel</td>
+</tr>
+<tr>
+<td>AI on this Mac</td>
+<td>More misspellings and grammar mistakes, such as a verb that doesn&#39;t match a subject earlier in the sentence</td>
+</tr>
+<tr>
+<td>ChatGPT or an API key</td>
+<td>Misspellings, grammar mistakes and continuity slips, such as a prop or time of day that contradicts an earlier line</td>
+</tr>
+</tbody></table>
+<p>The Proofread panel shows which AI you&#39;re using and what it checks. <strong>Change</strong> opens Settings &gt; AI.</p>
+<p>AI on this Mac reads a few lines at a time, so a whole script can take a while. Suggestions appear as it goes, and <strong>Stop</strong> keeps the ones found so far. If it stops answering, choose <strong>Restart AI</strong> to start it again and continue. Continuity needs ChatGPT or an API key because it has to read many pages at once, which AI on this Mac doesn&#39;t do well.</p>
 <h2 id="sentence-completion">Sentence completion</h2>
 <p>Off by default. In Settings &gt; AI choose Off, When I press <code>⌘Return</code>, or When I pause while typing. With the keyboard mode, Edit &gt; Complete Sentence (<code>⌘Return</code>) suggests the rest of the sentence.</p>
 <h2 id="production-questions-from-backlot">Production questions from Backlot</h2>

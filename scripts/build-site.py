@@ -40,6 +40,7 @@ APPS = {
         "setup_link": ("cowriting-tailscale", "Watch co-writing setup (48 sec)"),
         "features": [
             ("Writing", "Use Tab and Return to move between scene headings, action and dialogue. Preview margins and line spacing on a page of your script. Save the layout as a template."),
+            ("Spelling and grammar", 'Mistakes are underlined as you write, offline, with no AI or account. Right-click one to fix it. <a href="../guides/cold-open/ai.html">Check with AI</a> uses AI on your Mac for spelling and grammar. ChatGPT or an API key also checks continuity.'),
             ("Script files", 'Open and save Final Draft (.fdx) and Fountain files. <a href="../guides/cold-open/exports.html#import-from-another-screenwriting-app">Import an editable copy</a> from Highland, Fade In, Open Screenplay Format or legacy Celtx. Cold Open can also read screenplay PDFs with selectable text.'),
             ("Characters and scenes", "Click a name to jump to the next speech. Review one character’s dialogue in a single list. Move scenes on cards or in the outline, and see where each character appears on the Story Map."),
             ("Planning", 'Keep your <a href="../guides/cold-open/scenes-and-views.html#plan-beside-the-script">cards, outline or beats beside the script</a> as you write. The plan follows the scene at the cursor.'),
@@ -76,7 +77,7 @@ APPS = {
             ("Is Cold Open free?", "Yes. Cold Open is open source under GPL-3.0. You can start writing without an account."),
             ("Can I send a script back to Final Draft?", "Yes. Open the .fdx file, edit it and save it as .fdx. Cold Open keeps revision colors, script notes, breakdown tags and alternate dialogue."),
             ("Do co-writers share a Tailscale account?", "Use separate accounts. The writer with the script sends a Tailscale link to share their Mac. The other writer accepts it in a browser. Then they open the Cold Open invite and click Join. If both Macs can already reach each other, the script invite is enough."),
-            ("Does my script leave my Mac?", "Co-writing shares the draft with the people you invite. Dictation transcribes speech on your Mac. Format Draft sends selected text to the provider you choose in Settings. Choose Only a model on this Mac to keep formatting local. If you connect another app through AI Apps, it can read unsaved script text after you approve access and may send that text to its provider."),
+            ("Does my script leave my Mac?", "Co-writing shares the draft with the people you invite. The spelling and grammar check runs on your Mac. Check with AI keeps your script on your Mac if you use AI on this Mac, and sends script text to the provider if you use ChatGPT or an API key. Dictation transcribes speech on your Mac. Format Draft sends selected text to the provider you choose in Settings. Choose Only a model on this Mac to keep formatting local. If you connect another app through AI Apps, it can read unsaved script text after you approve access and may send that text to its provider."),
         ],
     },
     "writers-block": {

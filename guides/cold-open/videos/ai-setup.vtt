@@ -1,25 +1,25 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:02.603
+00:00:00.000 --> 00:00:02.601
 Choose Tools > Set Up AI…
 
 2
-00:00:02.603 --> 00:00:06.806
+00:00:02.601 --> 00:00:06.803
 Sign in with ChatGPT uses the ChatGPT plan you already have.
 
 3
-00:00:06.806 --> 00:00:12.329
+00:00:06.803 --> 00:00:12.325
 Set up local AI installs Ollama and a free model that runs on your Mac (about 4 GB).
 
 4
-00:00:12.329 --> 00:00:16.642
+00:00:12.325 --> 00:00:16.638
 To use Claude, OpenAI or Gemini, add your API key in Settings.
 
 5
-00:00:16.642 --> 00:00:21.133
+00:00:16.638 --> 00:00:21.192
 Pick the provider, then paste your key.
 
 6
-00:00:21.133 --> 00:00:26.988
+00:00:21.192 --> 00:00:27.016
 Once AI is set up, choose Tools > Ask About the Script and type a question.
