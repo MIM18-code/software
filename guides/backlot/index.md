@@ -1,6 +1,6 @@
 # Backlot user guide
 
-Use Backlot to break down a script, budget a shoot, schedule the days and issue call sheets. Each project lives in a folder on your Mac with its attachments, changes and backups. Backlot 0.8.0 beta 12 runs on Apple silicon Macs with macOS 13 or later.
+Use Backlot to break down a script, budget a shoot, schedule the days and issue call sheets. Each project lives in a folder on your Mac with its attachments, changes and backups. Backlot 0.8.0 beta 13 runs on Apple silicon Macs with macOS 13 or later.
 
 ## Start here
 
@@ -36,4 +36,4 @@ The screenshots show the app in light mode.
 
 ## This guide and the app
 
-This guide covers Backlot 0.8.0-beta.12, including script import, PDF output and guided AI setup. Report problems on the [public Backlot issue tracker](https://github.com/MIM18-code/homebrew-backlot/issues).
+This guide covers Backlot 0.8.0-beta.13, including script import, PDF output and guided AI setup. Report problems on the [public Backlot issue tracker](https://github.com/MIM18-code/homebrew-backlot/issues).

@@ -35,6 +35,8 @@ The History view lists changes, who made them and when, and offers Undo where it
 2. The thirty newest backups of each kind are kept, so a run of sorts or imports cannot push out the daily backups.
 3. Restore one from the Home view: **Copies and backups > Restore a backup…**. The restore is recorded in the journal and is undoable like any other change.
 
+Posted costs stay when you restore a backup. If you moved a budget line to another account after the backup and then posted a cost to it, the line stays in the new account with its cost. The line’s estimate goes back to the one in the backup.
+
 Backlot asks you to confirm before it sorts, renumbers or re-imports a draft.
 
 ## Send a project
